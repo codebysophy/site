@@ -1,0 +1,46 @@
+{
+  "slug": "two-pointers",
+  "youtube": "cnMjUcAJ3fw",
+  "segments": [
+    {
+      "start": 0,
+      "text": "In a technical interview, if you're given a sorted array and asked for a pair of something, immediately you should be thinking: could I use two pointers here?"
+    },
+    {
+      "start": 6,
+      "text": "This is day three of explaining data structures and algorithms to you like a toddler until you pass your technical interview."
+    },
+    {
+      "start": 10,
+      "text": "The two pointers approach is a pattern where two pointers will iterate in sync through a data structure until one or both pointers meet a certain condition."
+    },
+    {
+      "start": 17,
+      "text": "Picture a long line of numbers ordered from smallest to largest, with a person standing at each end of the line of numbers."
+    },
+    {
+      "start": 23,
+      "text": "And imagine that their goal is to find two numbers in this line that add up to a specific target."
+    },
+    {
+      "start": 27,
+      "text": "If each person's current position yields a sum that is less than the target number, then the person to the left would need to move right, effectively increasing the sum."
+    },
+    {
+      "start": 35,
+      "text": "And the same thing goes the other way around. If the sum is too large, the person on the right would need to move left, effectively decreasing the sum."
+    },
+    {
+      "start": 42,
+      "text": "And this would continue until the target sum was eventually reached."
+    },
+    {
+      "start": 45,
+      "text": "This was just one example, but the two pointers approach can be applied to a variety of different questions."
+    },
+    {
+      "start": 49,
+      "text": "I hope this was helpful — and follow along for day four."
+    }
+  ]
+}

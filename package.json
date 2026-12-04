@@ -1,0 +1,28 @@
+{
+  "name": "codebysophy-website",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Searchable video library for codebysophy. Static Astro site with moment-level Pagefind search.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build && pagefind --site dist",
+    "preview": "astro preview --host 127.0.0.1 --port 4321",
+    "ingest": "node scripts/ingest.mjs",
+    "test": "node --test scripts/**/*.test.mjs",
+    "verify:content": "node scripts/verify-content.mjs",
+    "verify:build": "node scripts/verify-build.mjs"
+  },
+  "devDependencies": {
+    "@astrojs/mdx": "^8.1.6",
+    "@tailwindcss/vite": "^4.1.0",
+    "astro": "^7.4.14",
+    "pagefind": "^1.6.0",
+    "tailwindcss": "^4.1.0",
+    "typescript": "^5.8.0",
+    "yaml": "^2.8.0"
+  }
+}
