@@ -1,0 +1,23 @@
+---
+import followers from "../data/followers.json";
+const base = import.meta.env.BASE_URL;
+---
+
+<footer class="site">
+  <div class="wrap foot">
+    <div><a class="wordmark" href={base}>codebysophy</a></div>
+    <div>
+      <a href={followers.tiktok.href}>TikTok {followers.tiktok.label}</a>
+      <span aria-hidden="true"> · </span>
+      <a href={followers.instagram.href}>Instagram {followers.instagram.label}</a>
+      <span aria-hidden="true"> · </span>
+      <a href={followers.youtube.href}>YouTube {followers.youtube.label}</a>
+      <span aria-hidden="true"> · </span>
+      <a href={followers.github.href}>GitHub</a>
+    </div>
+  </div>
+  <div class="wrap disclaimer">
+    Follower counts as of {followers.as_of}. This library is public YouTube videos published since June 1, 2026, not the full channel history. Videos play here through YouTube embeds.
+    <a href={`${base}llms.txt`}>llms.txt</a>
+  </div>
+</footer>

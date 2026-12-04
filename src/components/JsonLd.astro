@@ -1,0 +1,15 @@
+---
+import { jsonLd } from "../lib/format";
+import { identityGraph } from "../lib/seo";
+
+interface Props {
+  graph?: Record<string, unknown>[];
+}
+const { graph = [] } = Astro.props;
+const payload = {
+  "@context": "https://schema.org",
+  "@graph": [...identityGraph(), ...graph],
+};
+---
+
+<script type="application/ld+json" set:html={jsonLd(payload)} />

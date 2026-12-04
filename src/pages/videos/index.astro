@@ -1,0 +1,174 @@
+---
+import Base from "../../layouts/Base.astro";
+import VideoCard from "../../components/VideoCard.astro";
+import { libraryGraph } from "../../lib/seo";
+import {
+  getSeries,
+  getVideos,
+  orderedTopics,
+  seriesTitle,
+  topicLabel,
+  type Video,
+} from "../../lib/videos";
+
+const videos = await getVideos();
+const series = await getSeries();
+const topics = orderedTopics(videos);
+const seriesWithVideos = series
+  .map((item) => ({
+    ...item,
+    videos: videos
+      .filter((video) => video.series === item.slug)
+      .sort((a, b) => (a.seriesDay ?? 99) - (b.seriesDay ?? 99) || a.date.localeCompare(b.date)),
+  }))
+  .filter((item) => item.videos.length)
+  .sort((a, b) => {
+    if (a.slug === "dsa-toddler") return -1;
+    if (b.slug === "dsa-toddler") return 1;
+    return b.videos[0].date.localeCompare(a.videos[0].date);
+  });
+
+const description = videos.length
+  ? `${videos.length} public YouTube videos published since June 1, 2026. This is not the full channel history. Filter by series or topic. Each video plays on this site.`
+  : "No videos have been ingested yet.";
+
+const featured = seriesWithVideos[0];
+---
+
+<Base
+  title="Videos"
+  description={description}
+  path="videos/"
+  current="videos"
+  graph={libraryGraph(videos)}
+  pagefindIgnore
+>
+  <div class="wrap page-head">
+    <h1>Videos</h1>
+    <p>{description}</p>
+  </div>
+  {
+    videos.length ? (
+      <div class="wrap">
+        <div class="lib-filters" data-library-filters>
+          <div class="filter-row" data-filter-group="topic">
+            <span class="lg">Topic</span>
+            <button class="chip on" type="button" data-value="">All</button>
+            {topics.map((topic) => (
+              <button class="chip" type="button" data-value={topic}>
+                {topicLabel(topic)}
+              </button>
+            ))}
+          </div>
+          <div class="filter-row" data-filter-group="series">
+            <span class="lg">Series</span>
+            <button class="chip on" type="button" data-value="">All series</button>
+            {seriesWithVideos.map((item) => (
+              <button class="chip" type="button" data-value={item.slug}>
+                {item.title}
+              </button>
+            ))}
+          </div>
+          <div class="filter-row" data-filter-group="recent">
+            <span class="lg">Date</span>
+            <button class="chip on" type="button" data-value="">All</button>
+            <button class="chip" type="button" data-value="recent">
+              Last 30 days
+            </button>
+          </div>
+        </div>
+        <p class="filter-status" data-filter-status aria-live="polite"></p>
+      </div>
+    ) : (
+      <div class="wrap">
+        <div class="empty">
+          <h2>No videos yet</h2>
+          <p>Run <code class="k">npm run ingest</code> to pull the public channel, then rebuild.</p>
+        </div>
+      </div>
+    )
+  }
+
+  {
+    seriesWithVideos.map((item) => (
+      <section class="section wrap" id={item.slug} data-series-section={item.slug}>
+        <h2>{item.title}</h2>
+        <p class="sub">{item.description}</p>
+        <div class:list={["vgrid", { tight: item.videos.length > 4 }]}>
+          {item.videos.map((video: Video) => (
+            <VideoCard video={video} seriesTitle={seriesTitle(series, video.series)} showTopic />
+          ))}
+        </div>
+      </section>
+    ))
+  }
+
+  {
+    videos.length ? (
+      <section class="section wrap" id="all" data-all-section>
+        <h2>All videos</h2>
+        <p class="sub">
+          {videos.length} videos in this library, newest first.
+          {featured ? " The series row above is the same catalog, grouped." : ""}
+        </p>
+        <div class="vgrid library" data-all-grid>
+          {videos.map((video) => (
+            <VideoCard video={video} showViews showTopic seriesTitle={seriesTitle(series, video.series)} />
+          ))}
+        </div>
+        <div class="empty" data-empty hidden>
+          <h2>Nothing matches these filters</h2>
+          <p>Clear a filter to see the rest of the library.</p>
+        </div>
+      </section>
+    ) : null
+  }
+</Base>
+
+<script>
+  const root = document.querySelector("[data-library-filters]");
+  if (root) {
+    const state = { topic: "", series: "", recent: "" };
+    const cards = () => Array.from(document.querySelectorAll<HTMLElement>(".vcard"));
+    const status = document.querySelector("[data-filter-status]");
+    const empty = document.querySelector<HTMLElement>("[data-empty]");
+
+    function apply() {
+      for (const card of cards()) {
+        const topics = (card.dataset.topics || "").split(/\s+/).filter(Boolean);
+        const series = card.dataset.series || "";
+        const recent = card.dataset.recent === "1";
+        const ok =
+          (!state.topic || topics.includes(state.topic)) &&
+          (!state.series || series === state.series) &&
+          (!state.recent || recent);
+        card.hidden = !ok;
+      }
+      const shown = document.querySelectorAll("#all .vcard:not([hidden])").length;
+      for (const section of document.querySelectorAll<HTMLElement>("[data-series-section]")) {
+        const visible = section.querySelectorAll(".vcard:not([hidden])").length;
+        section.hidden = visible === 0;
+      }
+      if (empty) empty.hidden = shown !== 0;
+      if (status) {
+        const active = [state.topic, state.series, state.recent].filter(Boolean);
+        status.textContent = active.length
+          ? `Showing ${shown} ${shown === 1 ? "video" : "videos"}.`
+          : "";
+      }
+    }
+
+    root.addEventListener("click", (event) => {
+      const button = (event.target as HTMLElement).closest("button[data-value]");
+      if (!button || !(button instanceof HTMLButtonElement)) return;
+      const group = button.closest("[data-filter-group]");
+      if (!group) return;
+      const key = group.getAttribute("data-filter-group");
+      if (key !== "topic" && key !== "series" && key !== "recent") return;
+      state[key] = button.dataset.value || "";
+      for (const chip of group.querySelectorAll("button")) chip.classList.remove("on");
+      button.classList.add("on");
+      apply();
+    });
+  }
+</script>

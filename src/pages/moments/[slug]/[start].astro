@@ -1,0 +1,61 @@
+---
+import { absoluteUrl } from "../../../lib/urls";
+import { getSeries, getVideos, seriesTitle, topicLabel } from "../../../lib/videos";
+
+export async function getStaticPaths() {
+  const videos = await getVideos();
+  const series = await getSeries();
+  const paths = [];
+  for (const video of videos) {
+    const seen = new Set<number>();
+    for (const segment of video.transcript) {
+      if (seen.has(segment.start)) continue;
+      seen.add(segment.start);
+      paths.push({
+        params: { slug: video.slug, start: String(segment.start) },
+        props: {
+          video,
+          segment,
+          seriesName: seriesTitle(series, video.series),
+        },
+      });
+    }
+  }
+  return paths;
+}
+
+const { video, segment, seriesName } = Astro.props;
+const canonical = absoluteUrl(`videos/${video.slug}/?start=${segment.start}`);
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>{video.title}</title>
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="canonical" href={canonical} />
+  </head>
+  <body>
+    <p data-pagefind-body>{segment.text}</p>
+    <span data-pagefind-meta="kind">moment</span>
+    <span data-pagefind-meta="start">{segment.start}</span>
+    <span data-pagefind-meta="slug">{video.slug}</span>
+    <span data-pagefind-meta="title">{video.title}</span>
+    <span data-pagefind-meta="line">{segment.text}</span>
+    <span data-pagefind-meta="thumbnail">{video.thumbnailVertical}</span>
+    <span data-pagefind-meta="date">{video.date}</span>
+    <span data-pagefind-meta="youtube">{video.youtubeId}</span>
+    <span data-pagefind-meta="seriesname">{seriesName || ""}</span>
+    {video.topics.map((topic) => <span data-pagefind-filter="topic">{topic}</span>)}
+    {video.series ? <span data-pagefind-filter="series">{video.series}</span> : null}
+    <span data-pagefind-filter="platform">youtube</span>
+    <span data-pagefind-filter="when">{video.date.slice(0, 4)}</span>
+    {video.recent ? <span data-pagefind-filter="when">last-30-days</span> : null}
+    <p>
+      <a href={canonical}>{video.title}</a>
+      {seriesName ? <span> · {seriesName}</span> : null}
+      {video.topics.length ? <span> · {video.topics.map(topicLabel).join(", ")}</span> : null}
+    </p>
+  </body>
+</html>

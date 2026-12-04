@@ -1,0 +1,150 @@
+---
+import Base from "../layouts/Base.astro";
+import VideoCard from "../components/VideoCard.astro";
+import { loadGithubActivity } from "../lib/github";
+import { formatDate } from "../lib/format";
+import { readNow } from "../lib/now";
+import followers from "../data/followers.json";
+import { getSeries, getVideos, seriesTitle } from "../lib/videos";
+import { pagePath } from "../lib/urls";
+
+const videos = await getVideos();
+const series = await getSeries();
+const now = readNow();
+const activity = await loadGithubActivity();
+const latest = videos.slice(0, 4);
+const dsa = videos
+  .filter((video) => video.series === "dsa-toddler")
+  .sort((a, b) => (a.seriesDay ?? 99) - (b.seriesDay ?? 99) || a.date.localeCompare(b.date));
+const dsaTitle = seriesTitle(series, "dsa-toddler") || "Explaining DSA to you like a toddler";
+const base = import.meta.env.BASE_URL;
+const description =
+  "Every spoken word across the videos — transcripts, titles, topics, and descriptions — in one place. Java, DSA, career advice, and what I’m building now. Videos play right here.";
+
+const chips = ["two pointers", "hashmap", "career fair", "binary search", "learn java"];
+---
+
+<Base
+  title="codebysophy"
+  description={description}
+  path=""
+  current="home"
+  pagefindIgnore
+>
+  <section class="hero wrap">
+    <div class="kicker">A searchable video library</div>
+    <h1>Search everything I’ve talked about.</h1>
+    <p class="lede">{description}</p>
+    <form class="search-hero" action={`${base}search/`} method="get">
+      <input
+        type="search"
+        name="q"
+        placeholder="Search anything I’ve talked about…"
+        aria-label="Search anything I’ve talked about"
+        required
+      />
+      <button type="submit">Search</button>
+    </form>
+    <div class="hints">
+      <span>Try:</span>
+      {
+        chips.map((chip) => (
+          <a class="chip" href={pagePath(`search/?q=${encodeURIComponent(chip)}`)}>
+            {chip}
+          </a>
+        ))
+      }
+    </div>
+    <div class="stats" aria-label="Where to find the same videos">
+      <div><strong>{followers.tiktok.label}</strong>TikTok</div>
+      <div><strong>{followers.instagram.label}</strong>Instagram</div>
+      <div><strong>{followers.youtube.label}</strong>YouTube</div>
+    </div>
+    <p class="as-of">Follower counts as of {followers.as_of}.</p>
+  </section>
+
+  <section class="section wrap" id="now">
+    <h2>What I’m working on now</h2>
+    <p class="sub">From now.md, plus public GitHub activity for @codebysophy when the API responds at build time.</p>
+    <div class="now">
+      {
+        now.map((item) => (
+          <article class="note">
+            <div class="meta">{item.meta}</div>
+            <h3>{item.title}</h3>
+            <p>
+              {item.text}
+              {item.href && item.linkLabel ? (
+                <>
+                  {" "}
+                  <a href={item.href}><code class="k">{item.linkLabel}</code></a>.
+                </>
+              ) : null}
+            </p>
+          </article>
+        ))
+      }
+    </div>
+    {
+      activity.length ? (
+        <div class="activity">
+          <h3>Recent public GitHub</h3>
+          <ul>
+            {activity.map((repo) => (
+              <li>
+                <a href={repo.url}>{repo.name}</a>
+                {repo.description ? <span> — {repo.description}</span> : null}
+                <div class="m">Pushed {formatDate(repo.pushedAt.slice(0, 10))}</div>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ) : null
+    }
+  </section>
+
+  <section class="section wrap" id="latest">
+    <div class="section-head">
+      <h2>Latest videos</h2>
+      <a href={`${base}videos/`}>View all videos →</a>
+    </div>
+    {
+      latest.length ? (
+        <>
+          <p class="sub">
+            From the public YouTube channel, videos published since June 1, 2026. Each one plays on this site. View counts are YouTube’s and will change.
+          </p>
+          <div class="vgrid">
+            {latest.map((video) => (
+              <VideoCard video={video} showViews showTopic />
+            ))}
+          </div>
+        </>
+      ) : (
+        <div class="empty">
+          <h3>No videos yet</h3>
+          <p>The library fills in when ingest writes the channel catalog. Until then, search and the video pages have nothing to show.</p>
+        </div>
+      )
+    }
+  </section>
+
+  {
+    dsa.length ? (
+      <section class="section wrap" id="series">
+        <div class="section-head">
+          <h2>{dsaTitle}</h2>
+          <a href={`${base}videos/#${dsa[0].series}`}>Video library →</a>
+        </div>
+        <p class="sub">
+          One pattern at a time. Day numbers appear only when that video’s caption or description states the day. Videos without a confirmed YouTube id are not listed.
+        </p>
+        <div class="vgrid tight">
+          {dsa.map((video) => (
+            <VideoCard video={video} />
+          ))}
+        </div>
+      </section>
+    ) : null
+  }
+</Base>
