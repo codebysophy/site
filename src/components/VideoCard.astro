@@ -1,0 +1,58 @@
+---
+import { formatCount, formatDate } from "../lib/format";
+import { topicLabel, type Video } from "../lib/videos";
+import { pagePath } from "../lib/urls";
+
+interface Props {
+  video: Video;
+  seriesTitle?: string | null;
+  showViews?: boolean;
+  showTopic?: boolean;
+}
+const { video, seriesTitle = null, showViews = false, showTopic = false } = Astro.props;
+const href = pagePath(`videos/${video.slug}/`);
+const topic = video.topics[0] ? topicLabel(video.topics[0]) : null;
+const meta = [
+  formatDate(video.date),
+  showTopic && topic ? topic : null,
+  showViews && video.viewCount != null ? `${formatCount(video.viewCount)} views` : null,
+]
+  .filter(Boolean)
+  .join(" · ");
+---
+
+<a
+  class:list={["vcard", { wide: !video.short }]}
+  href={href}
+  data-topics={video.topics.join(" ")}
+  data-series={video.series || ""}
+  data-recent={video.recent ? "1" : "0"}
+  data-date={video.date}
+>
+  {
+    video.youtubeId ? (
+      <img
+        src={video.short ? video.thumbnailVertical : video.thumbnailWide}
+        alt=""
+        width={video.short ? 1080 : 1280}
+        height={video.short ? 1920 : 720}
+        loading="lazy"
+      />
+    ) : (
+      <div class="thumb-ph" aria-hidden="true">
+        {topic || "Video"}
+      </div>
+    )
+  }
+  <div class="body">
+    {
+      video.seriesDay ? (
+        <div class="day">Day {video.seriesDay}</div>
+      ) : showTopic && topic ? (
+        <div class="day">{seriesTitle || topic}</div>
+      ) : null
+    }
+    <h3>{video.title}</h3>
+    {meta ? <div class="m">{meta}</div> : null}
+  </div>
+</a>

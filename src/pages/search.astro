@@ -1,0 +1,289 @@
+---
+import Base from "../layouts/Base.astro";
+import { getSeries, getVideos, orderedTopics, topicLabel } from "../lib/videos";
+
+const videos = await getVideos();
+const series = await getSeries();
+const topics = orderedTopics(videos);
+const seriesOptions = series.filter((item) => videos.some((video) => video.series === item.slug));
+const years = [...new Set(videos.map((video) => video.date.slice(0, 4)))].sort().reverse();
+const description =
+  "Search spoken lines, titles, topics, and descriptions. There is no search server. Pagefind runs in the browser and opens the on-site player at the matching second.";
+const base = import.meta.env.BASE_URL;
+---
+
+<Base
+  title="Search"
+  description={description}
+  path="search/"
+  current="search"
+  pagefindIgnore
+>
+  <div class="wrap sr-layout">
+    <aside class="filters">
+      <h2>Filters</h2>
+      <fieldset data-filter="topic">
+        <legend class="lg">Topic</legend>
+        {
+          topics.map((topic) => (
+            <label>
+              <input type="checkbox" value={topic} /> {topicLabel(topic)}
+            </label>
+          ))
+        }
+      </fieldset>
+      <fieldset data-filter="series">
+        <legend class="lg">Series</legend>
+        {
+          seriesOptions.map((item) => (
+            <label>
+              <input type="checkbox" value={item.slug} /> {item.title}
+            </label>
+          ))
+        }
+      </fieldset>
+      <fieldset data-filter="platform">
+        <legend class="lg">Platform</legend>
+        <label><input type="checkbox" value="youtube" /> YouTube</label>
+        <label><input type="checkbox" value="tiktok" /> TikTok</label>
+        <label><input type="checkbox" value="instagram" /> Instagram</label>
+      </fieldset>
+      <fieldset data-filter="when">
+        <legend class="lg">Date</legend>
+        <label><input type="checkbox" value="last-30-days" /> Last 30 days</label>
+        {years.map((year) => (
+          <label><input type="checkbox" value={year} /> {year}</label>
+        ))}
+        <label><input type="checkbox" value="" data-all-time /> All time</label>
+      </fieldset>
+    </aside>
+    <div class="sr-main">
+      <form class="search-hero" id="search-form" action={`${base}search/`} method="get">
+        <input
+          id="search-q"
+          type="search"
+          name="q"
+          placeholder="Search anything I’ve talked about…"
+          aria-label="Search anything I’ve talked about"
+        />
+        <button type="submit">Search</button>
+      </form>
+      <p class="pagefind-note">
+        <strong>How search works on GitHub Pages.</strong> There is no search server. At build time, Pagefind indexes transcript segments — each segment stores the video’s YouTube id and a start time in seconds. A result is a moment: open it and the on-site player is cued to that line. Title and description matches are labeled when no spoken line hit.
+      </p>
+      <div class="sr-head">
+        <h1 id="search-heading">Search</h1>
+        <p id="search-summary">{description}</p>
+      </div>
+      <div id="search-featured"></div>
+      <div id="search-results"></div>
+      <noscript>
+        <p>Search runs in the browser after the page loads. The transcripts themselves are on each video page.</p>
+      </noscript>
+    </div>
+  </div>
+</Base>
+
+<script>
+  const base = import.meta.env.BASE_URL;
+  const form = document.querySelector<HTMLFormElement>("#search-form");
+  const input = document.querySelector<HTMLInputElement>("#search-q");
+  const heading = document.querySelector("#search-heading");
+  const summary = document.querySelector("#search-summary");
+  const featured = document.querySelector("#search-featured");
+  const results = document.querySelector("#search-results");
+  if (!form || !input || !heading || !summary || !featured || !results) {
+    throw new Error("Search page is missing its markup.");
+  }
+
+  const initial = new URLSearchParams(window.location.search).get("q") || "";
+  input.value = initial;
+  const headerInput = document.querySelector<HTMLInputElement>(".header-search input");
+  if (headerInput) headerInput.value = initial;
+
+  type Meta = Record<string, string | string[] | undefined>;
+  type Hit = {
+    url?: string;
+    excerpt?: string;
+    meta?: Meta;
+    filters?: Record<string, string[]>;
+  };
+
+  function metaValue(hit: Hit, key: string): string {
+    const value = hit.meta?.[key];
+    if (Array.isArray(value)) return value.filter(Boolean).join(" ");
+    return value || "";
+  }
+
+  function escapeHtml(value: string): string {
+    return value
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function highlight(text: string, query: string): string {
+    const terms = query.trim().split(/\s+/).filter((term) => term.length > 1);
+    const safe = escapeHtml(text);
+    if (!terms.length) return safe;
+    const pattern = new RegExp(terms.map((term) => term.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|"), "ig");
+    return safe.replace(pattern, (match) => `<mark>${match}</mark>`);
+  }
+
+  function fmt(seconds: number): string {
+    const total = Math.max(0, Math.round(seconds));
+    return `${Math.floor(total / 60)}:${String(total % 60).padStart(2, "0")}`;
+  }
+
+  function checked(name: string): string[] {
+    return Array.from(document.querySelectorAll<HTMLInputElement>(`fieldset[data-filter="${name}"] input:checked`))
+      .map((inputEl) => inputEl.value)
+      .filter((value) => value && value !== "");
+  }
+
+  function filters(): Record<string, string[]> | undefined {
+    const allTime = document.querySelector<HTMLInputElement>("[data-all-time]")?.checked;
+    const next: Record<string, string[]> = {};
+    const topic = checked("topic");
+    const series = checked("series");
+    const platform = checked("platform");
+    const when = allTime ? [] : checked("when");
+    if (topic.length) next.topic = topic;
+    if (series.length) next.series = series;
+    if (platform.length) next.platform = platform;
+    if (when.length) next.when = when;
+    return Object.keys(next).length ? next : undefined;
+  }
+
+  let pagefind: {
+    search: (query: string, options?: { filters?: Record<string, string[]> }) => Promise<{
+      results: Array<{ data: () => Promise<Hit> }>;
+    }>;
+  } | null = null;
+
+  async function loadPagefind() {
+    if (pagefind) return pagefind;
+    const url = new URL(`${base}pagefind/pagefind.js`, window.location.origin);
+    const mod = (await import(/* @vite-ignore */ url.href)) as {
+      search?: (query: string, options?: { filters?: Record<string, string[]> }) => Promise<{
+        results: Array<{ data: () => Promise<Hit> }>;
+      }>;
+      default?: { search: typeof pagefind extends null ? never : NonNullable<typeof pagefind>["search"] };
+    };
+    pagefind = {
+      search: mod.search || mod.default?.search || (() => Promise.reject(new Error("Pagefind did not load."))),
+    };
+    return pagefind;
+  }
+
+  function videoHref(slug: string, start: string): string {
+    const path = `${base}videos/${slug}/`;
+    return start ? `${path}?start=${encodeURIComponent(start)}` : path;
+  }
+
+  async function run(query: string) {
+    const trimmed = query.trim();
+    const url = new URL(window.location.href);
+    if (trimmed) url.searchParams.set("q", trimmed);
+    else url.searchParams.delete("q");
+    history.replaceState(null, "", url);
+    featured.innerHTML = "";
+    results.innerHTML = "";
+    if (!trimmed) {
+      heading.textContent = "Search";
+      summary.textContent = "Search spoken lines, titles, topics, and descriptions.";
+      return;
+    }
+    heading.textContent = `Moments for “${trimmed}”`;
+    summary.textContent = "Searching…";
+    try {
+      const engine = await loadPagefind();
+      const response = await engine.search(trimmed, { filters: filters() });
+      const hits = await Promise.all(response.results.slice(0, 40).map((result) => result.data()));
+      const moments = hits.filter((hit) => metaValue(hit, "kind").includes("moment") && metaValue(hit, "line"));
+      const titles = hits.filter((hit) => !moments.includes(hit));
+      const momentCount = moments.length;
+      const titleCount = titles.length;
+      summary.textContent = `${momentCount} spoken-line ${momentCount === 1 ? "match" : "matches"} and ${titleCount} title ${titleCount === 1 ? "match" : "matches"}. Click a moment to play the video from that second.`;
+      if (!hits.length) {
+        results.innerHTML = `<div class="empty"><h2>No matches</h2><p>Try another word, or clear a filter. Spoken-line matches need a transcript in the build.</p></div>`;
+        return;
+      }
+      const top = moments[0];
+      if (top) {
+        const start = Number(metaValue(top, "start") || 0);
+        const id = metaValue(top, "youtube");
+        const title = metaValue(top, "title");
+        const line = metaValue(top, "line");
+        const slug = metaValue(top, "slug");
+        featured.innerHTML = `
+          <div class="playing">
+            <div class="player">
+              <iframe title="${escapeHtml(title)}" src="https://www.youtube.com/embed/${encodeURIComponent(id)}?start=${start}&rel=0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+              <span class="cue">Playing from ${fmt(start)}</span>
+            </div>
+            <div class="meta-block">
+              <div class="cue-label">Playing from ${fmt(start)}</div>
+              <h2><a href="${videoHref(slug, String(start))}">${escapeHtml(title)}</a></h2>
+              <p class="meta">${escapeHtml([metaValue(top, "seriesname"), metaValue(top, "date")].filter(Boolean).join(" · "))}</p>
+              <p class="line"><span class="ts">${fmt(start)}</span> <span>${highlight(line, trimmed)}</span></p>
+            </div>
+          </div>`;
+      }
+      const blocks = [...moments, ...titles].map((hit) => {
+        const kind = metaValue(hit, "kind");
+        const isMoment = kind.includes("moment") && metaValue(hit, "line");
+        const start = metaValue(hit, "start");
+        const slug = metaValue(hit, "slug");
+        const title = metaValue(hit, "title") || "Video";
+        const thumb = metaValue(hit, "thumbnail");
+        const line = metaValue(hit, "line");
+        const href = slug ? videoHref(slug, isMoment ? start : "") : hit.url || base;
+        const meta = [metaValue(hit, "seriesname"), metaValue(hit, "date"), metaValue(hit, "kind") === "title" ? "" : ""]
+          .filter(Boolean)
+          .join(" · ");
+        const thumbHtml = thumb
+          ? `<img src="${escapeHtml(thumb)}" alt="" width="1080" height="1920">`
+          : `<div class="thumb-ph" aria-hidden="true">Video</div>`;
+        const body = isMoment
+          ? `<p class="line"><span class="ts">${fmt(Number(start) || 0)}</span> <span>${highlight(line, trimmed)}</span></p>`
+          : `<p class="title-only">Title match only — the transcript for this video is not in the build, or the query matched the title, topic, or description.</p>`;
+        return `<a class="moment" href="${href}">${thumbHtml}<div><h3>${escapeHtml(title)}</h3><div class="meta">${escapeHtml(meta)}</div>${body}</div></a>`;
+      });
+      const label = document.createElement("h2");
+      label.className = "lg";
+      label.textContent = "All matching moments";
+      results.replaceChildren(label);
+      results.insertAdjacentHTML("beforeend", blocks.join(""));
+      if (response.results.length > hits.length) {
+        const more = document.createElement("p");
+        more.className = "sub";
+        more.textContent = `Showing ${hits.length} of ${response.results.length} matches.`;
+        results.append(more);
+      }
+    } catch (error) {
+      summary.textContent = "Search index isn’t available in this preview.";
+      results.innerHTML = `<div class="empty"><h2>Index not built</h2><p>Run <code class="k">npm run build</code> so Pagefind can write the index, then open the preview. ${escapeHtml(error instanceof Error ? error.message : "")}</p></div>`;
+    }
+  }
+
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    void run(input.value);
+  });
+  for (const box of document.querySelectorAll<HTMLInputElement>(".filters input")) {
+    box.addEventListener("change", () => {
+      if (box.hasAttribute("data-all-time") && box.checked) {
+        for (const other of document.querySelectorAll<HTMLInputElement>('fieldset[data-filter="when"] input:not([data-all-time])')) {
+          other.checked = false;
+        }
+      } else if (box.closest('[data-filter="when"]') && !box.hasAttribute("data-all-time") && box.checked) {
+        const all = document.querySelector<HTMLInputElement>("[data-all-time]");
+        if (all) all.checked = false;
+      }
+      if (input.value.trim()) void run(input.value);
+    });
+  }
+  if (initial) void run(initial);
+</script>

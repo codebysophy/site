@@ -1,0 +1,281 @@
+---
+import Base from "../../layouts/Base.astro";
+import { formatDate, formatTimestamp } from "../../lib/format";
+import { videoObjects } from "../../lib/seo";
+import { pagePath } from "../../lib/urls";
+import {
+  getSeries,
+  getVideos,
+  relatedVideos,
+  seriesTitle,
+  topicLabel,
+  type Video,
+} from "../../lib/videos";
+
+export async function getStaticPaths() {
+  const videos = await getVideos();
+  const series = await getSeries();
+  return videos.map((video) => ({
+    params: { slug: video.slug },
+    props: { video, series, related: relatedVideos(videos, video), seriesName: seriesTitle(series, video.series) },
+  }));
+}
+
+interface Props {
+  video: Video;
+  related: Video[];
+  seriesName: string | null;
+}
+const { video, related, seriesName } = Astro.props;
+const series = await getSeries();
+const when = formatDate(video.date);
+const platforms = [
+  video.youtubeId ? { label: "YouTube", href: `https://www.youtube.com/watch?v=${video.youtubeId}` } : null,
+  video.tiktok ? { label: "TikTok", href: video.tiktok.startsWith("http") ? video.tiktok : `https://www.tiktok.com/@codebysophy/video/${video.tiktok}` } : null,
+  video.instagram ? { label: "Instagram", href: video.instagram.startsWith("http") ? video.instagram : `https://www.instagram.com/reel/${video.instagram}/` } : null,
+].filter((item): item is { label: string; href: string } => Boolean(item));
+const also = platforms.filter((item) => item.label !== "YouTube");
+const crumbSeries = seriesName && video.series ? seriesName : null;
+---
+
+<Base
+  title={video.title}
+  description={video.tldr}
+  path={`videos/${video.slug}/`}
+  image={video.thumbnailWide}
+  ogType="video.other"
+  graph={videoObjects(video, series)}
+>
+  <div class="wrap crumbs">
+    <a href={import.meta.env.BASE_URL}>Home</a>
+    <span aria-hidden="true"> / </span>
+    <a href={pagePath("videos/")}>Videos</a>
+    {
+      crumbSeries ? (
+        <>
+          <span aria-hidden="true"> / </span>
+          <a href={pagePath(`videos/#${video.series}`)}>{crumbSeries}</a>
+        </>
+      ) : null
+    }
+    {video.seriesDay ? <span> / Day {video.seriesDay}</span> : null}
+  </div>
+
+  <div class="wrap video-hero" data-has-transcript={video.transcript.length ? "true" : "false"}>
+    <div class:list={["player", { wide: !video.short }]} data-player data-youtube-id={video.youtubeId || ""}>
+      {
+        video.youtubeId ? (
+          <iframe
+            id="yt"
+            title={video.title}
+            src={`https://www.youtube.com/embed/${video.youtubeId}?rel=0`}
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen
+          />
+        ) : (
+          <div class="thumb-ph">No YouTube id</div>
+        )
+      }
+      {video.youtubeId ? <span class="cue" id="cue">Playing from 0:00</span> : null}
+    </div>
+    <div class="vmeta">
+      {
+        seriesName ? (
+          <div class="series">
+            {seriesName}
+            {video.seriesDay ? ` · Day ${video.seriesDay}` : ""}
+          </div>
+        ) : null
+      }
+      <h1>{video.title}</h1>
+      <p class="tldr">{video.tldr}</p>
+      <p class="also-on">
+        {when}
+        {video.youtubeId ? " · plays on this site from YouTube." : " · no on-site player yet."}
+        {
+          also.length ? (
+            <>
+              {" "}
+              Also on{" "}
+              {also.map((item, index) => (
+                <>
+                  {index ? " and " : ""}
+                  <a href={item.href}>{item.label}</a>
+                </>
+              ))}
+              .
+            </>
+          ) : null
+        }
+      </p>
+      <div class="platforms">
+        {platforms.map((item) => <span class="chip">{item.label}</span>)}
+        {video.topics.map((topic) => <span class="chip">{topicLabel(topic)}</span>)}
+      </div>
+      {
+        video.tldrStatus === "draft" ? (
+          <p class="draft-note">Draft for Sophy’s review. This summary is not final teaching copy.</p>
+        ) : null
+      }
+    </div>
+  </div>
+
+  <div class="wrap">
+    {
+      video.codeUrls.length ? (
+        <section class="takeaways">
+          <h2>Code</h2>
+          <ul>
+            {video.codeUrls.map((url) => (
+              <li>
+                <a href={url}>{url.replace("https://github.com/", "")}</a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ) : null
+    }
+
+    <section class="takeaways">
+      <h2>Key takeaways</h2>
+      {
+        video.takeawaysStatus === "draft" ? (
+          <p class="draft-note">Draft for Sophy’s review. These notes are not final teaching copy.</p>
+        ) : null
+      }
+      {
+        video.takeaways.length ? (
+          <ul>
+            {video.takeaways.map((item) => (
+              <li>{item}</li>
+            ))}
+          </ul>
+        ) : (
+          <p class="sub">Key takeaways aren’t published for this video yet. Teaching notes are reviewed before they go up.</p>
+        )
+      }
+    </section>
+
+    <section class="faq">
+      <h2>FAQ</h2>
+      {
+        video.faqStatus === "draft" ? (
+          <p class="draft-note">Draft for Sophy’s review. These answers are not final teaching copy.</p>
+        ) : null
+      }
+      {
+        video.faq.length ? (
+          video.faq.map((item) => (
+            <details>
+              <summary>{item.q}</summary>
+              <p>{item.a}</p>
+            </details>
+          ))
+        ) : (
+          <p class="sub">FAQ isn’t published for this video yet.</p>
+        )
+      }
+    </section>
+
+    <section class="transcript" data-pagefind-ignore>
+      <h2>Transcript</h2>
+      {
+        video.transcript.length ? (
+          <p class="sub">
+            {video.transcriptSource === "approved-mock-captions"
+              ? "Lightly cleaned from the posted captions used in the approved design. Click a line to play from that second."
+              : "Click a line to play from that second in the YouTube embed above."}
+          </p>
+        ) : (
+          <p class="sub">
+            {video.captionsStatus === "blocked" || video.captionsStatus === "not-fetched"
+              ? "A transcript isn’t in this build. YouTube blocked caption download from the builder, so this page does not invent spoken lines. The video still plays above."
+              : "No captions were stored for this video."}
+          </p>
+        )
+      }
+      {
+        video.transcript.map((segment) => (
+          <a class="tx" href={pagePath(`videos/${video.slug}/?start=${segment.start}`)} data-start={segment.start}>
+            <time>{formatTimestamp(segment.start)}</time>
+            <p>{segment.text}</p>
+          </a>
+        ))
+      }
+    </section>
+
+    {
+      related.length ? (
+        <section class="related">
+          <h2>{video.series ? "More in this series" : "Related videos"}</h2>
+          <div class="rel">
+            {related.map((item) => (
+              <a href={pagePath(`videos/${item.slug}/`)}>
+                <img src={item.short ? item.thumbnailVertical : item.thumbnailWide} alt="" width="1080" height="1920" loading="lazy" />
+                <div>
+                  {item.seriesDay ? <div class="day">Day {item.seriesDay}</div> : null}
+                  <strong>{item.title}</strong>
+                </div>
+              </a>
+            ))}
+          </div>
+        </section>
+      ) : null
+    }
+
+    <div class="pagefind-record" data-pagefind-body>
+      <p>{video.title}</p>
+      <p>{video.tldr}</p>
+      <p>{video.description}</p>
+      <p>{video.topics.join(" ")} {seriesName || ""}</p>
+    </div>
+    <div class="pagefind-meta">
+    <span data-pagefind-meta="kind">title</span>
+    <span data-pagefind-meta="slug">{video.slug}</span>
+    <span data-pagefind-meta="title">{video.title}</span>
+    <span data-pagefind-meta="thumbnail">{video.thumbnailVertical}</span>
+    <span data-pagefind-meta="date">{video.date}</span>
+    <span data-pagefind-meta="youtube">{video.youtubeId || ""}</span>
+    <span data-pagefind-meta="seriesname">{seriesName || ""}</span>
+    {video.topics.map((topic) => <span data-pagefind-filter="topic">{topic}</span>)}
+    {video.series ? <span data-pagefind-filter="series">{video.series}</span> : null}
+    <span data-pagefind-filter="platform">youtube</span>
+    <span data-pagefind-filter="when">{video.date.slice(0, 4)}</span>
+    {video.recent ? <span data-pagefind-filter="when">last-30-days</span> : null}
+    </div>
+  </div>
+
+  <script>
+    const player = document.querySelector("[data-player]");
+    const iframe = document.querySelector<HTMLIFrameElement>("#yt");
+    if (player && iframe) {
+      const id = player.getAttribute("data-youtube-id") || "";
+      const cue = document.getElementById("cue");
+      const fmt = (seconds: number) => {
+        const total = Math.max(0, Math.round(seconds));
+        return `${Math.floor(total / 60)}:${String(total % 60).padStart(2, "0")}`;
+      };
+      const apply = (start: string | null) => {
+        const seconds = Math.max(0, Math.round(Number(start) || 0));
+        iframe.src = `https://www.youtube.com/embed/${id}?start=${seconds}&rel=0`;
+        if (cue) cue.textContent = `Playing from ${fmt(seconds)}`;
+        for (const link of document.querySelectorAll("a.tx")) {
+          link.classList.toggle("on", Number(link.getAttribute("data-start")) === seconds);
+        }
+        const url = new URL(window.location.href);
+        if (seconds) url.searchParams.set("start", String(seconds));
+        else url.searchParams.delete("start");
+        history.replaceState(null, "", url);
+      };
+      const initial = new URLSearchParams(window.location.search).get("start");
+      if (initial) apply(initial);
+      for (const link of document.querySelectorAll("a.tx")) {
+        link.addEventListener("click", (event) => {
+          event.preventDefault();
+          apply(link.getAttribute("data-start"));
+          iframe.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        });
+      }
+    }
+  </script>
+</Base>

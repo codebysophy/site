@@ -1,0 +1,126 @@
+#!/usr/bin/env node
+/**
+ * Checks the built site for SEO/AEO fields, the Pagefind index, and the
+ * project-site base path. This is the local stand-in for Google's Rich
+ * Results Test, which needs a public URL.
+ */
+import { readFile, readdir, stat } from "node:fs/promises";
+import path from "node:path";
+import { siteConfig } from "../site.config.mjs";
+
+const root = path.resolve(import.meta.dirname, "..");
+const dist = path.join(root, "dist");
+const base = siteConfig.base === "/" ? "" : siteConfig.base.replace(/\/$/, "");
+const origin = siteConfig.url.replace(/\/$/, "");
+const errors = [];
+
+async function read(rel) {
+  return readFile(path.join(dist, rel), "utf8");
+}
+
+function must(condition, message) {
+  if (!condition) errors.push(message);
+}
+
+const home = await read("index.html");
+must(home.includes("Search everything I’ve talked about."), "home hero is missing");
+must(home.includes('lang="en"'), "home is missing lang=en");
+must(home.includes("SearchAction"), "home is missing SearchAction");
+must(!/engineering older sis|older sis|we do not gatekeep/i.test(home), "home contains forbidden copy");
+
+const robots = await read("robots.txt");
+for (const bot of ["GPTBot", "ChatGPT-User", "PerplexityBot", "ClaudeBot", "anthropic-ai", "Google-Extended"]) {
+  must(robots.includes(`User-agent: ${bot}`), `robots.txt missing ${bot}`);
+}
+must(/#\s*User-agent:\s*CCBot/.test(robots), "CCBot should stay commented");
+must(/#\s*User-agent:\s*Bytespider/.test(robots), "Bytespider should stay commented");
+must(/#\s*User-agent:\s*Applebot-Extended/.test(robots), "Applebot-Extended should stay commented");
+must(robots.includes("llms.txt"), "robots.txt should point at llms.txt");
+must(robots.includes("host root"), "robots.txt should document the project-site limitation");
+must(robots.includes(`${origin}${base}/sitemap.xml`), "robots.txt sitemap URL is wrong");
+must(robots.includes(`${origin}${base}/sitemap-video.xml`), "robots.txt video sitemap URL is wrong");
+
+const sitemap = await read("sitemap.xml");
+must(sitemap.includes(`${origin}${base}/videos/two-pointers/`), "sitemap missing Day 3");
+must(!sitemap.includes("/moments/"), "sitemap should not list moment stubs");
+
+const videoSitemap = await read("sitemap-video.xml");
+must(videoSitemap.includes("https://www.youtube.com/embed/cnMjUcAJ3fw"), "video sitemap player_loc");
+must(!/googlevideo\.com|\.mp4/.test(videoSitemap), "video sitemap must not host an mp4");
+must(videoSitemap.includes("<video:title>"), "video sitemap missing titles");
+
+const llms = await read("llms.txt");
+must(llms.includes("codebysophy"), "llms.txt missing");
+must(llms.includes("/videos/two-pointers/"), "llms.txt missing Day 3");
+
+const rss = await read("rss.xml");
+must(rss.includes("<item>"), "rss missing items");
+
+await stat(path.join(dist, "pagefind/pagefind.js"));
+const day3 = await read("videos/two-pointers/index.html");
+must(day3.includes('lang="en"'), "Day 3 missing lang");
+must(day3.includes("<h1>"), "Day 3 missing h1");
+must((day3.match(/<h1[\s>]/g) || []).length === 1, "Day 3 should have one h1");
+must(day3.includes(`${origin}${base}/videos/two-pointers/`), "Day 3 canonical");
+must(day3.includes("youtube.com/embed/cnMjUcAJ3fw"), "Day 3 embed");
+must(day3.includes('"@type":"VideoObject"') || day3.includes('"@type": "VideoObject"'), "Day 3 VideoObject");
+must(day3.includes("two pointers"), "Day 3 transcript text");
+must(day3.includes("Clip"), "Day 3 Clip markup");
+must(day3.includes("FAQPage"), "Day 3 FAQPage");
+must(day3.includes("Draft for Sophy"), "Day 3 draft label");
+for (const field of ["uploadDate", "thumbnailUrl", "embedUrl", "description"]) {
+  must(day3.includes(field), `Day 3 VideoObject missing ${field}`);
+}
+const ldMatch = day3.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
+must(ldMatch, "Day 3 JSON-LD missing");
+if (ldMatch) {
+  const graph = JSON.parse(ldMatch[1]);
+  const videoObject = graph["@graph"].find((node) => node["@type"] === "VideoObject");
+  must(videoObject?.name && videoObject.embedUrl && videoObject.uploadDate, "VideoObject fields incomplete");
+  must(Array.isArray(videoObject?.hasPart) && videoObject.hasPart.length >= 5, "Clip hasPart is thin");
+  must(videoObject.hasPart.every((clip) => String(clip.url).includes("start=")), "Clip URLs need ?start=");
+}
+
+const moment = await read("moments/two-pointers/10/index.html");
+must(moment.includes("noindex"), "moment page should be noindex");
+must(moment.includes("data-pagefind-body"), "moment page should be indexed by Pagefind");
+must(moment.includes("start="), "moment canonical should deep-link");
+
+const library = await read("videos/index.html");
+must(library.includes("not the full channel history") || library.includes("since June 1, 2026"), "library scope copy");
+must(library.includes("CollectionPage"), "library CollectionPage");
+
+const videoDirs = await readdir(path.join(dist, "videos"), { withFileTypes: true });
+for (const entry of videoDirs) {
+  if (!entry.isDirectory()) continue;
+  const html = await read(`videos/${entry.name}/index.html`);
+  if (/engineering older sis|older sis|we do not gatekeep/i.test(html)) {
+    errors.push(`${entry.name} contains forbidden copy`);
+  }
+  const match = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
+  if (!match) {
+    errors.push(`${entry.name} missing JSON-LD`);
+    continue;
+  }
+  const data = JSON.parse(match[1]);
+  const videoObject = data["@graph"]?.find((node) => node["@type"] === "VideoObject");
+  if (!videoObject) {
+    errors.push(`${entry.name} missing VideoObject`);
+    continue;
+  }
+  for (const field of ["name", "description", "thumbnailUrl", "uploadDate", "embedUrl"]) {
+    if (!videoObject[field]) errors.push(`${entry.name} VideoObject missing ${field}`);
+  }
+  if (!String(videoObject.embedUrl).includes("youtube.com/embed/")) {
+    errors.push(`${entry.name} embedUrl is not a YouTube embed`);
+  }
+  if (!html.includes('rel="canonical"')) errors.push(`${entry.name} missing canonical`);
+  const hasTranscript = html.includes('data-has-transcript="true"');
+  if (hasTranscript && !videoObject.transcript) errors.push(`${entry.name} transcript missing from VideoObject`);
+}
+
+if (errors.length) {
+  console.error(errors.join("\n"));
+  process.exit(1);
+}
+console.log("Build OK.");
