@@ -9,9 +9,9 @@ export const GET: APIRoute = async () => {
   const lines = [
     "# codebysophy",
     "",
-    "> Searchable library of Sophia Minaya’s public teaching videos. Titles, descriptions, and transcripts for videos published on YouTube since June 1, 2026. Videos play on this site through official YouTube embeds.",
+    "> Searchable library of Sophia’s public teaching videos. Titles, descriptions, and transcripts for videos published on YouTube since June 1, 2026. Videos play on this site through official YouTube embeds.",
     "",
-    "## Who is Sophia Minaya",
+    "## Who is Sophia M.",
     profile.subtitle,
     "",
     ...profile.bio,

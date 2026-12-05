@@ -57,4 +57,4 @@ None.
 
 ## Voice
 
-The About page uses Sophia Minaya’s official bio. The home page keeps “your engineering older sis” and “we do not gatekeep tech over here” as a small tagline under the photo. Those phrases stay off the video pages.
+The About page uses Sophia’s official bio. The home page keeps “your engineering older sis” and “we do not gatekeep tech over here” as a small tagline under the photo. Those phrases stay off the video pages.

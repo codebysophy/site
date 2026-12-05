@@ -1,17 +1,17 @@
 {
-  "name": "Sophia Minaya",
-  "alternateName": ["codebysophy", "Sophy"],
+  "name": "Sophia M.",
+  "alternateName": ["Sophy", "codebysophy"],
   "email": "codebysophy@gmail.com",
   "jobTitle": "Senior Software Engineer and Developer Advocate, Java in Education",
   "worksFor": "Oracle",
   "alumniOf": "University of California, Irvine",
   "subtitle": "Senior Software Engineer and Developer Advocate, Java in Education | Java Platform Group, Oracle",
   "photo": "sophy.jpg",
-  "photoAlt": "Sophia Minaya, codebysophy",
+  "photoAlt": "Sophia M., codebysophy",
   "tagline": ["your engineering older sis", "we do not gatekeep tech over here"],
-  "homeBio": "Sophia Minaya is a senior software engineer and Developer Advocate for Java in Education at Oracle. As @codebysophy she breaks down technical topics and gives candid advice on breaking into tech to more than 58,000 students and working engineers.",
+  "homeBio": "Sophia is a senior software engineer and Developer Advocate for Java in Education at Oracle. As @codebysophy she breaks down technical topics and gives candid advice on breaking into tech to more than 58,000 students and working engineers.",
   "bio": [
-    "Sophia Minaya is a senior software engineer and Developer Advocate for Java in Education within the Java Platform Group at Oracle, home to the platform that runs more than 73 billion Java Virtual Machines worldwide. Sophia leads the student to early-career engineer pipeline focusing on teaching students how software gets shipped, how to build with hardware, and how to craft the kind of engineering that transforms industries.",
+    "Sophia is a senior software engineer and Developer Advocate for Java in Education within the Java Platform Group at Oracle, home to the platform that runs more than 73 billion Java Virtual Machines worldwide. Sophia leads the student to early-career engineer pipeline focusing on teaching students how software gets shipped, how to build with hardware, and how to craft the kind of engineering that transforms industries.",
     "Underlying all of it is a conviction that learning to code still matters in the age of AI, and that the harder, more interesting question is how to learn intelligently alongside these tools rather than in place of them. Her aim is for students to enter the field as engineers who can reason about systems, not just prompt models.",
     "That message travels through Java's official developer channels, campus and conference engagement, and her own platform. As @codebysophy, she has built an audience of more than 58,000 students and working engineers, breaking down technical topics alongside candid advice on breaking into the tech industry. In partnership with Hackster, the world's largest community for learning, programming, and building with hardware, at more than 2.3 million members, she leads Java-based hackathons that give computer science students hands-on experience building real projects with modern Java and hardware.",
     "Sophia brings more than seven years of software engineering experience to the role. Before Oracle, she was at Goldman Sachs, advancing from Analyst to Vice President, where she led site reliability engineering and observability for a core engineering team behind a product processing billions of dollars. She also helped establish and sustain the firm's engineering partnerships with student organizations and universities, particularly through its Salt Lake City office, the work that first pulled her toward education.",
@@ -22,22 +22,22 @@
     {
       "name": "Learn.java",
       "href": "https://learn.java",
-      "text": "Java's official developer channel."
+      "text": "for students and educators learning and teaching Java"
     },
     {
       "name": "Learn Java on YouTube",
       "href": "https://youtube.com/@learn-java",
-      "text": "Java's official developer channel."
+      "text": "official Learn.java video lessons"
     },
     {
       "name": "Java on Hackster",
       "href": "https://www.hackster.io/java",
-      "text": "The world's largest community for learning, programming, and building with hardware, at more than 2.3 million members."
+      "text": "Java-based hackathons and hardware projects on Hackster"
     },
     {
       "name": "Dev.java",
       "href": "https://dev.java",
-      "text": "Java's official developer channel."
+      "text": "for professional Java developers"
     }
   ],
   "socials": [
@@ -64,8 +64,8 @@
   ],
   "faq": [
     {
-      "q": "Who is Sophia Minaya?",
-      "a": "Sophia Minaya is a senior software engineer and Developer Advocate for Java in Education within the Java Platform Group at Oracle, home to the platform that runs more than 73 billion Java Virtual Machines worldwide."
+      "q": "Who is Sophia?",
+      "a": "Sophia is a senior software engineer and Developer Advocate for Java in Education within the Java Platform Group at Oracle, home to the platform that runs more than 73 billion Java Virtual Machines worldwide."
     },
     {
       "q": "What does she lead?",
