@@ -8,7 +8,7 @@ const topics = orderedTopics(videos);
 const seriesOptions = series.filter((item) => videos.some((video) => video.series === item.slug));
 const years = [...new Set(videos.map((video) => video.date.slice(0, 4)))].sort().reverse();
 const description =
-  "Search spoken lines, titles, topics, and descriptions. There is no search server. Pagefind runs in the browser and opens the on-site player at the matching second.";
+  "Search everything I’ve talked about: spoken lines, titles, and topics. Jump straight to the moment.";
 const base = import.meta.env.BASE_URL;
 ---
 
@@ -68,9 +68,6 @@ const base = import.meta.env.BASE_URL;
         />
         <button type="submit">Search</button>
       </form>
-      <p class="pagefind-note">
-        <strong>How search works on GitHub Pages.</strong> There is no search server. At build time, Pagefind indexes transcript segments — each segment stores the video’s YouTube id and a start time in seconds. A result is a moment: open it and the on-site player is cued to that line. Title and description matches are labeled when no spoken line hit.
-      </p>
       <div class="sr-head">
         <h1 id="search-heading">Search</h1>
         <p id="search-summary">{description}</p>
@@ -172,7 +169,7 @@ const base = import.meta.env.BASE_URL;
       default?: { search: typeof pagefind extends null ? never : NonNullable<typeof pagefind>["search"] };
     };
     pagefind = {
-      search: mod.search || mod.default?.search || (() => Promise.reject(new Error("Pagefind did not load."))),
+      search: mod.search || mod.default?.search || (() => Promise.reject(new Error("Search did not load."))),
     };
     return pagefind;
   }
@@ -192,7 +189,7 @@ const base = import.meta.env.BASE_URL;
     results.innerHTML = "";
     if (!trimmed) {
       heading.textContent = "Search";
-      summary.textContent = "Search spoken lines, titles, topics, and descriptions.";
+      summary.textContent = "Search everything I’ve talked about: spoken lines, titles, and topics. Jump straight to the moment.";
       return;
     }
     heading.textContent = `Moments for “${trimmed}”`;
@@ -205,9 +202,9 @@ const base = import.meta.env.BASE_URL;
       const titles = hits.filter((hit) => !moments.includes(hit));
       const momentCount = moments.length;
       const titleCount = titles.length;
-      summary.textContent = `${momentCount} spoken-line ${momentCount === 1 ? "match" : "matches"} and ${titleCount} title ${titleCount === 1 ? "match" : "matches"}. Click a moment to play the video from that second.`;
+      summary.textContent = `${momentCount} spoken-line ${momentCount === 1 ? "match" : "matches"} and ${titleCount} title ${titleCount === 1 ? "match" : "matches"}. Open one to jump to that part of the video.`;
       if (!hits.length) {
-        results.innerHTML = `<div class="empty"><h2>No matches</h2><p>Try another word, or clear a filter. Spoken-line matches need a transcript in the build.</p></div>`;
+        results.innerHTML = `<div class="empty"><h2>No matches</h2><p>Try another word, or clear a filter.</p></div>`;
         return;
       }
       const top = moments[0];
@@ -248,7 +245,7 @@ const base = import.meta.env.BASE_URL;
           : `<div class="thumb-ph" aria-hidden="true">Video</div>`;
         const body = isMoment
           ? `<p class="line"><span class="ts">${fmt(Number(start) || 0)}</span> <span>${highlight(line, trimmed)}</span></p>`
-          : `<p class="title-only">Title match only — the transcript for this video is not in the build, or the query matched the title, topic, or description.</p>`;
+          : `<p class="title-only">Title match only — this hit is the title, topic, or description.</p>`;
         return `<a class="moment" href="${href}">${thumbHtml}<div><h3>${escapeHtml(title)}</h3><div class="meta">${escapeHtml(meta)}</div>${body}</div></a>`;
       });
       const label = document.createElement("h2");
@@ -262,9 +259,9 @@ const base = import.meta.env.BASE_URL;
         more.textContent = `Showing ${hits.length} of ${response.results.length} matches.`;
         results.append(more);
       }
-    } catch (error) {
-      summary.textContent = "Search index isn’t available in this preview.";
-      results.innerHTML = `<div class="empty"><h2>Index not built</h2><p>Run <code class="k">npm run build</code> so Pagefind can write the index, then open the preview. ${escapeHtml(error instanceof Error ? error.message : "")}</p></div>`;
+    } catch {
+      summary.textContent = "Search isn’t available right now.";
+      results.innerHTML = `<div class="empty"><h2>Search isn’t available right now.</h2><p>Try again in a moment.</p></div>`;
     }
   }
 

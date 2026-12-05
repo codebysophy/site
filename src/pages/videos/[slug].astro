@@ -73,7 +73,7 @@ const crumbSeries = seriesName && video.series ? seriesName : null;
             allowfullscreen
           />
         ) : (
-          <div class="thumb-ph">No YouTube id</div>
+          <div class="thumb-ph">Video</div>
         )
       }
       {video.youtubeId ? <span class="cue" id="cue">Playing from 0:00</span> : null}
@@ -182,15 +182,11 @@ const crumbSeries = seriesName && video.series ? seriesName : null;
       {
         video.transcript.length ? (
           <p class="sub">
-            {video.transcriptSource === "approved-mock-captions"
-              ? "Lightly cleaned from the posted captions used in the approved design. Click a line to play from that second."
-              : "Click a line to play from that second in the YouTube embed above."}
+            Click a line to play from that second.
           </p>
         ) : (
           <p class="sub">
-            {video.captionsStatus === "blocked" || video.captionsStatus === "not-fetched"
-              ? "A transcript isn’t in this build. YouTube blocked caption download from the builder, so this page does not invent spoken lines. The video still plays above."
-              : "No captions were stored for this video."}
+            A transcript isn’t available for this video yet. The video still plays above.
           </p>
         )
       }

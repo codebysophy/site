@@ -1,8 +1,6 @@
 ---
 import Base from "../layouts/Base.astro";
 import VideoCard from "../components/VideoCard.astro";
-import { loadGithubActivity } from "../lib/github";
-import { formatDate } from "../lib/format";
 import { readNow } from "../lib/now";
 import followers from "../data/followers.json";
 import { getSeries, getVideos, seriesTitle } from "../lib/videos";
@@ -11,7 +9,6 @@ import { pagePath } from "../lib/urls";
 const videos = await getVideos();
 const series = await getSeries();
 const now = readNow();
-const activity = await loadGithubActivity();
 const latest = videos.slice(0, 4);
 const dsa = videos
   .filter((video) => video.series === "dsa-toddler")
@@ -65,7 +62,6 @@ const chips = ["two pointers", "hashmap", "career fair", "binary search", "learn
 
   <section class="section wrap" id="now">
     <h2>What I’m working on now</h2>
-    <p class="sub">From now.md, plus public GitHub activity for @codebysophy when the API responds at build time.</p>
     <div class="now">
       {
         now.map((item) => (
@@ -85,22 +81,6 @@ const chips = ["two pointers", "hashmap", "career fair", "binary search", "learn
         ))
       }
     </div>
-    {
-      activity.length ? (
-        <div class="activity">
-          <h3>Recent public GitHub</h3>
-          <ul>
-            {activity.map((repo) => (
-              <li>
-                <a href={repo.url}>{repo.name}</a>
-                {repo.description ? <span> — {repo.description}</span> : null}
-                <div class="m">Pushed {formatDate(repo.pushedAt.slice(0, 10))}</div>
-              </li>
-            ))}
-          </ul>
-        </div>
-      ) : null
-    }
   </section>
 
   <section class="section wrap" id="latest">
@@ -123,7 +103,7 @@ const chips = ["two pointers", "hashmap", "career fair", "binary search", "learn
       ) : (
         <div class="empty">
           <h3>No videos yet</h3>
-          <p>The library fills in when ingest writes the channel catalog. Until then, search and the video pages have nothing to show.</p>
+          <p>Nothing is in the library yet.</p>
         </div>
       )
     }
@@ -136,9 +116,7 @@ const chips = ["two pointers", "hashmap", "career fair", "binary search", "learn
           <h2>{dsaTitle}</h2>
           <a href={`${base}videos/#${dsa[0].series}`}>Video library →</a>
         </div>
-        <p class="sub">
-          One pattern at a time. Day numbers appear only when that video’s caption or description states the day. Videos without a confirmed YouTube id are not listed.
-        </p>
+        <p class="sub">One pattern at a time.</p>
         <div class="vgrid tight">
           {dsa.map((video) => (
             <VideoCard video={video} />
