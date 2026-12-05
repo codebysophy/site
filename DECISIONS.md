@@ -4,9 +4,9 @@ Confirmed for the MVP (CBS-SITE-1). Change these here before changing the site.
 
 ## Domain and repo
 
-- v1 URL is the GitHub Pages project site `https://codebysophy.github.io/codebysophy-website/`.
+- v1 URL is the GitHub Pages project site `https://codebysophy.github.io/site/`.
 - `codebysophy.dev` is not a blocker. Moving to a custom domain is one edit in `site.config.mjs` (`url` and `base`).
-- The repo is `codebysophy/codebysophy-website`.
+- The repo is `codebysophy/site`.
 - While this repository is private on the GitHub free plan, Pages will not publish. The workflow is in place for when the repo is public again, or the account is on GitHub Pro.
 
 ## What is in the library
@@ -47,9 +47,9 @@ Series:
 
 The hero and footer use the Nov 2026 follower figures from the approved tickets: TikTok 63.5k, Instagram ~6k, YouTube ~3.5k. They are labeled “as of Nov 2026”. Video view counts come from the watch page or the RSS feed at ingest time.
 
-## License
+## Rights
 
-`LICENSE` is MIT (`SPDX-License-Identifier: MIT`) for the website source, so this repo is not all-rights-reserved by omission. Video titles, descriptions, and transcripts remain Sophy’s. She can replace this license.
+There is no open-source license. The package is marked `UNLICENSED`. The site source, video titles, descriptions, and transcripts are all rights reserved.
 
 ## Analytics
 

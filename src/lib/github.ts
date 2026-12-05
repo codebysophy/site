@@ -15,7 +15,7 @@ export async function loadGithubActivity(): Promise<GithubRepo[]> {
       {
         headers: {
           Accept: "application/vnd.github+json",
-          "User-Agent": "codebysophy-website",
+          "User-Agent": "codebysophy-site",
         },
         signal: controller.signal,
       },

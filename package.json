@@ -1,7 +1,8 @@
 {
-  "name": "codebysophy-website",
+  "name": "site",
   "version": "0.1.0",
   "private": true,
+  "license": "UNLICENSED",
   "type": "module",
   "description": "Searchable video library for codebysophy. Static Astro site with moment-level Pagefind search.",
   "engines": {

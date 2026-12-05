@@ -5,7 +5,7 @@
  *
  * GitHub Pages project site (current):
  *   url:  'https://codebysophy.github.io'
- *   base: '/codebysophy-website'
+ *   base: '/site'
  *
  * Custom domain later (for example https://codebysophy.dev):
  *   url:  'https://codebysophy.dev'
@@ -17,5 +17,5 @@
  */
 export const siteConfig = {
   url: "https://codebysophy.github.io",
-  base: "/codebysophy-website",
+  base: "/site",
 };

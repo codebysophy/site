@@ -2,7 +2,7 @@
 
 Search everything I’ve talked about. A static video library for the public YouTube channel [@codebysophy](https://www.youtube.com/@codebysophy): transcripts where we have them, titles, descriptions, and an on-site YouTube player that can start at a spoken line.
 
-The planned public URL is `https://codebysophy.github.io/codebysophy-website/`.
+The planned public URL is `https://codebysophy.github.io/site/`.
 
 ## Stack
 
@@ -15,7 +15,7 @@ Astro (static) + MDX + TypeScript + Tailwind CSS + Pagefind. No server. Search r
 ```js
 // GitHub Pages project site (current)
 url: "https://codebysophy.github.io",
-base: "/codebysophy-website",
+base: "/site",
 
 // Later, for example codebysophy.dev
 url: "https://codebysophy.dev",
@@ -29,7 +29,7 @@ Canonical URLs, the sitemap, the video sitemap, RSS, `llms.txt`, and `robots.txt
 ```bash
 npm install
 npm run build      # astro build, then Pagefind
-npm run preview    # http://127.0.0.1:4321/codebysophy-website/
+npm run preview    # http://127.0.0.1:4321/site/
 ```
 
 `npm test` checks the ingest helpers. `npm run verify:content` checks the committed catalog. `npm run verify:build` checks the built HTML (canonicals, VideoObject, Clip, sitemaps, crawler policy).
@@ -75,7 +75,7 @@ Pull requests run `.github/workflows/ci.yml` and upload a `site-preview` artifac
 
 ### `robots.txt` on a project site
 
-Crawlers only read `robots.txt` from the host root (`https://codebysophy.github.io/robots.txt`). This project site serves it at `https://codebysophy.github.io/codebysophy-website/robots.txt`, so Google will not apply the allow rules or the sitemap lines until a custom domain serves the same files at `/`. The generated `robots.txt` says this in a comment. Switching `site.config.mjs` to that domain puts `robots.txt`, both sitemaps, and `llms.txt` on the host root.
+Crawlers only read `robots.txt` from the host root (`https://codebysophy.github.io/robots.txt`). This project site serves it at `https://codebysophy.github.io/site/robots.txt`, so Google will not apply the allow rules or the sitemap lines until a custom domain serves the same files at `/`. The generated `robots.txt` says this in a comment. Switching `site.config.mjs` to that domain puts `robots.txt`, both sitemaps, and `llms.txt` on the host root.
 
 ## Secrets
 
@@ -89,7 +89,7 @@ No other API keys. There is no analytics tag.
 
 Home, video library (series and topic filters, plus last-30-days), video pages with a YouTube embed and `?start=` seeking, moment search, `now.md` plus public GitHub activity for `@codebysophy`, and the SEO/AEO baseline (VideoObject, Clip, sitemaps, RSS, `llms.txt`, crawler policy).
 
-Details and the open choices (license, crawler training bots, domain) are in [`DECISIONS.md`](DECISIONS.md).
+Details and the open choices (crawler training bots, domain) are in [`DECISIONS.md`](DECISIONS.md). The work is all rights reserved. There is no open-source license file.
 
 ## Known gaps
 
