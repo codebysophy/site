@@ -1,8 +1,8 @@
 ---
 items:
-  - meta: Starting Dec 14
-    title: "Techmas 2026: build a live Java + AI app by Christmas, one day at a time"
-    text: "Monday, Dec 14, through Friday, Dec 25."
+  - meta: Dec 1 to Dec 25
+    title: Techmas 2026
+    text: "A free 25-day advent build to plan, code, and deploy a live 2027 goal tracker with Java, Spring Boot, AI, and Oracle Cloud by Christmas."
     links:
       - href: https://codebysophy.github.io/techmas-2026/
         label: Techmas site

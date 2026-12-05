@@ -35,6 +35,15 @@ must(!home.includes(familyName), "home should not use the family name");
 must(home.includes("More about me"), "home about link");
 must(home.includes("mailto:codebysophy@gmail.com"), "home contact email");
 must(home.includes("https://www.linkedin.com/in/sophia-minaya/"), "home LinkedIn");
+must(home.includes("Dec 1 to Dec 25"), "Techmas dates");
+must(home.includes("A free 25-day advent build to plan, code, and deploy a live 2027 goal tracker"), "Techmas description");
+const oldTechmasDate = ["Dec", "14"].join(" ");
+const oldTechmasMonth = ["December", "14"].join(" ");
+const oldTechmasLength = ["12", "days"].join(" ");
+must(
+  !home.includes(oldTechmasDate) && !home.includes(oldTechmasMonth) && !new RegExp(oldTechmasLength, "i").test(home),
+  "Techmas should not use the old dates",
+);
 must(home.includes("https://codebysophy.github.io/techmas-2026/"), "Techmas card should link the live site");
 must(home.includes("https://www.youtube.com/@Learn-Java"), "learn.java card should link LearnJava on YouTube");
 must(home.includes("Senior Software Engineer and Developer Advocate, Java in Education"), "Person jobTitle");
