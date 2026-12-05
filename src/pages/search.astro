@@ -176,7 +176,7 @@ const base = import.meta.env.BASE_URL;
 
   function videoHref(slug: string, start: string): string {
     const path = `${base}videos/${slug}/`;
-    return start ? `${path}?start=${encodeURIComponent(start)}` : path;
+    return start ? `${path}?t=${encodeURIComponent(start)}` : path;
   }
 
   async function run(query: string) {

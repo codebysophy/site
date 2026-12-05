@@ -192,7 +192,7 @@ const crumbSeries = seriesName && video.series ? seriesName : null;
       }
       {
         video.transcript.map((segment) => (
-          <a class="tx" href={pagePath(`videos/${video.slug}/?start=${segment.start}`)} data-start={segment.start}>
+          <a class="tx" href={pagePath(`videos/${video.slug}/?t=${segment.start}`)} data-start={segment.start}>
             <time>{formatTimestamp(segment.start)}</time>
             <p>{segment.text}</p>
           </a>
@@ -259,11 +259,13 @@ const crumbSeries = seriesName && video.series ? seriesName : null;
           link.classList.toggle("on", Number(link.getAttribute("data-start")) === seconds);
         }
         const url = new URL(window.location.href);
-        if (seconds) url.searchParams.set("start", String(seconds));
-        else url.searchParams.delete("start");
+        url.searchParams.delete("start");
+        if (seconds) url.searchParams.set("t", String(seconds));
+        else url.searchParams.delete("t");
         history.replaceState(null, "", url);
       };
-      const initial = new URLSearchParams(window.location.search).get("start");
+      const params = new URLSearchParams(window.location.search);
+      const initial = params.get("t") || params.get("start");
       if (initial) apply(initial);
       for (const link of document.querySelectorAll("a.tx")) {
         link.addEventListener("click", (event) => {

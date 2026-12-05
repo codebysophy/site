@@ -1,8 +1,9 @@
 ---
 import Base from "../layouts/Base.astro";
 import VideoCard from "../components/VideoCard.astro";
-import { readNow } from "../lib/now";
+import { nowLinks, readNow } from "../lib/now";
 import followers from "../data/followers.json";
+import profile from "../data/profile.json";
 import { getSeries, getVideos, seriesTitle } from "../lib/videos";
 import { pagePath } from "../lib/urls";
 
@@ -29,9 +30,20 @@ const chips = ["two pointers", "hashmap", "career fair", "binary search", "learn
   pagefindIgnore
 >
   <section class="hero wrap">
-    <div class="kicker">A searchable video library</div>
-    <h1>Search everything I’ve talked about.</h1>
-    <p class="lede">{description}</p>
+    <div class="hero-row">
+      <div>
+        <div class="kicker">A searchable video library</div>
+        <h1>Search everything I’ve talked about.</h1>
+        <p class="lede">{description}</p>
+      </div>
+      <div class="portrait-block">
+        <img class="portrait" src={`${base}${profile.photo}`} alt={profile.photoAlt} width="460" height="460" loading="eager" />
+        <p class="tagline">
+          {profile.tagline[0]}<br />
+          {profile.tagline[1]}
+        </p>
+      </div>
+    </div>
     <form class="search-hero" action={`${base}search/`} method="get">
       <input
         type="search"
@@ -70,12 +82,13 @@ const chips = ["two pointers", "hashmap", "career fair", "binary search", "learn
             <h3>{item.title}</h3>
             <p>
               {item.text}
-              {item.href && item.linkLabel ? (
+              {nowLinks(item).map((link, index) => (
                 <>
-                  {" "}
-                  <a href={item.href}><code class="k">{item.linkLabel}</code></a>.
+                  {index ? " · " : " "}
+                  <a href={link.href}><code class="k">{link.label}</code></a>
                 </>
-              ) : null}
+              ))}
+              {nowLinks(item).length ? "." : null}
             </p>
           </article>
         ))
@@ -92,11 +105,11 @@ const chips = ["two pointers", "hashmap", "career fair", "binary search", "learn
       latest.length ? (
         <>
           <p class="sub">
-            From the public YouTube channel, videos published since June 1, 2026. Each one plays on this site. View counts are YouTube’s and will change.
+            From the public YouTube channel, videos published since June 1, 2026. Each one plays on this site.
           </p>
           <div class="vgrid">
             {latest.map((video) => (
-              <VideoCard video={video} showViews showTopic />
+              <VideoCard video={video} showTopic />
             ))}
           </div>
         </>
@@ -125,4 +138,23 @@ const chips = ["two pointers", "hashmap", "career fair", "binary search", "learn
       </section>
     ) : null
   }
+
+  <section class="section wrap" id="about">
+    <div class="section-head">
+      <h2>About</h2>
+      <a href={`${base}about/`}>More about me</a>
+    </div>
+    <p class="sub">{profile.homeBio}</p>
+  </section>
+
+  <section class="section wrap" id="contact">
+    <h2>Contact</h2>
+    <p class="sub">Email, and the profiles for the same work.</p>
+    <div class="contact">
+      <a href={`mailto:${profile.email}`}>{profile.email}</a>
+      {profile.socials.map((item) => (
+        <a href={item.href}>{item.name}</a>
+      ))}
+    </div>
+  </section>
 </Base>
