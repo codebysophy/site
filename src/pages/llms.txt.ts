@@ -8,7 +8,7 @@ export const GET: APIRoute = async () => {
   const lines = [
     "# codebysophy",
     "",
-    "> Searchable library of Sophy’s public teaching videos. Titles, descriptions, and transcripts (where a caption file is in the build) for videos published on YouTube since June 1, 2026. Videos play on this site through official YouTube embeds.",
+    "> Searchable library of Sophy’s public teaching videos. Titles, descriptions, and transcripts for videos published on YouTube since June 1, 2026. Videos play on this site through official YouTube embeds.",
     "",
     "This library is not the full history of the channel.",
     "",

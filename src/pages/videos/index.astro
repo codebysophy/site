@@ -30,7 +30,7 @@ const seriesWithVideos = series
 
 const description = videos.length
   ? `${videos.length} public YouTube videos published since June 1, 2026. This is not the full channel history. Filter by series or topic. Each video plays on this site.`
-  : "No videos have been ingested yet.";
+  : "No videos yet.";
 
 const featured = seriesWithVideos[0];
 ---
@@ -83,7 +83,7 @@ const featured = seriesWithVideos[0];
       <div class="wrap">
         <div class="empty">
           <h2>No videos yet</h2>
-          <p>Run <code class="k">npm run ingest</code> to pull the public channel, then rebuild.</p>
+          <p>Nothing is in the library yet.</p>
         </div>
       </div>
     )
