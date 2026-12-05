@@ -57,4 +57,4 @@ None.
 
 ## Voice
 
-No “engineering older sis” line, and no sis narrative, anywhere on the site.
+The About section uses Sophy’s own line, “your engineering older sis,” and the motto “we do not gatekeep tech over here.” Those phrases stay off the video pages.

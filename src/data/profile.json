@@ -1,0 +1,51 @@
+{
+  "name": "Sophy",
+  "alternateName": "codebysophy",
+  "email": "codebysophy@gmail.com",
+  "jobTitle": "Software engineer and creator",
+  "photo": "sophy.jpg",
+  "photoAlt": "Sophy, codebysophy",
+  "bio": [
+    "Sophy is a software engineer and the person behind codebysophy. She makes coding and tech videos for university CS students and early-career developers. She calls herself your engineering older sis, and the motto is we do not gatekeep tech over here.",
+    "She is building a Java community, contributing to Oracle’s learn.java curriculum, including a new Build section, and running Techmas, a December 14 to December 25 series to build a live Java and AI app. She also runs OneBased, a small software company."
+  ],
+  "socials": [
+    {
+      "name": "YouTube",
+      "href": "https://www.youtube.com/channel/UC6qxI-323FZlQfG_r4cLmVA"
+    },
+    {
+      "name": "GitHub",
+      "href": "https://github.com/codebysophy"
+    },
+    {
+      "name": "Instagram",
+      "href": "https://www.instagram.com/codebysophy"
+    },
+    {
+      "name": "TikTok",
+      "href": "https://www.tiktok.com/@codebysophy"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Who is Sophy?",
+      "a": "Sophy is a software engineer and the person behind codebysophy. She makes coding and tech videos for university CS students and early-career developers."
+    },
+    {
+      "q": "What is the motto?",
+      "a": "She calls herself your engineering older sis, and the motto is we do not gatekeep tech over here."
+    },
+    {
+      "q": "What is Techmas?",
+      "a": "Techmas is a December 14 to December 25 series to build a live Java and AI app."
+    },
+    {
+      "q": "What is OneBased?",
+      "a": "OneBased is the small software company Sophy runs."
+    }
+  ],
+  "todos": {
+    "linkedin": "TODO: add a LinkedIn URL when Sophy confirms it. It is not shown on the site until then."
+  }
+}

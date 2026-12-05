@@ -26,7 +26,14 @@ const home = await read("index.html");
 must(home.includes("Search everything I’ve talked about."), "home hero is missing");
 must(home.includes('lang="en"'), "home is missing lang=en");
 must(home.includes("SearchAction"), "home is missing SearchAction");
-must(!/engineering older sis|older sis|we do not gatekeep/i.test(home), "home contains forbidden copy");
+must(/your engineering older sis/i.test(home), "home bio is missing");
+must(/we do not gatekeep tech over here/i.test(home), "home motto is missing");
+must(home.includes("Sophy, codebysophy"), "home portrait alt text");
+must(home.includes("mailto:codebysophy@gmail.com"), "home contact email");
+must(home.includes("https://codebysophy.github.io/techmas-2026/"), "Techmas card should link the live site");
+must(home.includes("https://www.youtube.com/@Learn-Java"), "learn.java card should link LearnJava on YouTube");
+must(home.includes("Software engineer and creator"), "Person jobTitle");
+must(!home.includes("github.com/codebysophy/techmas-2026"), "Techmas card should not link the GitHub repo");
 
 const robots = await read("robots.txt");
 for (const bot of ["GPTBot", "ChatGPT-User", "PerplexityBot", "ClaudeBot", "anthropic-ai", "Google-Extended"]) {
@@ -37,11 +44,15 @@ must(/#\s*User-agent:\s*Bytespider/.test(robots), "Bytespider should stay commen
 must(/#\s*User-agent:\s*Applebot-Extended/.test(robots), "Applebot-Extended should stay commented");
 must(robots.includes("llms.txt"), "robots.txt should point at llms.txt");
 must(robots.includes("host root"), "robots.txt should document the project-site limitation");
-must(robots.includes(`${origin}${base}/sitemap.xml`), "robots.txt sitemap URL is wrong");
+must(robots.includes(`${origin}${base}/sitemap-index.xml`), "robots.txt sitemap URL is wrong");
 must(robots.includes(`${origin}${base}/sitemap-video.xml`), "robots.txt video sitemap URL is wrong");
 
-const sitemap = await read("sitemap.xml");
+const sitemapIndex = await read("sitemap-index.xml");
+const sitemap = await read("sitemap-0.xml");
+must(sitemapIndex.includes("sitemap-0.xml"), "sitemap index missing the page sitemap");
+must(sitemapIndex.includes("sitemap-video.xml"), "sitemap index missing the video sitemap");
 must(sitemap.includes(`${origin}${base}/videos/two-pointers/`), "sitemap missing Day 3");
+must(sitemap.includes(`${origin}${base}/about/`), "sitemap missing About");
 must(!sitemap.includes("/moments/"), "sitemap should not list moment stubs");
 
 const videoSitemap = await read("sitemap-video.xml");
@@ -78,13 +89,14 @@ if (ldMatch) {
   const videoObject = graph["@graph"].find((node) => node["@type"] === "VideoObject");
   must(videoObject?.name && videoObject.embedUrl && videoObject.uploadDate, "VideoObject fields incomplete");
   must(Array.isArray(videoObject?.hasPart) && videoObject.hasPart.length >= 5, "Clip hasPart is thin");
-  must(videoObject.hasPart.every((clip) => String(clip.url).includes("start=")), "Clip URLs need ?start=");
+  must(videoObject.hasPart.every((clip) => String(clip.url).includes("?t=")), "Clip URLs need ?t=");
+  must(videoObject.transcript, "Day 3 VideoObject transcript");
 }
 
 const moment = await read("moments/two-pointers/10/index.html");
 must(moment.includes("noindex"), "moment page should be noindex");
 must(moment.includes("data-pagefind-body"), "moment page should be indexed by Pagefind");
-must(moment.includes("start="), "moment canonical should deep-link");
+must(moment.includes("?t="), "moment canonical should deep-link with ?t=");
 
 const library = await read("videos/index.html");
 must(library.includes("not the full channel history") || library.includes("since June 1, 2026"), "library scope copy");
@@ -94,8 +106,8 @@ const videoDirs = await readdir(path.join(dist, "videos"), { withFileTypes: true
 for (const entry of videoDirs) {
   if (!entry.isDirectory()) continue;
   const html = await read(`videos/${entry.name}/index.html`);
-  if (/engineering older sis|older sis|we do not gatekeep/i.test(html)) {
-    errors.push(`${entry.name} contains forbidden copy`);
+  if (/engineering older sis|we do not gatekeep tech over here/i.test(html)) {
+    errors.push(`${entry.name} repeats the about-page bio`);
   }
   const match = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
   if (!match) {

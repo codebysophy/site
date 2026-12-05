@@ -1,0 +1,53 @@
+---
+import Base from "../layouts/Base.astro";
+import profile from "../data/profile.json";
+import { faqPageNode } from "../../scripts/jsonld.mjs";
+
+const base = import.meta.env.BASE_URL;
+const description = profile.bio[0];
+---
+
+<Base
+  title="About Sophy"
+  description={description}
+  path="about/"
+  current="about"
+  graph={[faqPageNode(profile.faq)]}
+  pagefindIgnore
+>
+  <section class="hero wrap">
+    <div class="hero-row">
+      <div>
+        <div class="kicker">About</div>
+        <h1>Sophy</h1>
+        {profile.bio.map((paragraph) => <p class="lede">{paragraph}</p>)}
+      </div>
+      <img class="portrait" src={`${base}${profile.photo}`} alt={profile.photoAlt} width="460" height="460" />
+    </div>
+  </section>
+
+  <section class="section wrap" id="faq">
+    <h2>Questions</h2>
+    <div class="faq">
+      {
+        profile.faq.map((item) => (
+          <details open>
+            <summary>{item.q}</summary>
+            <p>{item.a}</p>
+          </details>
+        ))
+      }
+    </div>
+  </section>
+
+  <section class="section wrap" id="contact">
+    <h2>Contact</h2>
+    <p class="sub">The fastest hello is email. The videos live on these accounts.</p>
+    <div class="contact">
+      <a href={`mailto:${profile.email}`}>{profile.email}</a>
+      {profile.socials.map((item) => (
+        <a href={item.href}>{item.name}</a>
+      ))}
+    </div>
+  </section>
+</Base>
