@@ -3,7 +3,6 @@ slug: hashmaps
 title: HashMaps explained for beginners
 youtube_title: "HashMaps explained for beginners #datastructures #java #computerscience"
 date: 2026-09-22
-published_at: 2026-09-22T17:56:14+00:00
 tldr: HashMaps explained for beginners
 tldr_status: sourced
 series: dsa-toddler
@@ -26,7 +25,7 @@ canonical_platform: youtube
 captions_status: blocked
 thumbnail_vertical: https://i.ytimg.com/vi/w6bbOI-ZO4I/oar2.jpg
 thumbnail_wide: https://i.ytimg.com/vi/w6bbOI-ZO4I/maxresdefault.jpg
-source: rss+watch
+source: watch-page
 ---
 
 HashMaps explained for beginners

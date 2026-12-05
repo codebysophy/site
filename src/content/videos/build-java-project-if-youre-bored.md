@@ -13,7 +13,7 @@ platforms:
   youtube: Pv7uInAdH2k
 duration: PT44S
 duration_seconds: 44
-view_count: 1454
+view_count: 1456
 short: true
 description: >-
   Let me know if you would want the link for something like this! #coding

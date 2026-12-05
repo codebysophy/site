@@ -18,7 +18,7 @@ platforms:
   youtube: lG44KfAS7V0
 duration: PT30S
 duration_seconds: 30
-view_count: 238
+view_count: 239
 short: true
 description: >-
   Passing a technical interview boils down to pattern recognition, not

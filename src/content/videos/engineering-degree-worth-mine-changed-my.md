@@ -18,7 +18,7 @@ platforms:
   youtube: MsgqoQz9CKw
 duration: PT1M2S
 duration_seconds: 62
-view_count: 1185
+view_count: 1191
 short: true
 description: >-
   Yes. For me, an engineering degree single-handedly changed the trajectory of

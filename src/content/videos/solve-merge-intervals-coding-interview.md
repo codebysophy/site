@@ -18,7 +18,7 @@ platforms:
   youtube: 6e7i769-Rlc
 duration: PT42S
 duration_seconds: 42
-view_count: 1236
+view_count: 1238
 short: true
 description: >-
   Follow if you're prepping for coding interviews.
