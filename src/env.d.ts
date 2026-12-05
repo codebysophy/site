@@ -13,7 +13,9 @@ declare module "../../scripts/jsonld.mjs" {
     image: string;
     sameAs: string[];
     jobTitle: string;
-    alternateName?: string;
+    alternateName?: string | string[];
+    worksFor?: string;
+    alumniOf?: string;
   }): Record<string, unknown>;
   export function websiteNode(input: {
     id: string;

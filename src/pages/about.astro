@@ -8,7 +8,7 @@ const description = profile.bio[0];
 ---
 
 <Base
-  title="About Sophy"
+  title="Sophia Minaya"
   description={description}
   path="about/"
   current="about"
@@ -18,12 +18,29 @@ const description = profile.bio[0];
   <section class="hero wrap">
     <div class="hero-row">
       <div>
-        <div class="kicker">About</div>
-        <h1>Sophy</h1>
-        {profile.bio.map((paragraph) => <p class="lede">{paragraph}</p>)}
+        <h1>{profile.name}</h1>
+        <p class="role">{profile.subtitle}</p>
       </div>
       <img class="portrait" src={`${base}${profile.photo}`} alt={profile.photoAlt} width="460" height="460" />
     </div>
+  </section>
+
+  <section class="section wrap bio">
+    {profile.bio.map((paragraph) => <p>{paragraph}</p>)}
+  </section>
+
+  <section class="section wrap" id="resources">
+    <h2>Java resources</h2>
+    <ul class="resources">
+      {
+        profile.resources.map((item) => (
+          <li>
+            <a href={item.href}>{item.name}</a>
+            <p>{item.text}</p>
+          </li>
+        ))
+      }
+    </ul>
   </section>
 
   <section class="section wrap" id="faq">
@@ -42,7 +59,7 @@ const description = profile.bio[0];
 
   <section class="section wrap" id="contact">
     <h2>Contact</h2>
-    <p class="sub">The fastest hello is email. The videos live on these accounts.</p>
+    <p class="sub">Email, and the profiles for the same work.</p>
     <div class="contact">
       <a href={`mailto:${profile.email}`}>{profile.email}</a>
       {profile.socials.map((item) => (

@@ -23,7 +23,7 @@ export function websiteId(): string {
 }
 
 export function sameAs(): string[] {
-  return [...profile.socials.map((item) => item.href), siteOrigin()];
+  return profile.socials.map((item) => item.href);
 }
 
 export function identityGraph() {
@@ -43,6 +43,8 @@ export function identityGraph() {
       url: absoluteUrl("about/"),
       image: absoluteUrl(profile.photo),
       jobTitle: profile.jobTitle,
+      worksFor: profile.worksFor,
+      alumniOf: profile.alumniOf,
       sameAs: sameAs(),
     }),
     websiteNode({

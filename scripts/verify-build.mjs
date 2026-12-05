@@ -28,12 +28,29 @@ must(home.includes('lang="en"'), "home is missing lang=en");
 must(home.includes("SearchAction"), "home is missing SearchAction");
 must(/your engineering older sis/i.test(home), "home bio is missing");
 must(/we do not gatekeep tech over here/i.test(home), "home motto is missing");
-must(home.includes("Sophy, codebysophy"), "home portrait alt text");
+must(home.includes("Sophia Minaya, codebysophy"), "home portrait alt text");
+must(home.includes("Sophia Minaya is a senior software engineer"), "home bio");
+must(home.includes("More about me"), "home about link");
 must(home.includes("mailto:codebysophy@gmail.com"), "home contact email");
+must(home.includes("https://www.linkedin.com/in/sophia-minaya/"), "home LinkedIn");
 must(home.includes("https://codebysophy.github.io/techmas-2026/"), "Techmas card should link the live site");
 must(home.includes("https://www.youtube.com/@Learn-Java"), "learn.java card should link LearnJava on YouTube");
-must(home.includes("Software engineer and creator"), "Person jobTitle");
+must(home.includes("Senior Software Engineer and Developer Advocate, Java in Education"), "Person jobTitle");
+must(home.includes('"name":"Oracle"'), "Person worksFor Oracle");
+must(home.includes("University of California, Irvine"), "Person alumniOf");
+must(!home.includes("OneBased"), "home should not mention OneBased");
 must(!home.includes("github.com/codebysophy/techmas-2026"), "Techmas card should not link the GitHub repo");
+
+const about = await read("about/index.html");
+must(about.includes("<h1>Sophia Minaya</h1>"), "about heading");
+must(about.includes("Java Platform Group, Oracle"), "about subtitle");
+must(about.includes("more than 73 billion Java Virtual Machines"), "about bio");
+must(about.includes("https://learn.java"), "Learn.java resource");
+must(about.includes("https://youtube.com/@learn-java"), "Learn Java YouTube resource");
+must(about.includes("https://www.hackster.io/java"), "Hackster resource");
+must(about.includes("https://dev.java"), "Dev.java resource");
+must(about.includes("2.3 million members"), "Hackster description");
+must(!about.includes("OneBased"), "about should not mention OneBased");
 
 const robots = await read("robots.txt");
 for (const bot of ["GPTBot", "ChatGPT-User", "PerplexityBot", "ClaudeBot", "anthropic-ai", "Google-Extended"]) {

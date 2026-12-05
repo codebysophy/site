@@ -1,5 +1,5 @@
-export function personNode({ id, name, url, image, sameAs, jobTitle, alternateName }) {
-  return {
+export function personNode({ id, name, url, image, sameAs, jobTitle, alternateName, worksFor, alumniOf }) {
+  const node = {
     "@type": "Person",
     "@id": id,
     name,
@@ -9,6 +9,9 @@ export function personNode({ id, name, url, image, sameAs, jobTitle, alternateNa
     jobTitle,
     sameAs,
   };
+  if (worksFor) node.worksFor = { "@type": "Organization", name: worksFor };
+  if (alumniOf) node.alumniOf = { "@type": "CollegeOrUniversity", name: alumniOf };
+  return node;
 }
 
 export function websiteNode({ id, name, url, searchUrl, publisherId }) {

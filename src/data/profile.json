@@ -1,51 +1,83 @@
 {
-  "name": "Sophy",
-  "alternateName": "codebysophy",
+  "name": "Sophia Minaya",
+  "alternateName": ["codebysophy", "Sophy"],
   "email": "codebysophy@gmail.com",
-  "jobTitle": "Software engineer and creator",
+  "jobTitle": "Senior Software Engineer and Developer Advocate, Java in Education",
+  "worksFor": "Oracle",
+  "alumniOf": "University of California, Irvine",
+  "subtitle": "Senior Software Engineer and Developer Advocate, Java in Education | Java Platform Group, Oracle",
   "photo": "sophy.jpg",
-  "photoAlt": "Sophy, codebysophy",
+  "photoAlt": "Sophia Minaya, codebysophy",
+  "tagline": ["your engineering older sis", "we do not gatekeep tech over here"],
+  "homeBio": "Sophia Minaya is a senior software engineer and Developer Advocate for Java in Education at Oracle. As @codebysophy she breaks down technical topics and gives candid advice on breaking into tech to more than 58,000 students and working engineers.",
   "bio": [
-    "Sophy is a software engineer and the person behind codebysophy. She makes coding and tech videos for university CS students and early-career developers. She calls herself your engineering older sis, and the motto is we do not gatekeep tech over here.",
-    "She is building a Java community, contributing to Oracle’s learn.java curriculum, including a new Build section, and running Techmas, a December 14 to December 25 series to build a live Java and AI app. She also runs OneBased, a small software company."
+    "Sophia Minaya is a senior software engineer and Developer Advocate for Java in Education within the Java Platform Group at Oracle, home to the platform that runs more than 73 billion Java Virtual Machines worldwide. Sophia leads the student to early-career engineer pipeline focusing on teaching students how software gets shipped, how to build with hardware, and how to craft the kind of engineering that transforms industries.",
+    "Underlying all of it is a conviction that learning to code still matters in the age of AI, and that the harder, more interesting question is how to learn intelligently alongside these tools rather than in place of them. Her aim is for students to enter the field as engineers who can reason about systems, not just prompt models.",
+    "That message travels through Java's official developer channels, campus and conference engagement, and her own platform. As @codebysophy, she has built an audience of more than 58,000 students and working engineers, breaking down technical topics alongside candid advice on breaking into the tech industry. In partnership with Hackster, the world's largest community for learning, programming, and building with hardware, at more than 2.3 million members, she leads Java-based hackathons that give computer science students hands-on experience building real projects with modern Java and hardware.",
+    "Sophia brings more than seven years of software engineering experience to the role. Before Oracle, she was at Goldman Sachs, advancing from Analyst to Vice President, where she led site reliability engineering and observability for a core engineering team behind a product processing billions of dollars. She also helped establish and sustain the firm's engineering partnerships with student organizations and universities, particularly through its Salt Lake City office, the work that first pulled her toward education.",
+    "She speaks widely on technical content creation, student and community engagement, and how to grow as an early-career engineer, at venues including Microsoft Build, JavaOne, and Pluralsight, as well as on industry podcasts. She serves on the Professional Development Committee of the ACM Practitioner Board, which shapes how practicing engineers continue to learn across their careers, and previously held regional leadership positions with the National Society of Black Engineers.",
+    "Sophia learned to code in an AP Computer Science A classroom, where Java was her first language, the same entry point she now works to strengthen. She holds a B.S. in Computer Science and Engineering from the University of California, Irvine, and is pursuing an M.S. in Business and Artificial Intelligence at the University of Southern California's Iovine and Young Academy."
+  ],
+  "resources": [
+    {
+      "name": "Learn.java",
+      "href": "https://learn.java",
+      "text": "Java's official developer channel."
+    },
+    {
+      "name": "Learn Java on YouTube",
+      "href": "https://youtube.com/@learn-java",
+      "text": "Java's official developer channel."
+    },
+    {
+      "name": "Java on Hackster",
+      "href": "https://www.hackster.io/java",
+      "text": "The world's largest community for learning, programming, and building with hardware, at more than 2.3 million members."
+    },
+    {
+      "name": "Dev.java",
+      "href": "https://dev.java",
+      "text": "Java's official developer channel."
+    }
   ],
   "socials": [
     {
+      "name": "TikTok",
+      "href": "https://www.tiktok.com/@codebysophy"
+    },
+    {
+      "name": "Instagram",
+      "href": "https://www.instagram.com/codebysophy/"
+    },
+    {
       "name": "YouTube",
-      "href": "https://www.youtube.com/channel/UC6qxI-323FZlQfG_r4cLmVA"
+      "href": "https://www.youtube.com/@codebysophy"
     },
     {
       "name": "GitHub",
       "href": "https://github.com/codebysophy"
     },
     {
-      "name": "Instagram",
-      "href": "https://www.instagram.com/codebysophy"
-    },
-    {
-      "name": "TikTok",
-      "href": "https://www.tiktok.com/@codebysophy"
+      "name": "LinkedIn",
+      "href": "https://www.linkedin.com/in/sophia-minaya/"
     }
   ],
   "faq": [
     {
-      "q": "Who is Sophy?",
-      "a": "Sophy is a software engineer and the person behind codebysophy. She makes coding and tech videos for university CS students and early-career developers."
+      "q": "Who is Sophia Minaya?",
+      "a": "Sophia Minaya is a senior software engineer and Developer Advocate for Java in Education within the Java Platform Group at Oracle, home to the platform that runs more than 73 billion Java Virtual Machines worldwide."
     },
     {
-      "q": "What is the motto?",
-      "a": "She calls herself your engineering older sis, and the motto is we do not gatekeep tech over here."
+      "q": "What does she lead?",
+      "a": "Sophia leads the student to early-career engineer pipeline focusing on teaching students how software gets shipped, how to build with hardware, and how to craft the kind of engineering that transforms industries."
     },
     {
-      "q": "What is Techmas?",
-      "a": "Techmas is a December 14 to December 25 series to build a live Java and AI app."
+      "q": "What is @codebysophy?",
+      "a": "As @codebysophy, she has built an audience of more than 58,000 students and working engineers, breaking down technical topics alongside candid advice on breaking into the tech industry."
     },
     {
-      "q": "What is OneBased?",
-      "a": "OneBased is the small software company Sophy runs."
+      "q": "Where did she study?",
+      "a": "She holds a B.S. in Computer Science and Engineering from the University of California, Irvine, and is pursuing an M.S. in Business and Artificial Intelligence at the University of Southern California's Iovine and Young Academy."
     }
-  ],
-  "todos": {
-    "linkedin": "TODO: add a LinkedIn URL when Sophy confirms it. It is not shown on the site until then."
-  }
+  ]
 }

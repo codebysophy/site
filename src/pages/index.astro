@@ -36,7 +36,13 @@ const chips = ["two pointers", "hashmap", "career fair", "binary search", "learn
         <h1>Search everything I’ve talked about.</h1>
         <p class="lede">{description}</p>
       </div>
-      <img class="portrait" src={`${base}${profile.photo}`} alt={profile.photoAlt} width="460" height="460" loading="eager" />
+      <div class="portrait-block">
+        <img class="portrait" src={`${base}${profile.photo}`} alt={profile.photoAlt} width="460" height="460" loading="eager" />
+        <p class="tagline">
+          {profile.tagline[0]}<br />
+          {profile.tagline[1]}
+        </p>
+      </div>
     </div>
     <form class="search-hero" action={`${base}search/`} method="get">
       <input
@@ -136,14 +142,14 @@ const chips = ["two pointers", "hashmap", "career fair", "binary search", "learn
   <section class="section wrap" id="about">
     <div class="section-head">
       <h2>About</h2>
-      <a href={`${base}about/`}>More about Sophy →</a>
+      <a href={`${base}about/`}>More about me</a>
     </div>
-    {profile.bio.map((paragraph) => <p class="sub">{paragraph}</p>)}
+    <p class="sub">{profile.homeBio}</p>
   </section>
 
   <section class="section wrap" id="contact">
     <h2>Contact</h2>
-    <p class="sub">The fastest hello is email. The videos live on these accounts.</p>
+    <p class="sub">Email, and the profiles for the same work.</p>
     <div class="contact">
       <a href={`mailto:${profile.email}`}>{profile.email}</a>
       {profile.socials.map((item) => (

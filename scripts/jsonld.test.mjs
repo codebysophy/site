@@ -5,20 +5,29 @@ import { faqPageNode, personNode, videoObjectNode, websiteNode } from "./jsonld.
 const origin = "https://codebysophy.github.io/site/";
 
 describe("JSON-LD", () => {
-  it("describes Sophy as a person with a photo and social profiles", () => {
+  it("describes Sophia Minaya with her role, employer, school, and social profiles", () => {
     const person = personNode({
       id: `${origin}#person`,
-      name: "Sophy",
-      alternateName: "codebysophy",
+      name: "Sophia Minaya",
+      alternateName: ["codebysophy", "Sophy"],
       url: `${origin}about/`,
       image: `${origin}sophy.jpg`,
-      jobTitle: "Software engineer and creator",
-      sameAs: ["https://github.com/codebysophy"],
+      jobTitle: "Senior Software Engineer and Developer Advocate, Java in Education",
+      worksFor: "Oracle",
+      alumniOf: "University of California, Irvine",
+      sameAs: ["https://github.com/codebysophy", "https://www.linkedin.com/in/sophia-minaya/"],
     });
     assert.equal(person["@type"], "Person");
-    assert.equal(person.jobTitle, "Software engineer and creator");
+    assert.equal(person.name, "Sophia Minaya");
+    assert.deepEqual(person.alternateName, ["codebysophy", "Sophy"]);
+    assert.equal(person.jobTitle, "Senior Software Engineer and Developer Advocate, Java in Education");
+    assert.deepEqual(person.worksFor, { "@type": "Organization", name: "Oracle" });
+    assert.deepEqual(person.alumniOf, { "@type": "CollegeOrUniversity", name: "University of California, Irvine" });
     assert.equal(person.image, `${origin}sophy.jpg`);
-    assert.deepEqual(person.sameAs, ["https://github.com/codebysophy"]);
+    assert.deepEqual(person.sameAs, [
+      "https://github.com/codebysophy",
+      "https://www.linkedin.com/in/sophia-minaya/",
+    ]);
   });
 
   it("points WebSite search at the site search page", () => {
