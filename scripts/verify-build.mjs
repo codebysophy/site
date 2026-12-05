@@ -51,6 +51,7 @@ must(home.includes('"name":"Oracle"'), "Person worksFor Oracle");
 must(home.includes("University of California, Irvine"), "Person alumniOf");
 must(!home.includes("OneBased"), "home should not mention OneBased");
 must(!home.includes("github.com/codebysophy/techmas-2026"), "Techmas card should not link the GitHub repo");
+must(!/\bviews\b/i.test(home), "home should not render view counts");
 
 const about = await read("about/index.html");
 must(about.includes("<h1>Sophia M.</h1>"), "about heading");
@@ -134,6 +135,9 @@ must(moment.includes("?t="), "moment canonical should deep-link with ?t=");
 const library = await read("videos/index.html");
 must(library.includes("not the full channel history") || library.includes("since June 1, 2026"), "library scope copy");
 must(library.includes("CollectionPage"), "library CollectionPage");
+must(!/\bviews\b/i.test(library), "library should not render view counts");
+const search = await read("search/index.html");
+must(!/\bviews\b/i.test(search), "search should not render view counts");
 
 const videoDirs = await readdir(path.join(dist, "videos"), { withFileTypes: true });
 for (const entry of videoDirs) {
@@ -159,6 +163,8 @@ for (const entry of videoDirs) {
   if (!String(videoObject.embedUrl).includes("youtube.com/embed/")) {
     errors.push(`${entry.name} embedUrl is not a YouTube embed`);
   }
+  if (videoObject.interactionStatistic) errors.push(`${entry.name} should not publish a view count`);
+  if (/\bviews\b/i.test(html)) errors.push(`${entry.name} renders a view count`);
   if (!html.includes('rel="canonical"')) errors.push(`${entry.name} missing canonical`);
   const hasTranscript = html.includes('data-has-transcript="true"');
   if (hasTranscript && !videoObject.transcript) errors.push(`${entry.name} transcript missing from VideoObject`);

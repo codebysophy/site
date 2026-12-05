@@ -1,21 +1,19 @@
 ---
-import { formatCount, formatDate } from "../lib/format";
+import { formatDate } from "../lib/format";
 import { topicLabel, type Video } from "../lib/videos";
 import { pagePath } from "../lib/urls";
 
 interface Props {
   video: Video;
   seriesTitle?: string | null;
-  showViews?: boolean;
   showTopic?: boolean;
 }
-const { video, seriesTitle = null, showViews = false, showTopic = false } = Astro.props;
+const { video, seriesTitle = null, showTopic = false } = Astro.props;
 const href = pagePath(`videos/${video.slug}/`);
 const topic = video.topics[0] ? topicLabel(video.topics[0]) : null;
 const meta = [
   formatDate(video.date),
   showTopic && topic ? topic : null,
-  showViews && video.viewCount != null ? `${formatCount(video.viewCount)} views` : null,
 ]
   .filter(Boolean)
   .join(" · ");

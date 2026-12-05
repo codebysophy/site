@@ -45,7 +45,7 @@ Series:
 
 ## Counts
 
-The hero and footer use the Nov 2026 follower figures from the approved tickets: TikTok 63.5k, Instagram ~6k, YouTube ~3.5k. They are labeled “as of Nov 2026”. Video view counts come from the watch page or the RSS feed at ingest time.
+The hero and footer use the Nov 2026 follower figures from the approved tickets: TikTok 63.5k, Instagram ~6k, YouTube ~3.5k. They are labeled “as of Nov 2026”. Ingest still stores each video’s view count in the catalog. The site does not show it.
 
 ## Rights
 

@@ -105,11 +105,11 @@ const chips = ["two pointers", "hashmap", "career fair", "binary search", "learn
       latest.length ? (
         <>
           <p class="sub">
-            From the public YouTube channel, videos published since June 1, 2026. Each one plays on this site. View counts are YouTube’s and will change.
+            From the public YouTube channel, videos published since June 1, 2026. Each one plays on this site.
           </p>
           <div class="vgrid">
             {latest.map((video) => (
-              <VideoCard video={video} showViews showTopic />
+              <VideoCard video={video} showTopic />
             ))}
           </div>
         </>
