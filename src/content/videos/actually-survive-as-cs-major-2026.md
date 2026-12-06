@@ -17,7 +17,7 @@ platforms:
   youtube: 9Td9w5O5Xro
 duration: PT33S
 duration_seconds: 33
-view_count: 2122
+view_count: 2124
 short: true
 description: >-
   👇🏼 Is a computer science degree still worth it in 2026? 

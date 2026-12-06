@@ -17,7 +17,7 @@ platforms:
   youtube: VK7hkAd5-28
 duration: PT37S
 duration_seconds: 37
-view_count: 1292
+view_count: 1294
 short: true
 description: >-
   My first manager when I interned at Goldman Sachs told me that software

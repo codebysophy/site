@@ -15,7 +15,7 @@ platforms:
   youtube: y27yOnZFHWk
 duration: PT36S
 duration_seconds: 36
-view_count: 1421
+view_count: 1422
 short: true
 description: >-
   People hate being asked for a job, but they don't mind talking about

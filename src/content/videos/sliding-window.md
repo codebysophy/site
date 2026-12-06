@@ -13,7 +13,7 @@ platforms:
   youtube: _eIUEy_QVVo
 duration: PT44S
 duration_seconds: 44
-view_count: 1200
+view_count: 1297
 short: true
 description: ""
 code_urls: []

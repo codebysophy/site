@@ -4,7 +4,6 @@ title: How to find a project that actually gets you hired
 youtube_title: "How to find a project that actually gets you hired
   #softwareengineering #career"
 date: 2026-10-08
-published_at: 2026-10-08T19:42:21+00:00
 tldr: How to find a project that actually gets you hired
 tldr_status: sourced
 topics:
@@ -25,7 +24,7 @@ canonical_platform: youtube
 captions_status: blocked
 thumbnail_vertical: https://i.ytimg.com/vi/ZK8l0meSDxI/oar2.jpg
 thumbnail_wide: https://i.ytimg.com/vi/ZK8l0meSDxI/maxresdefault.jpg
-source: rss+watch
+source: watch-page
 ---
 
 How to find a project that actually gets you hired
