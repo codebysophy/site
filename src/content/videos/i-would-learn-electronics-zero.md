@@ -11,7 +11,7 @@ platforms:
   youtube: yXlLPGAyHFA
 duration: PT37S
 duration_seconds: 37
-view_count: 1684
+view_count: 1685
 short: true
 description: ""
 code_urls: []

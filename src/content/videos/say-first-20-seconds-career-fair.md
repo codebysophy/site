@@ -16,7 +16,7 @@ platforms:
   youtube: Idv2F2P8pL0
 duration: PT34S
 duration_seconds: 34
-view_count: 501
+view_count: 503
 short: true
 description: >-
   What I'd want you to say at a career fair in the first 20 seconds. Skip "so

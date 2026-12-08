@@ -10,7 +10,7 @@ platforms:
   youtube: --Bkm3_QQls
 duration: PT38S
 duration_seconds: 38
-view_count: 1900
+view_count: 1929
 short: true
 description: ""
 code_urls: []

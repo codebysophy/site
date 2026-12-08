@@ -10,7 +10,7 @@ platforms:
   youtube: SWZBsohzdOk
 duration: PT34S
 duration_seconds: 34
-view_count: 1695
+view_count: 1600
 short: true
 description: ""
 code_urls: []

@@ -12,7 +12,7 @@ platforms:
   youtube: ZK8l0meSDxI
 duration: PT39S
 duration_seconds: 39
-view_count: 523
+view_count: 524
 short: true
 description: ""
 code_urls: []

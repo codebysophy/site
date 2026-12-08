@@ -10,7 +10,7 @@ platforms:
   youtube: LN-Auo4QkEo
 duration: PT10S
 duration_seconds: 10
-view_count: 1630
+view_count: 1631
 short: true
 description: ""
 code_urls: []

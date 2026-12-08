@@ -11,7 +11,7 @@ platforms:
   youtube: C9KKowCHPe8
 duration: PT2M39S
 duration_seconds: 159
-view_count: 255
+view_count: 257
 short: true
 description: ""
 code_urls: []

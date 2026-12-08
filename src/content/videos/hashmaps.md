@@ -13,7 +13,7 @@ platforms:
   youtube: w6bbOI-ZO4I
 duration: PT35S
 duration_seconds: 35
-view_count: 332
+view_count: 334
 short: true
 description: ""
 code_urls: []

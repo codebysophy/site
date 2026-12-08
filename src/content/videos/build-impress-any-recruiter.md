@@ -10,7 +10,7 @@ platforms:
   youtube: OdAgbAy80WE
 duration: PT11S
 duration_seconds: 11
-view_count: 2036
+view_count: 2000
 short: true
 description: ""
 code_urls: []

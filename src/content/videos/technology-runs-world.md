@@ -10,7 +10,7 @@ platforms:
   youtube: kLi-l7eukrw
 duration: PT51S
 duration_seconds: 51
-view_count: 1192
+view_count: 1100
 short: true
 description: ""
 code_urls: []

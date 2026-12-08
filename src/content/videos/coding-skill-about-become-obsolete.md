@@ -10,7 +10,7 @@ platforms:
   youtube: VhHl1SoywJQ
 duration: PT1M52S
 duration_seconds: 112
-view_count: 1370
+view_count: 1371
 short: true
 description: ""
 code_urls: []
