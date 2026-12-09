@@ -15,7 +15,7 @@ platforms:
   youtube: cnMjUcAJ3fw
 duration: PT53S
 duration_seconds: 53
-view_count: 910
+view_count: 911
 short: true
 description: ""
 code_urls: []

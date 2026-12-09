@@ -16,7 +16,7 @@ platforms:
   youtube: Xm3ihJq7Yjw
 duration: PT56S
 duration_seconds: 56
-view_count: 138
+view_count: 407
 short: true
 description: >-
   Follow if you're breaking into tech in 2027.

@@ -19,7 +19,7 @@ platforms:
   youtube: f2xex_E_Ow8
 duration: PT56S
 duration_seconds: 56
-view_count: 989
+view_count: 1237
 short: true
 description: >-
   All the free resources for each day: codebysophy.github.io/techmas-2026
