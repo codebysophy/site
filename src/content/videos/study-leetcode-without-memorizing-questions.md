@@ -3,7 +3,6 @@ slug: study-leetcode-without-memorizing-questions
 title: How to study LeetCode without memorizing the questions
 youtube_title: "How to study LeetCode without memorizing the questions #shorts"
 date: 2026-11-27
-published_at: 2026-11-27T16:08:07+00:00
 tldr: Passing a technical interview boils down to pattern recognition, not
   memorization. If you're memorizing LeetCode questions, you're doing it wrong.
   Start by learning the patterns, and once you know those, apply them to as many
@@ -42,7 +41,7 @@ canonical_platform: youtube
 captions_status: blocked
 thumbnail_vertical: https://i.ytimg.com/vi/lG44KfAS7V0/oar2.jpg
 thumbnail_wide: https://i.ytimg.com/vi/lG44KfAS7V0/maxresdefault.jpg
-source: rss+watch
+source: watch-page
 ---
 
 Passing a technical interview boils down to pattern recognition, not memorization. If you're memorizing LeetCode questions, you're doing it wrong. Start by learning the patterns, and once you know those, apply them to as many questions as possible for practice. I won't act like luck doesn't play a role here, but what do they say about luck? Luck is when opportunity meets preparation, so you need to be prepared.

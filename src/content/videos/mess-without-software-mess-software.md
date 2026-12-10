@@ -11,7 +11,7 @@ platforms:
   youtube: ukWfdJiusiQ
 duration: PT28S
 duration_seconds: 28
-view_count: 1265
+view_count: 1200
 short: true
 description: ""
 code_urls: []

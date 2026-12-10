@@ -11,7 +11,7 @@ platforms:
   youtube: swxc12x4lPo
 duration: PT46S
 duration_seconds: 46
-view_count: 1220
+view_count: 1200
 short: true
 description: ""
 code_urls: []
