@@ -112,7 +112,8 @@ must(day3.includes('"@type":"VideoObject"') || day3.includes('"@type": "VideoObj
 must(day3.includes("two pointers"), "Day 3 transcript text");
 must(day3.includes("Clip"), "Day 3 Clip markup");
 must(day3.includes("FAQPage"), "Day 3 FAQPage");
-must(day3.includes("Draft for Sophy"), "Day 3 draft label");
+must(!day3.includes("Draft for Sophy") && !day3.includes("not final teaching copy"), "Day 3 should not show a review note");
+must(day3.includes("What is the two pointers pattern?"), "Day 3 FAQ stays on the page");
 for (const field of ["uploadDate", "thumbnailUrl", "embedUrl", "description"]) {
   must(day3.includes(field), `Day 3 VideoObject missing ${field}`);
 }

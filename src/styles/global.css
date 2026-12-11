@@ -497,14 +497,6 @@ a.tx.on { box-shadow: inset 3px 0 0 var(--maroon); }
 .filter-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 .filter-row .lg { margin: 0 8px 0 0; }
 .filter-status { min-height: 1.2em; color: var(--muted); margin: 0 0 12px; }
-.draft-note {
-  background: var(--chip);
-  border: 1px solid var(--line);
-  border-left: 4px solid var(--maroon);
-  padding: 10px 14px;
-  font-size: 0.9rem;
-  margin: 0 0 14px;
-}
 .empty {
   border: 1px dashed var(--line);
   background: var(--card);
@@ -583,5 +575,7 @@ footer.site {
   .foot { flex-direction: column; }
   .moment { grid-template-columns: 56px 1fr; }
   .moment img, .moment .thumb-ph { width: 56px; height: 100px; }
-  .search-hero button { padding: 0 14px; }
+  .search-hero input { padding: 16px 12px; }
+  .search-hero input::placeholder { font-size: 16px; }
+  .search-hero button { padding: 0 12px; }
 }

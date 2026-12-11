@@ -31,7 +31,7 @@ Training-only crawlers stay commented in `robots.txt`: `CCBot`, `Bytespider`, `A
 
 There was no model API available in this build.
 
-- Day 3 (`cnMjUcAJ3fw`, slug `two-pointers`) uses the lightly cleaned captions from the approved Option AB mock, because YouTube blocked caption download from this network. The summary, takeaways, and FAQ are marked **draft** on the page for Sophy’s review. They are not final teaching copy.
+- Day 3 (`cnMjUcAJ3fw`, slug `two-pointers`) uses the lightly cleaned captions from the approved Option AB mock, because YouTube blocked caption download from this network. The summary, takeaways, and FAQ stay marked draft in the data. The page shows that copy and does not show an internal review note.
 - Every other video uses a summary taken from its YouTube description (or the title, when the description is empty). Takeaways and FAQ are an empty placeholder, with a note that they are not published yet.
 
 ## Topics and series
