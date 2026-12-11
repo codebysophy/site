@@ -10,6 +10,11 @@ on:
   schedule:
     - cron: "15 13 * * *"
   workflow_dispatch:
+    inputs:
+      backfill_transcripts:
+        description: Fetch Supadata transcripts for videos that are not cached yet
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -41,12 +46,18 @@ jobs:
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
-        run: node scripts/ingest.mjs
+          SUPADATA_API_KEY: ${{ secrets.SUPADATA_API_KEY }}
+        run: |
+          if [ "${{ github.event.inputs.backfill_transcripts }}" = "true" ]; then
+            node scripts/ingest.mjs --backfill
+          else
+            node scripts/ingest.mjs
+          fi
       - name: Commit ingested content
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "Sophia M."
+          git config user.email "codebysophy@gmail.com"
           git add src/content src/data
           if git diff --cached --quiet; then
             echo "No content changes"

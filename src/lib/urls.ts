@@ -20,5 +20,5 @@ export function absoluteUrl(path: string): string {
 export function videoPath(slug: string, start?: number): string {
   const path = `videos/${slug}/`;
   if (start == null) return pagePath(path);
-  return pagePath(`${path}?start=${start}`);
+  return pagePath(`${path}?t=${start}`);
 }
