@@ -14,7 +14,7 @@ platforms:
   youtube: BXlZeAxLUsI
 duration: PT22S
 duration_seconds: 22
-view_count: 1778
+view_count: 1780
 short: true
 description: >-
   Pattern matching for switch in modern Java. 

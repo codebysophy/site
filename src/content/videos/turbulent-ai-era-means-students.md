@@ -12,7 +12,7 @@ platforms:
   youtube: Nkg3MNnxq6A
 duration: PT54S
 duration_seconds: 54
-view_count: 1126
+view_count: 1127
 short: true
 description: |-
   In case you’re interested in reading the full article! 

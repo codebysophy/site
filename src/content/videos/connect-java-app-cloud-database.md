@@ -18,7 +18,7 @@ platforms:
   youtube: _EdBXelBYTg
 duration: PT1M9S
 duration_seconds: 69
-view_count: 30
+view_count: 576
 short: true
 description: >-
   All the free resources for each day: codebysophy.github.io/techmas-2026

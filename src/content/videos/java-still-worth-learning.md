@@ -11,7 +11,7 @@ platforms:
   youtube: Atex3yhmilQ
 duration: PT31S
 duration_seconds: 31
-view_count: 1000
+view_count: 1062
 short: true
 description: ""
 code_urls: []

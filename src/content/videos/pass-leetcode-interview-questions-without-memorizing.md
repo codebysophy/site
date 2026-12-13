@@ -16,7 +16,7 @@ platforms:
   youtube: x6Kkb5kVxfU
 duration: PT37S
 duration_seconds: 37
-view_count: 1551
+view_count: 1572
 short: true
 description: >-
   Follow if you're preparing for technical interviews.

@@ -10,7 +10,7 @@ platforms:
   youtube: gQxw7V7TIKc
 duration: PT37S
 duration_seconds: 37
-view_count: 890
+view_count: 891
 short: true
 description: ""
 code_urls: []

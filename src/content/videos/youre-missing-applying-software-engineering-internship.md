@@ -12,7 +12,7 @@ platforms:
   youtube: 1W3Ck7ZkPZ4
 duration: PT58S
 duration_seconds: 58
-view_count: 751
+view_count: 753
 short: true
 description: ""
 code_urls: []

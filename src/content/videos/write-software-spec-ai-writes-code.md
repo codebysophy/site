@@ -3,7 +3,6 @@ slug: write-software-spec-ai-writes-code
 title: How to Write a Software Spec Before You or AI Writes Code
 youtube_title: How to Write a Software Spec Before You or AI Writes Code
 date: 2026-12-02
-published_at: 2026-12-03T02:04:58+00:00
 tldr: "All the free resources for each day: codebysophy.github.io/techmas-2026
   How to write a software spec before you code, step by step. A software spec
   (or requirements doc) tells you, or your AI coding assistant, exactly what to
@@ -20,7 +19,7 @@ platforms:
   youtube: 7Ofxu8javs4
 duration: PT31S
 duration_seconds: 31
-view_count: 737
+view_count: 755
 short: true
 description: >-
   All the free resources for each day: codebysophy.github.io/techmas-2026
@@ -61,7 +60,7 @@ canonical_platform: youtube
 captions_status: blocked
 thumbnail_vertical: https://i.ytimg.com/vi/7Ofxu8javs4/oar2.jpg
 thumbnail_wide: https://i.ytimg.com/vi/7Ofxu8javs4/maxresdefault.jpg
-source: rss+watch
+source: watch-page
 ---
 
 All the free resources for each day: codebysophy.github.io/techmas-2026 How to write a software spec before you code, step by step. A software spec (or requirements doc) tells you, or your AI coding assistant, exactly what to build before any code gets written. A good spec has 5 parts: 1. User stories: who it's for, what they want, and why 2. Definition of done: what "finished" looks like 3. Edge cases 4.
