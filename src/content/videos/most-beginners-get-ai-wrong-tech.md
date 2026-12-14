@@ -9,10 +9,7 @@ topics:
   - ai
 platforms:
   youtube: ZbBezmFSjZo
-duration: PT1M10S
-duration_seconds: 70
-view_count: 387
-short: true
+short: false
 description: ""
 code_urls: []
 takeaways: []

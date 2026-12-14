@@ -9,10 +9,8 @@ topics:
   - ai
 platforms:
   youtube: R7fju-dYwMg
-duration: PT48S
-duration_seconds: 48
 view_count: 667
-short: true
+short: false
 description: ""
 code_urls: []
 takeaways: []

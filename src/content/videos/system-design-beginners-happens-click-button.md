@@ -3,7 +3,6 @@ slug: system-design-beginners-happens-click-button
 title: System Design for Beginners, What Happens When You Click a Button
 youtube_title: System Design for Beginners, What Happens When You Click a Button
 date: 2026-12-03
-published_at: 2026-12-04T00:46:09+00:00
 tldr: "All the free resources for each day: codebysophy.github.io/techmas-2026
   How system design works for beginners: what happens when you click a button in
   an app. System design sounds complicated, but almost every app comes down to 4
@@ -18,10 +17,8 @@ topics:
   - ai
 platforms:
   youtube: mH0KlqJTWjA
-duration: PT1M3S
-duration_seconds: 63
 view_count: 1299
-short: true
+short: false
 description: >-
   All the free resources for each day: codebysophy.github.io/techmas-2026
 
@@ -55,7 +52,7 @@ canonical_platform: youtube
 captions_status: blocked
 thumbnail_vertical: https://i.ytimg.com/vi/mH0KlqJTWjA/oar2.jpg
 thumbnail_wide: https://i.ytimg.com/vi/mH0KlqJTWjA/maxresdefault.jpg
-source: rss+watch
+source: watch-page
 ---
 
 All the free resources for each day: codebysophy.github.io/techmas-2026 How system design works for beginners: what happens when you click a button in an app. System design sounds complicated, but almost every app comes down to 4 parts: 1. Frontend: what you see and click 2. Backend: the logic and processing 3. Database: where your data is stored 4.

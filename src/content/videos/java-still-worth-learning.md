@@ -9,10 +9,8 @@ topics:
   - java
 platforms:
   youtube: Atex3yhmilQ
-duration: PT31S
-duration_seconds: 31
 view_count: 1062
-short: true
+short: false
 description: ""
 code_urls: []
 takeaways: []

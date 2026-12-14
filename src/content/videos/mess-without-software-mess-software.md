@@ -9,10 +9,8 @@ tldr_status: sourced
 topics: []
 platforms:
   youtube: ukWfdJiusiQ
-duration: PT28S
-duration_seconds: 28
 view_count: 1265
-short: true
+short: false
 description: ""
 code_urls: []
 takeaways: []

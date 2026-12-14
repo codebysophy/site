@@ -10,10 +10,8 @@ topics:
   - dsa
 platforms:
   youtube: g2oKDcQ2lP0
-duration: PT50S
-duration_seconds: 50
 view_count: 657
-short: true
+short: false
 description: ""
 code_urls: []
 takeaways: []

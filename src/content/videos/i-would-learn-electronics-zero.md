@@ -9,10 +9,7 @@ topics:
   - hardware
 platforms:
   youtube: yXlLPGAyHFA
-duration: PT37S
-duration_seconds: 37
-view_count: 1695
-short: true
+short: false
 description: ""
 code_urls: []
 takeaways: []

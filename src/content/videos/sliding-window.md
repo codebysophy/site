@@ -11,10 +11,8 @@ topics:
   - dsa
 platforms:
   youtube: _eIUEy_QVVo
-duration: PT44S
-duration_seconds: 44
 view_count: 1298
-short: true
+short: false
 description: ""
 code_urls: []
 takeaways: []

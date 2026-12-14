@@ -9,10 +9,8 @@ topics:
   - hardware
 platforms:
   youtube: BsAE9HbhW1I
-duration: PT1M1S
-duration_seconds: 61
-view_count: 1575
-short: true
+view_count: 1576
+short: false
 description: ""
 code_urls: []
 takeaways: []

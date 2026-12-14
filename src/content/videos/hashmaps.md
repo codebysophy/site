@@ -11,10 +11,8 @@ topics:
   - java
 platforms:
   youtube: w6bbOI-ZO4I
-duration: PT35S
-duration_seconds: 35
 view_count: 334
-short: true
+short: false
 description: ""
 code_urls: []
 takeaways: []

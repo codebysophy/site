@@ -1,8 +1,77 @@
 {
-  "generated_at": "2026-12-13T05:16:23.718Z",
+  "generated_at": "2026-12-14T04:26:51.314Z",
   "cutoff": "2026-06-01",
   "channel_id": "UC6qxI-323FZlQfG_r4cLmVA",
   "videos": [
+    {
+      "slug": "use-ai-coding-without-hurting-skills",
+      "title": "How to use AI for coding without hurting your skills",
+      "youtube_title": "How to use AI for coding without hurting your skills",
+      "date": "2026-12-13",
+      "published_at": "2026-12-13T22:02:09+00:00",
+      "tldr": "How to use AI for coding without hurting your skills When you code with AI, you can either 10x your productivity or 10x your unproductivity. 1. AI is a reflection of you and your knowledge, so keep your fundamentals and foundational knowledge strong. 2. Protect your cognitive struggle by working through problems yourself. My first bug took hours, and the second time I spotted it faster. 3.",
+      "tldr_status": "sourced",
+      "series": null,
+      "series_day": null,
+      "topics": [
+        "ai"
+      ],
+      "platforms": {
+        "youtube": "U4de-BJk-Co"
+      },
+      "duration": null,
+      "duration_seconds": null,
+      "view_count": 136,
+      "short": true,
+      "description": "How to use AI for coding without hurting your skills\n\nWhen you code with AI, you can either 10x your productivity or 10x your unproductivity.\n\n1. AI is a reflection of you and your knowledge, so keep your fundamentals and foundational knowledge strong.\n2. Protect your cognitive struggle by working through problems yourself. My first bug took hours, and the second time I spotted it faster.\n3. Don't let AI step into that process, because it short-circuits how you build skills.\n4. Learn to spot mistakes. AI can sound confident while wrong, and if you can't tell, you'll blindly accept something incorrect.\n\nFrom my interview with Stephen Ibaraki for IEEE-SC\n\n#aicoding #learntocode #softwareengineering #programming #coding #fundamentals #artificialintelligence #codingtips",
+      "code_urls": [],
+      "takeaways": [],
+      "takeaways_status": "placeholder",
+      "faq": [],
+      "faq_status": "placeholder",
+      "canonical_platform": "youtube",
+      "captions_status": "blocked",
+      "transcript_source": null,
+      "transcript_file": null,
+      "thumbnail_vertical": "https://i.ytimg.com/vi/U4de-BJk-Co/oar2.jpg",
+      "thumbnail_wide": "https://i.ytimg.com/vi/U4de-BJk-Co/maxresdefault.jpg",
+      "source": "rss+watch"
+    },
+    {
+      "slug": "use-spring-ai-spring-boot-oci",
+      "title": "How to use Spring AI with Spring Boot and OCI Generative AI",
+      "youtube_title": "How to use Spring AI with Spring Boot and OCI Generative AI",
+      "date": "2026-12-13",
+      "published_at": "2026-12-13T17:06:49+00:00",
+      "tldr": "All the free resources for each day: codebysophy.github.io/techmas-2026 How to connect a Spring Boot app to AI with Spring AI and OCI Generative AI Spring AI is the toolkit that lets a Java Spring Boot app send a prompt to an AI model and get an answer back. 1. Add two libraries to your pom.xml: Spring AI Oracle and the Spring AI ChatClient. 2. Spring AI Oracle connects your Spring Boot app to OCI Generative AI. 3.",
+      "tldr_status": "sourced",
+      "series": "techmas",
+      "series_day": 13,
+      "topics": [
+        "java",
+        "ai"
+      ],
+      "platforms": {
+        "youtube": "2eiGI3Z-dzo"
+      },
+      "duration": null,
+      "duration_seconds": null,
+      "view_count": 269,
+      "short": true,
+      "description": "All the free resources for each day: codebysophy.github.io/techmas-2026\n\nHow to connect a Spring Boot app to AI with Spring AI and OCI Generative AI\n\nSpring AI is the toolkit that lets a Java Spring Boot app send a prompt to an AI model and get an answer back.\n\n1. Add two libraries to your pom.xml: Spring AI Oracle and the Spring AI ChatClient.\n2. Spring AI Oracle connects your Spring Boot app to OCI Generative AI.\n3. ChatClient gives you a simple, friendly way to build a prompt.\n4. Chain prompt, user, call and content to send your question and read the text answer.\n\nFor our Techmas app, that's our goal tracker sending its first prompt to OCI Generative AI.\n\nThis is Day 13 of Techmas, where we build one piece of a live application every day in December until it goes live on December 25.\n\n#techmas #springai #springboot #java #oci #generativeai #ai #coding",
+      "code_urls": [],
+      "takeaways": [],
+      "takeaways_status": "placeholder",
+      "faq": [],
+      "faq_status": "placeholder",
+      "canonical_platform": "youtube",
+      "captions_status": "blocked",
+      "transcript_source": null,
+      "transcript_file": null,
+      "thumbnail_vertical": "https://i.ytimg.com/vi/2eiGI3Z-dzo/oar2.jpg",
+      "thumbnail_wide": "https://i.ytimg.com/vi/2eiGI3Z-dzo/maxresdefault.jpg",
+      "source": "rss+watch"
+    },
     {
       "slug": "keep-going-computer-science-feels-too",
       "title": "How to keep going when computer science feels too hard",
@@ -17,9 +86,9 @@
       "platforms": {
         "youtube": "HMl_yxolB4E"
       },
-      "duration": "PT1M6S",
-      "duration_seconds": 66,
-      "view_count": 92,
+      "duration": null,
+      "duration_seconds": null,
+      "view_count": 301,
       "short": true,
       "description": "How to keep going when computer science feels too hard\n\nSomething being hard, or seeming hard, doesn't necessarily mean it isn't worth going after.\n\n1. Don't let one bad grade decide it. My first B was in AP Computer Science, and as a straight A student it made me think coding wasn't for me.\n2. Notice what you keep coming back to. All of my ideas revolved around coding, from creating an app to doing everything with software.\n3. Be willing to switch paths. I started as a biomedical engineering major and switched to computer science and engineering.\n4. Go after what you really want. It was incredibly hard, but I knew software was what I really wanted to do.\n\nFrom my interview with Stephen Ibaraki for IEEE-SC\n\n#computerscience #csmajor #learntocode #codingjourney #womenintech #collegetips #engineering #careerchange",
       "code_urls": [],
@@ -51,9 +120,9 @@
       "platforms": {
         "youtube": "xAAatMmJdaE"
       },
-      "duration": "PT55S",
-      "duration_seconds": 55,
-      "view_count": 217,
+      "duration": null,
+      "duration_seconds": null,
+      "view_count": 394,
       "short": true,
       "description": "All the free resources for each day: codebysophy.github.io/techmas-2026\n\nWhat is temperature in AI and why do you get a different answer every time\n\nTemperature is the setting that decides whether a large language model (LLM) gives you the same answer every time or a different one.\n\n1. An LLM writes its answer one token at a time, and a token is a small chunk of a word.\n2. It scores every possible next token, picks one, adds it on, and guesses again.\n3. Set the temperature to 0 and you get a consistent answer every time.\n4. Turn the temperature up and the answers start to vary.\n\nFor our Techmas app, that's the first step toward the AI coach our goal tracker gets this week.\n\nThis is Day 12 of Techmas, where we build one piece of a live application every day in December until it goes live on December 25.\n\n#techmas #ai #llm #temperature #artificialintelligence #generativeai #oci #coding",
       "code_urls": [],
@@ -83,9 +152,9 @@
       "platforms": {
         "youtube": "k5F1oPKkovU"
       },
-      "duration": "PT35S",
-      "duration_seconds": 35,
-      "view_count": 1048,
+      "duration": null,
+      "duration_seconds": null,
+      "view_count": 1133,
       "short": true,
       "description": "Is learning syntax the most important part of being a software engineer\n\nSyntax has always been the least important part of the job, and we've had autocomplete for a while.\n\n1. Know what to build and why you're building it.\n2. Judge whether the design is good.\n3. Plan how to scale it and how to maintain it.\n4. Keep a human in the loop. Check and vet everything, and review the code yourself before anything goes out.\n\nFrom my interview with Stephen Ibaraki for IEEE-SC\n\n#softwareengineering #learntocode #programming #coding #syntax #codereview #aiandcoding #careeradvice",
       "code_urls": [],
@@ -117,9 +186,9 @@
       "platforms": {
         "youtube": "q6QgC911-Wo"
       },
-      "duration": "PT1M10S",
-      "duration_seconds": 70,
-      "view_count": 927,
+      "duration": null,
+      "duration_seconds": null,
+      "view_count": 985,
       "short": true,
       "description": "All the free resources for each day: codebysophy.github.io/techmas-2026\n\nHow to write unit tests that actually catch bugs\n\nA unit test is code that checks one small piece of your app, like a single method, so you find out in seconds if a change broke something.\n\n1. Write a JUnit test in three steps: set up the scenario, run the code, then assert the result you expected.\n2. Run your whole test suite after every change instead of checking by hand.\n3. Test edge cases and invalid input, not just the happy path.\n\nFor our Techmas app, that's JUnit tests for our goal tracker.\n\nThis is Day 11 of Techmas, where we build one piece of a live application every day in December until it goes live on December 25.\n\n#techmas #unittesting #junit #java #softwaretesting #coding #programming #learntocode",
       "code_urls": [],
@@ -152,9 +221,9 @@
       "platforms": {
         "youtube": "2MhwtF3unp8"
       },
-      "duration": "PT1M7S",
-      "duration_seconds": 67,
-      "view_count": 631,
+      "duration": null,
+      "duration_seconds": null,
+      "view_count": 632,
       "short": true,
       "description": "All the free resources for each day: codebysophy.github.io/techmas-2026\n\nWhat is business logic in an app\n\nBusiness logic is the code that works things out from your data using the rules of what your app is for.\n\n1. The controller handles requests coming in and going out.\n2. The data is modeled with JPA and linked to a database.\n3. A streak feature is business logic: it calculates your streak from your check-ins.\n4. Cramming it all into two files gets hard to maintain and scale.\n5. Practice good code hygiene, including with AI-generated code.\n\nFor our Techmas app, that's a streak calculator that works out our streaks.\n\nThis is Day 10 of Techmas, where we build one piece of a live application every day in December until it goes live on December 25.\n\n#techmas #businesslogic #coding #programming #java #softwareengineering #learntocode #codenewbie",
       "code_urls": [],
@@ -184,9 +253,9 @@
       "platforms": {
         "youtube": "qaI_L4pOwPo"
       },
-      "duration": "PT29S",
-      "duration_seconds": 29,
-      "view_count": 1131,
+      "duration": null,
+      "duration_seconds": null,
+      "view_count": 1142,
       "short": true,
       "description": "How to get out of your comfort zone and keep improving\n\nBeing comfortable feels good, but everything that makes you better sits at the edge of your comfort zone.\n\n1. Ask yourself \"are you comfortable?\" If you are, look for something that challenges you.\n2. Keep learning more, getting better and meeting new people.\n3. Pick one small thing that moves you a little closer to uncomfortable so you can improve and expand.\n\nFrom my interview with Stephen Ibaraki for IEEE-SC\n\n#comfortzone #growthmindset #personalgrowth #selfimprovement #careeradvice #learning #womenintech #coding",
       "code_urls": [],
@@ -218,9 +287,9 @@
       "platforms": {
         "youtube": "_EdBXelBYTg"
       },
-      "duration": "PT1M9S",
-      "duration_seconds": 69,
-      "view_count": 576,
+      "duration": null,
+      "duration_seconds": null,
+      "view_count": 582,
       "short": true,
       "description": "All the free resources for each day: codebysophy.github.io/techmas-2026\n\nHow to connect a Java app to a free cloud database (Oracle Autonomous Database) without risking your production data.\n\nWhen your app goes live, it needs a database in the cloud, not just a file on your laptop.\n\n1. H2 is great for testing and practice, but it only saves your data on your laptop.\n2. Make your practice database the default, with a separate local profile and production profile.\n3. Keep the login credentials for your production database outside your project, and lock down access.\n4. Git ignore any files you don't want anyone else seeing, so they never get committed.\n\nFor our Techmas app, that's moving our goals from H2 to a free Oracle Autonomous Database in the cloud.\n\nThis is Day 9 of Techmas, where we build one piece of a live application every day in December until it goes live on December 25.\n\n#techmas #database #oracle #clouddatabase #springboot #java #gitignore #learntocode",
       "code_urls": [],
@@ -252,9 +321,9 @@
       "platforms": {
         "youtube": "9QMC_GqmKEE"
       },
-      "duration": "PT1M11S",
-      "duration_seconds": 71,
-      "view_count": 386,
+      "duration": null,
+      "duration_seconds": null,
+      "view_count": 388,
       "short": true,
       "description": "All the free resources for each day: codebysophy.github.io/techmas-2026\n\nDatabases explained for beginners, adding one to a Java goal tracker app with Spring Boot and H2.\n\nA database keeps your app's data safe, even after the app restarts.\n\n1. Until now, every goal lived inside a Java variable, so restarting the app wiped the data.\n2. Describe what your app does and circle the nouns. Those nouns are likely the data you need to model.\n3. Understand the relationships between your data, like one to one or one to many.\n4. @Entity takes a whole Java class and models it as a table.\n5. @Repository lets you write Java code to work with that data.\n\nFor our Techmas app, that's an H2 database that saves our goals and check-ins into a file inside the project.\n\nThis is Day 8 of Techmas, where we build one piece of a live application every day in December until it goes live on December 25.\n\n#techmas #database #databases #springboot #java #h2database #backend #learntocode",
       "code_urls": [],
@@ -286,9 +355,9 @@
       "platforms": {
         "youtube": "it2ykLhDG4Q"
       },
-      "duration": "PT56S",
-      "duration_seconds": 56,
-      "view_count": 552,
+      "duration": null,
+      "duration_seconds": null,
+      "view_count": 556,
       "short": true,
       "description": "All the free resources for each day: codebysophy.github.io/techmas-2026\n\nREST APIs explained for beginners, building one from scratch for a goal tracker app.\n\nAn API is how your app talks to everyone else. Think of it like a menu, an address plus a verb.\n\n1. GET means \"show me.\"\n2. POST means \"add this.\"\n3. Define what a goal looks like, then write a controller that handles the requests coming into and going out of your app.\n4. Restart the app and the goals are gone, because there's no database attached yet.\n\nFor our Techmas app, that's a Spring Boot controller for our 2027 goals.\n\nThis is Day 7 of Techmas, where we build one piece of a live application every day in December until it goes live on December 25.\n\n#techmas #restapi #api #springboot #java #backend #learntocode #softwareengineering",
       "code_urls": [],
@@ -318,8 +387,8 @@
       "platforms": {
         "youtube": "Xm3ihJq7Yjw"
       },
-      "duration": "PT56S",
-      "duration_seconds": 56,
+      "duration": null,
+      "duration_seconds": null,
       "view_count": 591,
       "short": true,
       "description": "Follow if you're breaking into tech in 2027.\n\nThe hardest part of software engineering is failing out loud, in front of people.\n\n1. Everyone struggles and fails, over and over. That part is normal.\n2. Being wrong in public is uncomfortable, and it's also how you become a subject matter expert.\n3. The faster you recover and learn, the faster you grow. That's what makes you senior.\n4. Set up systems that let you fail and recover quickly, so you're not stuck in the failure.\n\nSave this for the next time you feel behind.\n\n#softwareengineering #softwareengineer #techcareers #learntocode #juniordeveloper #womenintech #codinglife",
@@ -352,9 +421,9 @@
       "platforms": {
         "youtube": "f2xex_E_Ow8"
       },
-      "duration": "PT56S",
-      "duration_seconds": 56,
-      "view_count": 1345,
+      "duration": null,
+      "duration_seconds": null,
+      "view_count": 1356,
       "short": true,
       "description": "All the free resources for each day: codebysophy.github.io/techmas-2026\n\nHow to create a Spring Boot project from scratch, a Java backend tutorial for beginners.\n\n1. Go to start.spring.io and fill in the fields: Maven, Java, your Spring Boot version, group, artifact, packaging, and configuration\n2. Pick Java 27 and add the Spring Web dependency\n3. Click Generate to download a zip file, which is your project\n4. Open it in any code editor, like VS Code or IntelliJ\n5. Write your first endpoint\n6. Run it with ./mvnw spring-boot:run and open localhost:8080/hello in your browser\n\nThis is Day 6 of Techmas, a free 25-day build where we make one piece of a live app every day in December until it goes live on December 25.\n\n#techmas #springboot #java #learnjava #learntocode",
       "code_urls": [],
@@ -386,9 +455,9 @@
       "platforms": {
         "youtube": "zFpI8qFDtj4"
       },
-      "duration": "PT32S",
-      "duration_seconds": 32,
-      "view_count": 1259,
+      "duration": null,
+      "duration_seconds": null,
+      "view_count": 1261,
       "short": true,
       "description": "All the free resources for each day: codebysophy.github.io/techmas-2026\n\nWhat the cloud is and cloud computing explained.\n\nThe cloud is a computer in a data center that never turns off.\n\n1. An app that only lives on your laptop disappears as soon as you close it\n2. Deploying to the cloud means you can always reach your application\n3. Providers also offer databases, storage, and even AI, not just computers\n\nFor our Techmas app, that's OCI compute, database, and AI services.\n\nThis is Day 5 of Techmas, where we build one piece of a live application every day in December until it goes live on December 25.\n\n#techmas #cloudcomputing #whatisthecloud #oraclecloud #oci #softwareengineering #learntocode #computerscience",
       "code_urls": [],
@@ -420,9 +489,9 @@
       "platforms": {
         "youtube": "x6Kkb5kVxfU"
       },
-      "duration": "PT37S",
-      "duration_seconds": 37,
-      "view_count": 1572,
+      "duration": null,
+      "duration_seconds": null,
+      "view_count": 1575,
       "short": true,
       "description": "Follow if you're preparing for technical interviews.\n\nHow to prepare for LeetCode-style technical interview questions without memorizing hundreds of problems.\n\nCompanies still use LeetCode-style questions to see how you problem solve, not to see whether you memorized the answer. Prepare for that, and a question you've never seen stops being scary.\n\n1. Learn the patterns behind the questions, not the questions themselves\n2. Practice applying each pattern to as many different problems as you can\n3. When you get a question you've never seen, attack it with a strategy instead of hoping you've seen it before\n\n#leetcode #technicalinterview #codinginterview #softwareengineer #learntocode #csstudent #techcareer",
       "code_urls": [],
@@ -443,7 +512,7 @@
       "title": "How to set up a free Java dev environment | Techmas Day 4",
       "youtube_title": "How to set up a free Java dev environment | Techmas Day 4",
       "date": "2026-12-04",
-      "published_at": "2026-12-05T01:10:47+00:00",
+      "published_at": null,
       "tldr": "All the free resources for each day: codebysophy.github.io/techmas-2026 How to set up a free Java dev environment with three tools. You don't need a paid IDE or a fancy setup to start coding. Your dev environment is just three free tools. 1. A language SDK or runtime, so your computer can actually run your code 2. A code editor or IDE, so you can write and edit your code 3.",
       "tldr_status": "sourced",
       "series": "techmas",
@@ -454,10 +523,10 @@
       "platforms": {
         "youtube": "rDEp00cU3P0"
       },
-      "duration": "PT46S",
-      "duration_seconds": 46,
+      "duration": null,
+      "duration_seconds": null,
       "view_count": 676,
-      "short": true,
+      "short": false,
       "description": "All the free resources for each day: codebysophy.github.io/techmas-2026\n\nHow to set up a free Java dev environment with three tools.\n\nYou don't need a paid IDE or a fancy setup to start coding. Your dev environment is just three free tools.\n\n1. A language SDK or runtime, so your computer can actually run your code\n2. A code editor or IDE, so you can write and edit your code\n3. Version control plus a place to host it, so you have a history of every change and a repo you can show when you're looking for a job\n\nFor our Techmas app, that's the JDK for Java, IntelliJ or VS Code, and Git with GitHub.\n\nThis is Day 4 of Techmas, where we build one piece of a live application every day in December until it goes live on December 25.\n\n#techmas #devenvironment #java #learnjava #git #vscode #softwareengineering #learntocode #computerscience",
       "code_urls": [],
       "takeaways": [],
@@ -470,43 +539,7 @@
       "transcript_file": null,
       "thumbnail_vertical": "https://i.ytimg.com/vi/rDEp00cU3P0/oar2.jpg",
       "thumbnail_wide": "https://i.ytimg.com/vi/rDEp00cU3P0/maxresdefault.jpg",
-      "source": "rss+watch"
-    },
-    {
-      "slug": "system-design-beginners-happens-click-button",
-      "title": "System Design for Beginners, What Happens When You Click a Button",
-      "youtube_title": "System Design for Beginners, What Happens When You Click a Button",
-      "date": "2026-12-03",
-      "published_at": "2026-12-04T00:46:09+00:00",
-      "tldr": "All the free resources for each day: codebysophy.github.io/techmas-2026 How system design works for beginners: what happens when you click a button in an app. System design sounds complicated, but almost every app comes down to 4 parts: 1. Frontend: what you see and click 2. Backend: the logic and processing 3. Database: where your data is stored 4.",
-      "tldr_status": "sourced",
-      "series": "techmas",
-      "series_day": 3,
-      "topics": [
-        "dsa",
-        "java",
-        "ai"
-      ],
-      "platforms": {
-        "youtube": "mH0KlqJTWjA"
-      },
-      "duration": "PT1M3S",
-      "duration_seconds": 63,
-      "view_count": 1299,
-      "short": true,
-      "description": "All the free resources for each day: codebysophy.github.io/techmas-2026\n\nHow system design works for beginners: what happens when you click a button in an app.\n\nSystem design sounds complicated, but almost every app comes down to 4 parts:\n1. Frontend: what you see and click\n2. Backend: the logic and processing\n3. Database: where your data is stored\n4. Outside services: APIs and tools your app calls, like AI\n\nThis is Day 3 of Techmas, a free 25-day build where you plan, code and deploy a live web app with Java and Spring Boot by Dec 25.\n\n#techmas #systemdesign #softwareengineering #learntocode #csstudent",
-      "code_urls": [],
-      "takeaways": [],
-      "takeaways_status": "placeholder",
-      "faq": [],
-      "faq_status": "placeholder",
-      "canonical_platform": "youtube",
-      "captions_status": "blocked",
-      "transcript_source": null,
-      "transcript_file": null,
-      "thumbnail_vertical": "https://i.ytimg.com/vi/mH0KlqJTWjA/oar2.jpg",
-      "thumbnail_wide": "https://i.ytimg.com/vi/mH0KlqJTWjA/maxresdefault.jpg",
-      "source": "rss+watch"
+      "source": "watch-page"
     },
     {
       "slug": "learn-java-right-order",
@@ -524,10 +557,10 @@
       "platforms": {
         "youtube": "Yp5w2cRa8y0"
       },
-      "duration": "PT44S",
-      "duration_seconds": 44,
+      "duration": null,
+      "duration_seconds": null,
       "view_count": 1219,
-      "short": true,
+      "short": false,
       "description": "Learning Java? Focus on these, in this order. 1. The basics: variables, loops, if statements, and small programs you actually run. 2. Object-oriented programming and software design, so your code stays maintainable as it grows. 3. Libraries, because good code doesn't mean reinventing everything. 4. Code that talks to the outside world: APIs and databases. Save this for your next study session, and comment where you're stuck. #java #learntocode #computerscience #csstudent #programming",
       "code_urls": [],
       "takeaways": [],
@@ -540,6 +573,42 @@
       "transcript_file": null,
       "thumbnail_vertical": "https://i.ytimg.com/vi/Yp5w2cRa8y0/oar2.jpg",
       "thumbnail_wide": "https://i.ytimg.com/vi/Yp5w2cRa8y0/maxresdefault.jpg",
+      "source": "watch-page"
+    },
+    {
+      "slug": "system-design-beginners-happens-click-button",
+      "title": "System Design for Beginners, What Happens When You Click a Button",
+      "youtube_title": "System Design for Beginners, What Happens When You Click a Button",
+      "date": "2026-12-03",
+      "published_at": null,
+      "tldr": "All the free resources for each day: codebysophy.github.io/techmas-2026 How system design works for beginners: what happens when you click a button in an app. System design sounds complicated, but almost every app comes down to 4 parts: 1. Frontend: what you see and click 2. Backend: the logic and processing 3. Database: where your data is stored 4.",
+      "tldr_status": "sourced",
+      "series": "techmas",
+      "series_day": 3,
+      "topics": [
+        "dsa",
+        "java",
+        "ai"
+      ],
+      "platforms": {
+        "youtube": "mH0KlqJTWjA"
+      },
+      "duration": null,
+      "duration_seconds": null,
+      "view_count": 1299,
+      "short": false,
+      "description": "All the free resources for each day: codebysophy.github.io/techmas-2026\n\nHow system design works for beginners: what happens when you click a button in an app.\n\nSystem design sounds complicated, but almost every app comes down to 4 parts:\n1. Frontend: what you see and click\n2. Backend: the logic and processing\n3. Database: where your data is stored\n4. Outside services: APIs and tools your app calls, like AI\n\nThis is Day 3 of Techmas, a free 25-day build where you plan, code and deploy a live web app with Java and Spring Boot by Dec 25.\n\n#techmas #systemdesign #softwareengineering #learntocode #csstudent",
+      "code_urls": [],
+      "takeaways": [],
+      "takeaways_status": "placeholder",
+      "faq": [],
+      "faq_status": "placeholder",
+      "canonical_platform": "youtube",
+      "captions_status": "blocked",
+      "transcript_source": null,
+      "transcript_file": null,
+      "thumbnail_vertical": "https://i.ytimg.com/vi/mH0KlqJTWjA/oar2.jpg",
+      "thumbnail_wide": "https://i.ytimg.com/vi/mH0KlqJTWjA/maxresdefault.jpg",
       "source": "watch-page"
     },
     {
@@ -559,10 +628,10 @@
       "platforms": {
         "youtube": "7Ofxu8javs4"
       },
-      "duration": "PT31S",
-      "duration_seconds": 31,
+      "duration": null,
+      "duration_seconds": null,
       "view_count": 755,
-      "short": true,
+      "short": false,
       "description": "All the free resources for each day: codebysophy.github.io/techmas-2026\n\nHow to write a software spec before you code, step by step.\n\nA software spec (or requirements doc) tells you, or your AI coding assistant, exactly what to build before any code gets written. A good spec has 5 parts:\n1. User stories: who it's for, what they want, and why\n2. Definition of done: what \"finished\" looks like\n3. Edge cases\n4. Out of scope: what you don't want built\n5. Open questions\n\nUsing AI to code? Add a \"For AI\" section with context, an example, how to check it's done, and \"ask me before you build.\"\n\nThis is Day 2 of Techmas, a free 25-day build where you plan, code and deploy a live web app with Java and Spring Boot by Dec 25.\n\n#techmas #softwareengineering #learntocode #csstudent #aicoding",
       "code_urls": [],
       "takeaways": [],
@@ -594,10 +663,10 @@
       "platforms": {
         "youtube": "gJ-p0VaJD7E"
       },
-      "duration": "PT54S",
-      "duration_seconds": 54,
-      "view_count": 509,
-      "short": true,
+      "duration": null,
+      "duration_seconds": null,
+      "view_count": 511,
+      "short": false,
       "description": "All the free resources for each day: codebysophy.github.io/techmas-2026\n\nWelcome to Techmas 2026. Every day until December 25th, we're building one piece of a real web app together, a goal tracker for 2027, with Java, Spring Boot, and Oracle Cloud. It goes live on Christmas, and it's completely free.",
       "code_urls": [],
       "takeaways": [],
@@ -618,7 +687,7 @@
       "youtube_title": "Lead with curiosity when networking",
       "date": "2026-12-01",
       "published_at": null,
-      "tldr": "Lead with curiosity when networking",
+      "tldr": "People hate being asked for a job, but they don't mind talking about themselves. If you're networking to find mentors, lead with curiosity. The moment it feels transactional, you lose the connection. #networking #mentorship #techcareer #csstudent #softwareengineer",
       "tldr_status": "sourced",
       "series": null,
       "series_day": null,
@@ -628,11 +697,11 @@
       "platforms": {
         "youtube": "y27yOnZFHWk"
       },
-      "duration": "PT36S",
-      "duration_seconds": 36,
-      "view_count": 1400,
-      "short": true,
-      "description": "",
+      "duration": null,
+      "duration_seconds": null,
+      "view_count": 1427,
+      "short": false,
+      "description": "People hate being asked for a job, but they don't mind talking about themselves. If you're networking to find mentors, lead with curiosity. The moment it feels transactional, you lose the connection.\n\n#networking #mentorship #techcareer #csstudent #softwareengineer",
       "code_urls": [],
       "takeaways": [],
       "takeaways_status": "placeholder",
@@ -662,10 +731,10 @@
       "platforms": {
         "youtube": "Idv2F2P8pL0"
       },
-      "duration": "PT34S",
-      "duration_seconds": 34,
+      "duration": null,
+      "duration_seconds": null,
       "view_count": 506,
-      "short": true,
+      "short": false,
       "description": "What I'd want you to say at a career fair in the first 20 seconds. Skip \"so what does your company do?\" and open with your name, your major, whether you want full-time or an internship, and one or two resume highlights.\n\n#careerfair #softwareengineer #csstudent #internship #techcareer #computerscience",
       "code_urls": [],
       "takeaways": [],
@@ -696,10 +765,10 @@
       "platforms": {
         "youtube": "VK7hkAd5-28"
       },
-      "duration": "PT37S",
-      "duration_seconds": 37,
-      "view_count": 1297,
-      "short": true,
+      "duration": null,
+      "duration_seconds": null,
+      "view_count": 1300,
+      "short": false,
       "description": "My first manager when I interned at Goldman Sachs told me that software engineering boils down to setting up a good testing environment and failing over and over and over and over again until you get the piece of software to do what you want it to do. The question is not, did you fail? The question becomes, how fast can you recover? Software engineering is learning to fail fast. Experience in tech is just rep count. The people who seem fluent have simply just seen the problem more often than you have. I truly wish that someone would have told me this earlier on in my career because it would have saved a lot of sleepless nights.\n\n#softwareengineering #failfast #techinternship #techcareers #softwareengineer #computerscience",
       "code_urls": [],
       "takeaways": [],
@@ -731,10 +800,10 @@
       "platforms": {
         "youtube": "6e7i769-Rlc"
       },
-      "duration": "PT42S",
-      "duration_seconds": 42,
+      "duration": null,
+      "duration_seconds": null,
       "view_count": 1241,
-      "short": true,
+      "short": false,
       "description": "Follow if you're prepping for coding interviews.\n\nHow to solve merge intervals in a coding interview\n\nYou're given a list of intervals, each one has a start and an end, some of them overlap, and they want you to merge the overlapping ones into one clean list. This is the merge intervals pattern. You sort the intervals by start time, because once they're in order, the only interval that can overlap the one you're on is the one right before it. Then you walk the list once. If the current one starts before or right when the last one ends, they overlap, so you stretch the last one's end out to whichever end is bigger. If it starts after, there's a gap, so you start a new interval.\n\nYou'll see this same family in Insert Interval, Meeting Rooms, Meeting Rooms Two, and Interval List Intersections. If they hand you start and end pairs, sort by start first.\n\nThis was Day 10 of explaining DSA to you like a toddler.\n#leetcode #codinginterview #dsa #java #mergeintervals",
       "code_urls": [],
       "takeaways": [],
@@ -755,9 +824,9 @@
       "youtube_title": "How to study LeetCode without memorizing the questions #shorts",
       "date": "2026-11-27",
       "published_at": null,
-      "tldr": "Passing a technical interview boils down to pattern recognition, not memorization. If you're memorizing LeetCode questions, you're doing it wrong. Start by learning the patterns, and once you know those, apply them to as many questions as possible for practice. I won't act like luck doesn't play a role here, but what do they say about luck? Luck is when opportunity meets preparation, so you need to be prepared.",
+      "tldr": "How to study LeetCode without memorizing the questions",
       "tldr_status": "sourced",
-      "series": "dsa-toddler",
+      "series": null,
       "series_day": null,
       "topics": [
         "dsa"
@@ -765,11 +834,11 @@
       "platforms": {
         "youtube": "lG44KfAS7V0"
       },
-      "duration": "PT30S",
-      "duration_seconds": 30,
-      "view_count": 241,
-      "short": true,
-      "description": "Passing a technical interview boils down to pattern recognition, not memorization. If you're memorizing LeetCode questions, you're doing it wrong. Start by learning the patterns, and once you know those, apply them to as many questions as possible for practice. I won't act like luck doesn't play a role here, but what do they say about luck? Luck is when opportunity meets preparation, so you need to be prepared. If you don't know where to start, I have an entire series where I break down data structures and algorithms to you like a toddler.\n\n#leetcode #technicalinterview #codinginterview #dsa #programming #computerscience",
+      "duration": null,
+      "duration_seconds": null,
+      "view_count": null,
+      "short": false,
+      "description": "",
       "code_urls": [],
       "takeaways": [],
       "takeaways_status": "placeholder",
@@ -800,10 +869,10 @@
       "platforms": {
         "youtube": "MsgqoQz9CKw"
       },
-      "duration": "PT1M2S",
-      "duration_seconds": 62,
-      "view_count": 1229,
-      "short": true,
+      "duration": null,
+      "duration_seconds": null,
+      "view_count": 1236,
+      "short": false,
       "description": "Yes. For me, an engineering degree single-handedly changed the trajectory of my life.\n\nIs an engineering degree worth it? For me, it single-handedly changed the trajectory of my life. I picked a major that would let me land a job, and the hard classes (calculus, physics, compilers, data structures and algorithms) built critical thinking and problem-solving skills that transfer to any industry and any role.\n\nHere's your sign to finish that engineering degree.\n\n#engineeringdegree #computerscience #engineeringstudent #shorts",
       "code_urls": [],
       "takeaways": [],
@@ -834,10 +903,10 @@
       "platforms": {
         "youtube": "pC-NqSgA4CA"
       },
-      "duration": "PT53S",
-      "duration_seconds": 53,
-      "view_count": 2775,
-      "short": true,
+      "duration": null,
+      "duration_seconds": null,
+      "view_count": null,
+      "short": false,
       "description": "",
       "code_urls": [],
       "takeaways": [],
@@ -868,10 +937,10 @@
       "platforms": {
         "youtube": "g2oKDcQ2lP0"
       },
-      "duration": "PT50S",
-      "duration_seconds": 50,
+      "duration": null,
+      "duration_seconds": null,
       "view_count": 657,
-      "short": true,
+      "short": false,
       "description": "",
       "code_urls": [],
       "takeaways": [],
@@ -902,10 +971,10 @@
       "platforms": {
         "youtube": "ZK8l0meSDxI"
       },
-      "duration": "PT39S",
-      "duration_seconds": 39,
+      "duration": null,
+      "duration_seconds": null,
       "view_count": 525,
-      "short": true,
+      "short": false,
       "description": "",
       "code_urls": [],
       "takeaways": [],
@@ -936,10 +1005,10 @@
       "platforms": {
         "youtube": "yXlLPGAyHFA"
       },
-      "duration": "PT37S",
-      "duration_seconds": 37,
-      "view_count": 1695,
-      "short": true,
+      "duration": null,
+      "duration_seconds": null,
+      "view_count": null,
+      "short": false,
       "description": "",
       "code_urls": [],
       "takeaways": [],
@@ -971,10 +1040,10 @@
       "platforms": {
         "youtube": "w6bbOI-ZO4I"
       },
-      "duration": "PT35S",
-      "duration_seconds": 35,
+      "duration": null,
+      "duration_seconds": null,
       "view_count": 334,
-      "short": true,
+      "short": false,
       "description": "",
       "code_urls": [],
       "takeaways": [],
@@ -1005,10 +1074,10 @@
       "platforms": {
         "youtube": "3jN8nurqPDU"
       },
-      "duration": "PT52S",
-      "duration_seconds": 52,
-      "view_count": 4707,
-      "short": true,
+      "duration": null,
+      "duration_seconds": null,
+      "view_count": null,
+      "short": false,
       "description": "",
       "code_urls": [],
       "takeaways": [],
@@ -1039,10 +1108,10 @@
       "platforms": {
         "youtube": "_eIUEy_QVVo"
       },
-      "duration": "PT44S",
-      "duration_seconds": 44,
+      "duration": null,
+      "duration_seconds": null,
       "view_count": 1298,
-      "short": true,
+      "short": false,
       "description": "",
       "code_urls": [],
       "takeaways": [],
@@ -1073,10 +1142,10 @@
       "platforms": {
         "youtube": "yQkpUtLXtmg"
       },
-      "duration": "PT53S",
-      "duration_seconds": 53,
-      "view_count": 679,
-      "short": true,
+      "duration": null,
+      "duration_seconds": null,
+      "view_count": null,
+      "short": false,
       "description": "",
       "code_urls": [],
       "takeaways": [],
@@ -1107,10 +1176,10 @@
       "platforms": {
         "youtube": "Pv7uInAdH2k"
       },
-      "duration": "PT44S",
-      "duration_seconds": 44,
-      "view_count": 1471,
-      "short": true,
+      "duration": null,
+      "duration_seconds": null,
+      "view_count": 1475,
+      "short": false,
       "description": "Let me know if you would want the link for something like this! #coding #computerscience #computersciencestudent #codingprojectideas \n.\n.\njava coding projects computerscience creative coding projects engineering",
       "code_urls": [],
       "takeaways": [],
@@ -1141,10 +1210,10 @@
       "platforms": {
         "youtube": "cnMjUcAJ3fw"
       },
-      "duration": "PT53S",
-      "duration_seconds": 53,
-      "view_count": 912,
-      "short": true,
+      "duration": null,
+      "duration_seconds": null,
+      "view_count": 913,
+      "short": false,
       "description": "",
       "code_urls": [],
       "takeaways": [
@@ -1193,10 +1262,10 @@
       "platforms": {
         "youtube": "Nkg3MNnxq6A"
       },
-      "duration": "PT54S",
-      "duration_seconds": 54,
+      "duration": null,
+      "duration_seconds": null,
       "view_count": 1127,
-      "short": true,
+      "short": false,
       "description": "In case you’re interested in reading the full article! \n\nhttps://www.gatesnotes.com/a-turbulen...",
       "code_urls": [],
       "takeaways": [],
@@ -1225,10 +1294,10 @@
       "platforms": {
         "youtube": "z2gWp0D7Tis"
       },
-      "duration": "PT28S",
-      "duration_seconds": 28,
+      "duration": null,
+      "duration_seconds": null,
       "view_count": 547,
-      "short": true,
+      "short": false,
       "description": "",
       "code_urls": [],
       "takeaways": [],
@@ -1249,22 +1318,21 @@
       "youtube_title": "When to use an ArrayList in a technical interview ?",
       "date": "2026-09-03",
       "published_at": null,
-      "tldr": "As a clarification in case this confuses anyone! remove() itself doesn’t resize the array down. However trimToSize() would actually resize the array down for you if that’s something you needed! Let’s pass those technical interviews together!! What is an arraylist, when should you think to use it? And how is it different from an array?? The code snippets use modern Java btw. Lmk if you have questions!!",
+      "tldr": "When to use an ArrayList in a technical interview ?",
       "tldr_status": "sourced",
       "series": "dsa-toddler",
       "series_day": null,
       "topics": [
-        "dsa",
-        "java"
+        "dsa"
       ],
       "platforms": {
         "youtube": "Yqjopym6QaI"
       },
-      "duration": "PT54S",
-      "duration_seconds": 54,
-      "view_count": 1094,
-      "short": true,
-      "description": "As a clarification in case this confuses anyone! remove() itself doesn’t resize the array down. \n\nHowever trimToSize() would actually resize the array down for you if that’s something you needed! \n\nLet’s pass those technical interviews together!! What is an arraylist, when should you think to use it? And how is it different from an array?? The code snippets use modern Java btw. Lmk if you have questions!! \n\n#dsa #technicalinterview #programming #computerscience #engineering",
+      "duration": null,
+      "duration_seconds": null,
+      "view_count": null,
+      "short": false,
+      "description": "",
       "code_urls": [],
       "takeaways": [],
       "takeaways_status": "placeholder",
@@ -1292,10 +1360,10 @@
       "platforms": {
         "youtube": "LN-Auo4QkEo"
       },
-      "duration": "PT10S",
-      "duration_seconds": 10,
+      "duration": null,
+      "duration_seconds": null,
       "view_count": 1634,
-      "short": true,
+      "short": false,
       "description": "",
       "code_urls": [],
       "takeaways": [],
@@ -1326,10 +1394,10 @@
       "platforms": {
         "youtube": "BsAE9HbhW1I"
       },
-      "duration": "PT1M1S",
-      "duration_seconds": 61,
-      "view_count": 1575,
-      "short": true,
+      "duration": null,
+      "duration_seconds": null,
+      "view_count": 1576,
+      "short": false,
       "description": "",
       "code_urls": [],
       "takeaways": [],
@@ -1350,7 +1418,7 @@
       "youtube_title": "The easiest way to start with Raspberry Pi #electronics #coding",
       "date": "2026-08-31",
       "published_at": null,
-      "tldr": "This one’s for anyone who’s ever looked at a circuit board and thought “not for me.” Ep 2 of #HardwareForHotGirls: setting up a Raspberry Pi 4 from scratch. No prior knowledge, no gatekeeping, just figuring it out in real time. Follow along!!! In the next episode we are going to control our LEDs with code. #electronics #engineering #raspberrypi #programming",
+      "tldr": "The easiest way to start with Raspberry Pi",
       "tldr_status": "sourced",
       "series": null,
       "series_day": null,
@@ -1360,11 +1428,11 @@
       "platforms": {
         "youtube": "5pxWuEi1JTg"
       },
-      "duration": "PT1M15S",
-      "duration_seconds": 75,
-      "view_count": 1172,
-      "short": true,
-      "description": "This one’s for anyone who’s ever looked at a circuit board and thought “not for me.” \n\nEp 2 of #HardwareForHotGirls: setting up a Raspberry Pi 4 from scratch. \n\nNo prior knowledge, no gatekeeping, just figuring it out in real time. \n\nFollow along!!! In the next episode we are going to control our LEDs with code. #electronics #engineering #raspberrypi #programming",
+      "duration": null,
+      "duration_seconds": null,
+      "view_count": null,
+      "short": false,
+      "description": "",
       "code_urls": [],
       "takeaways": [],
       "takeaways_status": "placeholder",
@@ -1394,10 +1462,10 @@
       "platforms": {
         "youtube": "2oesA8K86oI"
       },
-      "duration": "PT1M20S",
-      "duration_seconds": 80,
+      "duration": null,
+      "duration_seconds": null,
       "view_count": 442,
-      "short": true,
+      "short": false,
       "description": "",
       "code_urls": [],
       "takeaways": [],
@@ -1428,10 +1496,10 @@
       "platforms": {
         "youtube": "swxc12x4lPo"
       },
-      "duration": "PT46S",
-      "duration_seconds": 46,
+      "duration": null,
+      "duration_seconds": null,
       "view_count": 1220,
-      "short": true,
+      "short": false,
       "description": "",
       "code_urls": [],
       "takeaways": [],
@@ -1462,10 +1530,10 @@
       "platforms": {
         "youtube": "C9KKowCHPe8"
       },
-      "duration": "PT2M39S",
-      "duration_seconds": 159,
+      "duration": null,
+      "duration_seconds": null,
       "view_count": 257,
-      "short": true,
+      "short": false,
       "description": "",
       "code_urls": [],
       "takeaways": [],
@@ -1496,10 +1564,10 @@
       "platforms": {
         "youtube": "8oLMLphd87w"
       },
-      "duration": "PT53S",
-      "duration_seconds": 53,
+      "duration": null,
+      "duration_seconds": null,
       "view_count": 695,
-      "short": true,
+      "short": false,
       "description": "",
       "code_urls": [],
       "takeaways": [],
@@ -1528,10 +1596,10 @@
       "platforms": {
         "youtube": "5Z5mTcDith8"
       },
-      "duration": "PT47S",
-      "duration_seconds": 47,
-      "view_count": 1200,
-      "short": true,
+      "duration": null,
+      "duration_seconds": null,
+      "view_count": 1229,
+      "short": false,
       "description": "",
       "code_urls": [],
       "takeaways": [],
@@ -1560,10 +1628,10 @@
       "platforms": {
         "youtube": "9zmRTEJQhTw"
       },
-      "duration": "PT48S",
-      "duration_seconds": 48,
+      "duration": null,
+      "duration_seconds": null,
       "view_count": 1707,
-      "short": true,
+      "short": false,
       "description": "",
       "code_urls": [],
       "takeaways": [],
@@ -1592,10 +1660,10 @@
       "platforms": {
         "youtube": "VhHl1SoywJQ"
       },
-      "duration": "PT1M52S",
-      "duration_seconds": 112,
+      "duration": null,
+      "duration_seconds": null,
       "view_count": 1371,
-      "short": true,
+      "short": false,
       "description": "",
       "code_urls": [],
       "takeaways": [],
@@ -1624,10 +1692,10 @@
       "platforms": {
         "youtube": "DX4LkQmn5Xk"
       },
-      "duration": "PT1M11S",
-      "duration_seconds": 71,
-      "view_count": 697,
-      "short": true,
+      "duration": null,
+      "duration_seconds": null,
+      "view_count": null,
+      "short": false,
       "description": "",
       "code_urls": [],
       "takeaways": [],
@@ -1658,10 +1726,10 @@
       "platforms": {
         "youtube": "1W3Ck7ZkPZ4"
       },
-      "duration": "PT58S",
-      "duration_seconds": 58,
-      "view_count": 753,
-      "short": true,
+      "duration": null,
+      "duration_seconds": null,
+      "view_count": 754,
+      "short": false,
       "description": "",
       "code_urls": [],
       "takeaways": [],
@@ -1692,10 +1760,10 @@
       "platforms": {
         "youtube": "7tyiqhF5z6k"
       },
-      "duration": "PT1M9S",
-      "duration_seconds": 69,
+      "duration": null,
+      "duration_seconds": null,
       "view_count": 1329,
-      "short": true,
+      "short": false,
       "description": "",
       "code_urls": [],
       "takeaways": [],
@@ -1724,10 +1792,10 @@
       "platforms": {
         "youtube": "pRWS5TXq16E"
       },
-      "duration": "PT9S",
-      "duration_seconds": 9,
-      "view_count": 2062,
-      "short": true,
+      "duration": null,
+      "duration_seconds": null,
+      "view_count": null,
+      "short": false,
       "description": "",
       "code_urls": [],
       "takeaways": [],
@@ -1756,10 +1824,10 @@
       "platforms": {
         "youtube": "SWZBsohzdOk"
       },
-      "duration": "PT34S",
-      "duration_seconds": 34,
+      "duration": null,
+      "duration_seconds": null,
       "view_count": 1695,
-      "short": true,
+      "short": false,
       "description": "",
       "code_urls": [],
       "takeaways": [],
@@ -1788,10 +1856,10 @@
       "platforms": {
         "youtube": "--Bkm3_QQls"
       },
-      "duration": "PT38S",
-      "duration_seconds": 38,
+      "duration": null,
+      "duration_seconds": null,
       "view_count": 1929,
-      "short": true,
+      "short": false,
       "description": "",
       "code_urls": [],
       "takeaways": [],
@@ -1820,10 +1888,10 @@
       "platforms": {
         "youtube": "ukWfdJiusiQ"
       },
-      "duration": "PT28S",
-      "duration_seconds": 28,
+      "duration": null,
+      "duration_seconds": null,
       "view_count": 1265,
-      "short": true,
+      "short": false,
       "description": "",
       "code_urls": [],
       "takeaways": [],
@@ -1852,10 +1920,10 @@
       "platforms": {
         "youtube": "U4V00C0TNQo"
       },
-      "duration": "PT54S",
-      "duration_seconds": 54,
-      "view_count": 1112,
-      "short": true,
+      "duration": null,
+      "duration_seconds": null,
+      "view_count": 1114,
+      "short": false,
       "description": "",
       "code_urls": [],
       "takeaways": [],
@@ -1884,10 +1952,10 @@
       "platforms": {
         "youtube": "kLi-l7eukrw"
       },
-      "duration": "PT51S",
-      "duration_seconds": 51,
+      "duration": null,
+      "duration_seconds": null,
       "view_count": 1192,
-      "short": true,
+      "short": false,
       "description": "",
       "code_urls": [],
       "takeaways": [],
@@ -1916,10 +1984,10 @@
       "platforms": {
         "youtube": "Z--o0t8uysM"
       },
-      "duration": "PT48S",
-      "duration_seconds": 48,
+      "duration": null,
+      "duration_seconds": null,
       "view_count": 828,
-      "short": true,
+      "short": false,
       "description": "",
       "code_urls": [],
       "takeaways": [],
@@ -1948,10 +2016,10 @@
       "platforms": {
         "youtube": "-Zcxa4l0sk0"
       },
-      "duration": "PT29S",
-      "duration_seconds": 29,
+      "duration": null,
+      "duration_seconds": null,
       "view_count": 874,
-      "short": true,
+      "short": false,
       "description": "",
       "code_urls": [],
       "takeaways": [],
@@ -1982,10 +2050,10 @@
       "platforms": {
         "youtube": "R7fju-dYwMg"
       },
-      "duration": "PT48S",
-      "duration_seconds": 48,
+      "duration": null,
+      "duration_seconds": null,
       "view_count": 667,
-      "short": true,
+      "short": false,
       "description": "",
       "code_urls": [],
       "takeaways": [],
@@ -2014,10 +2082,10 @@
       "platforms": {
         "youtube": "AUXen5iFTC8"
       },
-      "duration": "PT53S",
-      "duration_seconds": 53,
+      "duration": null,
+      "duration_seconds": null,
       "view_count": 437,
-      "short": true,
+      "short": false,
       "description": "",
       "code_urls": [],
       "takeaways": [],
@@ -2048,10 +2116,10 @@
       "platforms": {
         "youtube": "ZbBezmFSjZo"
       },
-      "duration": "PT1M10S",
-      "duration_seconds": 70,
-      "view_count": 387,
-      "short": true,
+      "duration": null,
+      "duration_seconds": null,
+      "view_count": null,
+      "short": false,
       "description": "",
       "code_urls": [],
       "takeaways": [],
@@ -2080,10 +2148,10 @@
       "platforms": {
         "youtube": "gQxw7V7TIKc"
       },
-      "duration": "PT37S",
-      "duration_seconds": 37,
+      "duration": null,
+      "duration_seconds": null,
       "view_count": 891,
-      "short": true,
+      "short": false,
       "description": "",
       "code_urls": [],
       "takeaways": [],
@@ -2112,10 +2180,10 @@
       "platforms": {
         "youtube": "Ie5kTT8jxxY"
       },
-      "duration": "PT12S",
-      "duration_seconds": 12,
+      "duration": null,
+      "duration_seconds": null,
       "view_count": 83,
-      "short": true,
+      "short": false,
       "description": "",
       "code_urls": [],
       "takeaways": [],
@@ -2144,10 +2212,10 @@
       "platforms": {
         "youtube": "t5OmBEVCqEc"
       },
-      "duration": "PT23S",
-      "duration_seconds": 23,
+      "duration": null,
+      "duration_seconds": null,
       "view_count": 1090,
-      "short": true,
+      "short": false,
       "description": "",
       "code_urls": [],
       "takeaways": [],
@@ -2178,10 +2246,10 @@
       "platforms": {
         "youtube": "XABsQlLuq98"
       },
-      "duration": "PT22S",
-      "duration_seconds": 22,
+      "duration": null,
+      "duration_seconds": null,
       "view_count": 919,
-      "short": true,
+      "short": false,
       "description": "",
       "code_urls": [],
       "takeaways": [],
@@ -2212,10 +2280,10 @@
       "platforms": {
         "youtube": "h-ZUHPRSdrg"
       },
-      "duration": "PT7S",
-      "duration_seconds": 7,
+      "duration": null,
+      "duration_seconds": null,
       "view_count": 2486,
-      "short": true,
+      "short": false,
       "description": "👇Vibe coding can hide a terrible backend \n\nA clean frontend can fool you. When you prompt your way to a working app, the AI optimizes for “does it run” and not whether it’s secure, scalable, or maintainable. That polished UI might be hiding exposed API keys, zero input validation, and business logic sitting in the client where anyone can read it. \n\nIt works in the demo and falls apart the second a real user touches it. This is exactly why CS fundamentals still matter: anyone can generate the frontend now, but knowing what’s broken underneath is the skill that separates a vibe coder from a software engineer.\n\n#computerscience #programming #csmajor #vibecoding #learntocode",
       "code_urls": [],
       "takeaways": [],
@@ -2236,19 +2304,23 @@
       "youtube_title": "How to actually survive as a CS major in 2026 #computerscience #tech #coding",
       "date": "2026-06-13",
       "published_at": null,
-      "tldr": "How to actually survive as a CS major in 2026",
+      "tldr": "👇🏼 Is a computer science degree still worth it in 2026? Short answer: yes, but only if you stop treating it like a finish line. Here’s the data everyone’s ignoring. A CS degree carries one of the highest ROIs of any major (~716%, per Research.com), and the Bureau of Labor Statistics projects computing jobs to grow 22% through 2033 which is far faster than average.",
       "tldr_status": "sourced",
       "series": null,
       "series_day": null,
-      "topics": [],
+      "topics": [
+        "dsa",
+        "career",
+        "ai"
+      ],
       "platforms": {
         "youtube": "9Td9w5O5Xro"
       },
-      "duration": "PT33S",
-      "duration_seconds": 33,
-      "view_count": 2100,
-      "short": true,
-      "description": "",
+      "duration": null,
+      "duration_seconds": null,
+      "view_count": 2169,
+      "short": false,
+      "description": "👇🏼 Is a computer science degree still worth it in 2026? \n\nShort answer: yes, but only if you stop treating it like a finish line.\n\nHere’s the data everyone’s ignoring. A CS degree carries one of the highest ROIs of any major (~716%, per Research.com), and the Bureau of Labor Statistics projects computing jobs to grow 22% through 2033 which is far faster than average. Early-career CS grads earn ~$87K vs ~$58K for the average major (NY Fed).\n\nSo why does it feel like this right now? Because entry-level hiring got harder. Layoffs + a flood of new grads = real competition for that first job. The bar went up and it’s staying up.\n\nThe degree isn’t dead. The passive version of it is.\nThe grads winning in 2026 aren’t grinding LeetCode in silence , they’re building in public and learning to direct AI instead of competing with it. AI-augmented over afraid.\n\nSave this if you’re about to pick your major. 📌\n\nBuilding anything right now? Tell me below 👇\n\nSources: U.S. Bureau of Labor Statistics (2024), NY Fed Labor Market for Recent Grads, Research.com (2026)",
       "code_urls": [],
       "takeaways": [],
       "takeaways_status": "placeholder",
@@ -2278,10 +2350,10 @@
       "platforms": {
         "youtube": "BXlZeAxLUsI"
       },
-      "duration": "PT22S",
-      "duration_seconds": 22,
+      "duration": null,
+      "duration_seconds": null,
       "view_count": 1780,
-      "short": true,
+      "short": false,
       "description": "Pattern matching for switch in modern Java. \n\n🚨 This is a code snippet 🚨\nFull details: JEP 441 (openjdk.org/jeps/441) #computerscience #programming #coding #csmajor",
       "code_urls": [],
       "takeaways": [],
@@ -2302,19 +2374,23 @@
       "youtube_title": "You're vibe coding all wrong #coding #tips",
       "date": "2026-06-11",
       "published_at": null,
-      "tldr": "You're vibe coding all wrong",
+      "tldr": "Vibe coding won't get you hired in 2026 — but refusing to learn it won't either. Here's what no one's telling CS students. 👇 Vibe coding = describing what you want in plain English and letting AI write the code. Karpathy coined it in 2025, Collins made it Word of the Year, and it's everywhere now. It's real and it's not going away.",
       "tldr_status": "sourced",
       "series": null,
       "series_day": null,
-      "topics": [],
+      "topics": [
+        "dsa",
+        "career",
+        "ai"
+      ],
       "platforms": {
         "youtube": "FwuYJnB41PY"
       },
-      "duration": "PT14S",
-      "duration_seconds": 14,
-      "view_count": 16000,
-      "short": true,
-      "description": "",
+      "duration": null,
+      "duration_seconds": null,
+      "view_count": 16722,
+      "short": false,
+      "description": "Vibe coding won't get you hired in 2026 — but refusing to learn it won't either. Here's what no one's telling CS students. 👇\n\nVibe coding = describing what you want in plain English and letting AI write the code. Karpathy coined it in 2025, Collins made it Word of the Year, and it's everywhere now. It's real and it's not going away.\n\nWHEN to vibe code:\n→ Prototypes, MVPs, side projects, hackathons (way faster ✅)\n→ Throwaway scripts + \"software for one\"\n→ Anything where speed over perfection\n\nWhen NOT to:\n→ Algorithms + systems work you're being graded or interviewed on\n→ Production code with zero review\n→ Anytime you couldn't explain the code if someone asked\n\nHOW to actually use it:\n\nWrite a precise spec, not a vague vibe\nRead every line it gives you\nIterate by refining the prompt, not copy-pasting blindly\nTest before you trust\n\nThe students getting hired aren't the ones who vibe code OR the ones who refuse to. They're the ones who can do both and know which moment calls for which. That's the whole skill now.\n\n#computerscience #programming #csmajor #vibecoding",
       "code_urls": [],
       "takeaways": [],
       "takeaways_status": "placeholder",
@@ -2342,10 +2418,10 @@
       "platforms": {
         "youtube": "OdAgbAy80WE"
       },
-      "duration": "PT11S",
-      "duration_seconds": 11,
+      "duration": null,
+      "duration_seconds": null,
       "view_count": 2037,
-      "short": true,
+      "short": false,
       "description": "",
       "code_urls": [],
       "takeaways": [],
@@ -2376,10 +2452,10 @@
       "platforms": {
         "youtube": "WUqB3YN5xuY"
       },
-      "duration": "PT33S",
-      "duration_seconds": 33,
+      "duration": null,
+      "duration_seconds": null,
       "view_count": 405,
-      "short": true,
+      "short": false,
       "description": "",
       "code_urls": [],
       "takeaways": [],
@@ -2408,10 +2484,10 @@
       "platforms": {
         "youtube": "JEtatFQJYQo"
       },
-      "duration": "PT50S",
-      "duration_seconds": 50,
+      "duration": null,
+      "duration_seconds": null,
       "view_count": 149,
-      "short": true,
+      "short": false,
       "description": "",
       "code_urls": [],
       "takeaways": [],
@@ -2442,10 +2518,10 @@
       "platforms": {
         "youtube": "Atex3yhmilQ"
       },
-      "duration": "PT31S",
-      "duration_seconds": 31,
+      "duration": null,
+      "duration_seconds": null,
       "view_count": 1062,
-      "short": true,
+      "short": false,
       "description": "",
       "code_urls": [],
       "takeaways": [],
@@ -2476,10 +2552,10 @@
       "platforms": {
         "youtube": "q58eNMP9bz4"
       },
-      "duration": "PT38S",
-      "duration_seconds": 38,
-      "view_count": 3140,
-      "short": true,
+      "duration": null,
+      "duration_seconds": null,
+      "view_count": 3152,
+      "short": false,
       "description": "",
       "code_urls": [],
       "takeaways": [],
@@ -2508,10 +2584,10 @@
       "platforms": {
         "youtube": "MlR6iA4ZtfU"
       },
-      "duration": "PT11S",
-      "duration_seconds": 11,
+      "duration": null,
+      "duration_seconds": null,
       "view_count": 2514,
-      "short": true,
+      "short": false,
       "description": "",
       "code_urls": [],
       "takeaways": [],
@@ -2542,10 +2618,10 @@
       "platforms": {
         "youtube": "KAVPkotY6-E"
       },
-      "duration": "PT47S",
-      "duration_seconds": 47,
+      "duration": null,
+      "duration_seconds": null,
       "view_count": 1294,
-      "short": true,
+      "short": false,
       "description": "",
       "code_urls": [],
       "takeaways": [],

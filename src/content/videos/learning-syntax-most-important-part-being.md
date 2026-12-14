@@ -14,9 +14,7 @@ tldr_status: sourced
 topics: []
 platforms:
   youtube: k5F1oPKkovU
-duration: PT35S
-duration_seconds: 35
-view_count: 1048
+view_count: 1133
 short: true
 description: >-
   Is learning syntax the most important part of being a software engineer

@@ -15,10 +15,8 @@ topics:
   - career
 platforms:
   youtube: MsgqoQz9CKw
-duration: PT1M2S
-duration_seconds: 62
-view_count: 1229
-short: true
+view_count: 1236
+short: false
 description: >-
   Yes. For me, an engineering degree single-handedly changed the trajectory of
   my life.

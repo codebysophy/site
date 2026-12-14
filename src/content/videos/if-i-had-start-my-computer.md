@@ -12,10 +12,7 @@ topics:
   - career
 platforms:
   youtube: 3jN8nurqPDU
-duration: PT52S
-duration_seconds: 52
-view_count: 4707
-short: true
+short: false
 description: ""
 code_urls: []
 takeaways: []

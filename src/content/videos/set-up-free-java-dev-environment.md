@@ -3,7 +3,6 @@ slug: set-up-free-java-dev-environment
 title: How to set up a free Java dev environment | Techmas Day 4
 youtube_title: How to set up a free Java dev environment | Techmas Day 4
 date: 2026-12-04
-published_at: 2026-12-05T01:10:47+00:00
 tldr: "All the free resources for each day: codebysophy.github.io/techmas-2026
   How to set up a free Java dev environment with three tools. You don't need a
   paid IDE or a fancy setup to start coding. Your dev environment is just three
@@ -16,10 +15,8 @@ topics:
   - java
 platforms:
   youtube: rDEp00cU3P0
-duration: PT46S
-duration_seconds: 46
 view_count: 676
-short: true
+short: false
 description: >-
   All the free resources for each day: codebysophy.github.io/techmas-2026
 
@@ -58,7 +55,7 @@ canonical_platform: youtube
 captions_status: blocked
 thumbnail_vertical: https://i.ytimg.com/vi/rDEp00cU3P0/oar2.jpg
 thumbnail_wide: https://i.ytimg.com/vi/rDEp00cU3P0/maxresdefault.jpg
-source: rss+watch
+source: watch-page
 ---
 
 All the free resources for each day: codebysophy.github.io/techmas-2026 How to set up a free Java dev environment with three tools. You don't need a paid IDE or a fancy setup to start coding. Your dev environment is just three free tools. 1. A language SDK or runtime, so your computer can actually run your code 2. A code editor or IDE, so you can write and edit your code 3.

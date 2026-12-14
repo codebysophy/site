@@ -11,10 +11,8 @@ topics:
   - java
 platforms:
   youtube: Pv7uInAdH2k
-duration: PT44S
-duration_seconds: 44
-view_count: 1471
-short: true
+view_count: 1475
+short: false
 description: >-
   Let me know if you would want the link for something like this! #coding
   #computerscience #computersciencestudent #codingprojectideas 

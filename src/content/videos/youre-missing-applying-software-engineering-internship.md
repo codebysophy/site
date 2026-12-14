@@ -10,10 +10,8 @@ topics:
   - career
 platforms:
   youtube: 1W3Ck7ZkPZ4
-duration: PT58S
-duration_seconds: 58
-view_count: 753
-short: true
+view_count: 754
+short: false
 description: ""
 code_urls: []
 takeaways: []

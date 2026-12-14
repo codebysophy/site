@@ -10,10 +10,8 @@ topics:
   - java
 platforms:
   youtube: XABsQlLuq98
-duration: PT22S
-duration_seconds: 22
 view_count: 919
-short: true
+short: false
 description: ""
 code_urls: []
 takeaways: []

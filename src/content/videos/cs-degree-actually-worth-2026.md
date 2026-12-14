@@ -9,10 +9,8 @@ topics:
   - career
 platforms:
   youtube: WUqB3YN5xuY
-duration: PT33S
-duration_seconds: 33
 view_count: 405
-short: true
+short: false
 description: ""
 code_urls: []
 takeaways: []

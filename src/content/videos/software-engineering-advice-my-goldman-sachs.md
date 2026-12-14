@@ -14,10 +14,8 @@ topics:
   - career
 platforms:
   youtube: VK7hkAd5-28
-duration: PT37S
-duration_seconds: 37
-view_count: 1297
-short: true
+view_count: 1300
+short: false
 description: >-
   My first manager when I interned at Goldman Sachs told me that software
   engineering boils down to setting up a good testing environment and failing

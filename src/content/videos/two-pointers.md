@@ -13,10 +13,8 @@ topics:
   - dsa
 platforms:
   youtube: cnMjUcAJ3fw
-duration: PT53S
-duration_seconds: 53
-view_count: 912
-short: true
+view_count: 913
+short: false
 description: ""
 code_urls: []
 takeaways:

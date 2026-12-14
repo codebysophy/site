@@ -14,8 +14,6 @@ tldr_status: sourced
 topics: []
 platforms:
   youtube: Xm3ihJq7Yjw
-duration: PT56S
-duration_seconds: 56
 view_count: 591
 short: true
 description: >-

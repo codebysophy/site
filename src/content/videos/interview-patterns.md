@@ -10,10 +10,8 @@ series: dsa-toddler
 topics: []
 platforms:
   youtube: z2gWp0D7Tis
-duration: PT28S
-duration_seconds: 28
 view_count: 547
-short: true
+short: false
 description: ""
 code_urls: []
 takeaways: []

@@ -14,10 +14,8 @@ topics:
   - ai
 platforms:
   youtube: h-ZUHPRSdrg
-duration: PT7S
-duration_seconds: 7
 view_count: 2486
-short: true
+short: false
 description: >-
   👇Vibe coding can hide a terrible backend 
 

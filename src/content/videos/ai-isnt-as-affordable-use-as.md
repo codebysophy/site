@@ -9,10 +9,7 @@ topics:
   - ai
 platforms:
   youtube: pC-NqSgA4CA
-duration: PT53S
-duration_seconds: 53
-view_count: 2775
-short: true
+short: false
 description: ""
 code_urls: []
 takeaways: []

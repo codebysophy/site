@@ -8,10 +8,8 @@ tldr_status: sourced
 topics: []
 platforms:
   youtube: t5OmBEVCqEc
-duration: PT23S
-duration_seconds: 23
 view_count: 1090
-short: true
+short: false
 description: ""
 code_urls: []
 takeaways: []

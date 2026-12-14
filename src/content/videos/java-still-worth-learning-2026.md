@@ -10,10 +10,8 @@ topics:
   - java
 platforms:
   youtube: q58eNMP9bz4
-duration: PT38S
-duration_seconds: 38
-view_count: 3140
-short: true
+view_count: 3152
+short: false
 description: ""
 code_urls: []
 takeaways: []

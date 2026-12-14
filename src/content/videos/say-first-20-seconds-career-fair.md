@@ -13,10 +13,8 @@ topics:
   - career
 platforms:
   youtube: Idv2F2P8pL0
-duration: PT34S
-duration_seconds: 34
 view_count: 506
-short: true
+short: false
 description: >-
   What I'd want you to say at a career fair in the first 20 seconds. Skip "so
   what does your company do?" and open with your name, your major, whether you
