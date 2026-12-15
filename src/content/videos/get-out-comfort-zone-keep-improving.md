@@ -14,7 +14,7 @@ tldr_status: sourced
 topics: []
 platforms:
   youtube: qaI_L4pOwPo
-view_count: 1142
+view_count: 1143
 short: true
 description: >-
   How to get out of your comfort zone and keep improving

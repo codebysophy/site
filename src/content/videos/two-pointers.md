@@ -13,7 +13,7 @@ topics:
   - dsa
 platforms:
   youtube: cnMjUcAJ3fw
-view_count: 913
+view_count: 914
 short: false
 description: ""
 code_urls: []

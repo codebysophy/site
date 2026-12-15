@@ -17,7 +17,7 @@ topics:
   - java
 platforms:
   youtube: f2xex_E_Ow8
-view_count: 1356
+view_count: 1358
 short: true
 description: >-
   All the free resources for each day: codebysophy.github.io/techmas-2026

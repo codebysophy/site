@@ -3,7 +3,6 @@ slug: pass-leetcode-interview-questions-without-memorizing
 title: How to Pass LeetCode Interview Questions Without Memorizing Them
 youtube_title: How to Pass LeetCode Interview Questions Without Memorizing Them
 date: 2026-12-05
-published_at: 2026-12-05T18:05:30+00:00
 tldr: Follow if you're preparing for technical interviews. How to prepare for
   LeetCode-style technical interview questions without memorizing hundreds of
   problems. Companies still use LeetCode-style questions to see how you problem
@@ -14,8 +13,8 @@ topics:
   - dsa
 platforms:
   youtube: x6Kkb5kVxfU
-view_count: 1575
-short: true
+view_count: 1579
+short: false
 description: >-
   Follow if you're preparing for technical interviews.
 
@@ -48,7 +47,7 @@ canonical_platform: youtube
 captions_status: blocked
 thumbnail_vertical: https://i.ytimg.com/vi/x6Kkb5kVxfU/oar2.jpg
 thumbnail_wide: https://i.ytimg.com/vi/x6Kkb5kVxfU/maxresdefault.jpg
-source: rss+watch
+source: watch-page
 ---
 
 Follow if you're preparing for technical interviews. How to prepare for LeetCode-style technical interview questions without memorizing hundreds of problems. Companies still use LeetCode-style questions to see how you problem solve, not to see whether you memorized the answer. Prepare for that, and a question you've never seen stops being scary. 1.

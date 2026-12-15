@@ -15,7 +15,7 @@ topics:
   - ai
 platforms:
   youtube: 9Td9w5O5Xro
-view_count: 2169
+view_count: 2182
 short: false
 description: >-
   👇🏼 Is a computer science degree still worth it in 2026? 

@@ -11,7 +11,7 @@ topics:
   - dsa
 platforms:
   youtube: _eIUEy_QVVo
-view_count: 1298
+view_count: 1299
 short: false
 description: ""
 code_urls: []

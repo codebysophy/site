@@ -3,14 +3,31 @@ slug: easiest-way-start-raspberry-pi
 title: The easiest way to start with Raspberry Pi
 youtube_title: "The easiest way to start with Raspberry Pi #electronics #coding"
 date: 2026-08-31
-tldr: The easiest way to start with Raspberry Pi
+tldr: "This one’s for anyone who’s ever looked at a circuit board and thought
+  “not for me.” Ep 2 of #HardwareForHotGirls: setting up a Raspberry Pi 4 from
+  scratch. No prior knowledge, no gatekeeping, just figuring it out in real
+  time. Follow along!!! In the next episode we are going to control our LEDs
+  with code. #electronics #engineering #raspberrypi #programming"
 tldr_status: sourced
 topics:
   - hardware
 platforms:
   youtube: 5pxWuEi1JTg
+view_count: 1172
 short: false
-description: ""
+description: >-
+  This one’s for anyone who’s ever looked at a circuit board and thought “not
+  for me.” 
+
+
+  Ep 2 of #HardwareForHotGirls: setting up a Raspberry Pi 4 from scratch. 
+
+
+  No prior knowledge, no gatekeeping, just figuring it out in real time. 
+
+
+  Follow along!!! In the next episode we are going to control our LEDs with
+  code. #electronics #engineering #raspberrypi #programming
 code_urls: []
 takeaways: []
 takeaways_status: placeholder
@@ -23,4 +40,4 @@ thumbnail_wide: https://i.ytimg.com/vi/5pxWuEi1JTg/maxresdefault.jpg
 source: watch-page
 ---
 
-The easiest way to start with Raspberry Pi
+This one’s for anyone who’s ever looked at a circuit board and thought “not for me.” Ep 2 of #HardwareForHotGirls: setting up a Raspberry Pi 4 from scratch. No prior knowledge, no gatekeeping, just figuring it out in real time. Follow along!!! In the next episode we are going to control our LEDs with code. #electronics #engineering #raspberrypi #programming

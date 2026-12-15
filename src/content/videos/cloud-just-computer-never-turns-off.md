@@ -3,7 +3,6 @@ slug: cloud-just-computer-never-turns-off
 title: The cloud is just a computer that never turns off
 youtube_title: The cloud is just a computer that never turns off
 date: 2026-12-05
-published_at: 2026-12-06T01:40:47+00:00
 tldr: "All the free resources for each day: codebysophy.github.io/techmas-2026
   What the cloud is and cloud computing explained. The cloud is a computer in a
   data center that never turns off. 1. An app that only lives on your laptop
@@ -16,8 +15,8 @@ topics:
   - ai
 platforms:
   youtube: zFpI8qFDtj4
-view_count: 1261
-short: true
+view_count: 1263
+short: false
 description: >-
   All the free resources for each day: codebysophy.github.io/techmas-2026
 
@@ -53,7 +52,7 @@ canonical_platform: youtube
 captions_status: blocked
 thumbnail_vertical: https://i.ytimg.com/vi/zFpI8qFDtj4/oar2.jpg
 thumbnail_wide: https://i.ytimg.com/vi/zFpI8qFDtj4/maxresdefault.jpg
-source: rss+watch
+source: watch-page
 ---
 
 All the free resources for each day: codebysophy.github.io/techmas-2026 What the cloud is and cloud computing explained. The cloud is a computer in a data center that never turns off. 1. An app that only lives on your laptop disappears as soon as you close it 2. Deploying to the cloud means you can always reach your application 3.

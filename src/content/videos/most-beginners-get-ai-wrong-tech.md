@@ -9,6 +9,7 @@ topics:
   - ai
 platforms:
   youtube: ZbBezmFSjZo
+view_count: 387
 short: false
 description: ""
 code_urls: []
