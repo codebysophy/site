@@ -15,7 +15,7 @@ topics:
   - ai
 platforms:
   youtube: FwuYJnB41PY
-view_count: 16722
+view_count: 16724
 short: false
 description: >-
   Vibe coding won't get you hired in 2026 — but refusing to learn it won't

@@ -11,7 +11,6 @@ topics:
   - java
 platforms:
   youtube: w6bbOI-ZO4I
-view_count: 334
 short: false
 description: ""
 code_urls: []

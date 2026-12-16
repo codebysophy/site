@@ -9,7 +9,7 @@ topics:
   - hardware
 platforms:
   youtube: yXlLPGAyHFA
-view_count: 1698
+view_count: 1701
 short: false
 description: ""
 code_urls: []

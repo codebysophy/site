@@ -10,6 +10,7 @@ series: dsa-toddler
 topics: []
 platforms:
   youtube: z2gWp0D7Tis
+view_count: 547
 short: false
 description: ""
 code_urls: []

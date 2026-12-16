@@ -9,7 +9,6 @@ topics:
   - java
 platforms:
   youtube: Atex3yhmilQ
-view_count: 1062
 short: false
 description: ""
 code_urls: []

@@ -14,7 +14,7 @@ topics:
   - career
 platforms:
   youtube: VK7hkAd5-28
-view_count: 1300
+view_count: 1301
 short: false
 description: >-
   My first manager when I interned at Goldman Sachs told me that software

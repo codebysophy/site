@@ -16,7 +16,7 @@ topics:
   - java
 platforms:
   youtube: 9QMC_GqmKEE
-view_count: 388
+view_count: 390
 short: true
 description: >-
   All the free resources for each day: codebysophy.github.io/techmas-2026

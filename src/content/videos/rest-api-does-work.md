@@ -3,7 +3,6 @@ slug: rest-api-does-work
 title: What is a REST API and how does it work
 youtube_title: What is a REST API and how does it work
 date: 2026-12-07
-published_at: 2026-12-08T04:16:54+00:00
 tldr: 'All the free resources for each day: codebysophy.github.io/techmas-2026
   REST APIs explained for beginners, building one from scratch for a goal
   tracker app. An API is how your app talks to everyone else. Think of it like a
@@ -17,7 +16,7 @@ topics:
 platforms:
   youtube: it2ykLhDG4Q
 view_count: 556
-short: true
+short: false
 description: >-
   All the free resources for each day: codebysophy.github.io/techmas-2026
 
@@ -59,7 +58,7 @@ canonical_platform: youtube
 captions_status: blocked
 thumbnail_vertical: https://i.ytimg.com/vi/it2ykLhDG4Q/oar2.jpg
 thumbnail_wide: https://i.ytimg.com/vi/it2ykLhDG4Q/maxresdefault.jpg
-source: rss+watch
+source: watch-page
 ---
 
 All the free resources for each day: codebysophy.github.io/techmas-2026 REST APIs explained for beginners, building one from scratch for a goal tracker app. An API is how your app talks to everyone else. Think of it like a menu, an address plus a verb. 1. GET means "show me." 2. POST means "add this." 3.
