@@ -15,7 +15,7 @@ topics:
   - java
 platforms:
   youtube: 6e7i769-Rlc
-view_count: 1246
+view_count: 1247
 short: false
 description: >-
   Follow if you're prepping for coding interviews.

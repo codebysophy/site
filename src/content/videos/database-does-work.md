@@ -3,7 +3,6 @@ slug: database-does-work
 title: What is a database and how does it work
 youtube_title: What is a database and how does it work
 date: 2026-12-08
-published_at: 2026-12-09T04:10:59+00:00
 tldr: "All the free resources for each day: codebysophy.github.io/techmas-2026
   Databases explained for beginners, adding one to a Java goal tracker app with
   Spring Boot and H2. A database keeps your app's data safe, even after the app
@@ -17,7 +16,7 @@ topics:
 platforms:
   youtube: 9QMC_GqmKEE
 view_count: 390
-short: true
+short: false
 description: >-
   All the free resources for each day: codebysophy.github.io/techmas-2026
 
@@ -62,7 +61,7 @@ canonical_platform: youtube
 captions_status: blocked
 thumbnail_vertical: https://i.ytimg.com/vi/9QMC_GqmKEE/oar2.jpg
 thumbnail_wide: https://i.ytimg.com/vi/9QMC_GqmKEE/maxresdefault.jpg
-source: rss+watch
+source: watch-page
 ---
 
 All the free resources for each day: codebysophy.github.io/techmas-2026 Databases explained for beginners, adding one to a Java goal tracker app with Spring Boot and H2. A database keeps your app's data safe, even after the app restarts. 1. Until now, every goal lived inside a Java variable, so restarting the app wiped the data. 2. Describe what your app does and circle the nouns.

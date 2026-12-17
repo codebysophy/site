@@ -16,7 +16,7 @@ topics:
   - hardware
 platforms:
   youtube: NgHJ8_zrBPI
-view_count: 166
+view_count: 168
 short: true
 description: >-
   How to get your foot in the door as a student by joining organizations

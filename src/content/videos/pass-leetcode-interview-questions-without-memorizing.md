@@ -13,7 +13,7 @@ topics:
   - dsa
 platforms:
   youtube: x6Kkb5kVxfU
-view_count: 1580
+view_count: 1583
 short: false
 description: >-
   Follow if you're preparing for technical interviews.

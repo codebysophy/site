@@ -15,7 +15,7 @@ topics:
   - ai
 platforms:
   youtube: U4de-BJk-Co
-view_count: 515
+view_count: 534
 short: true
 description: >-
   How to use AI for coding without hurting your skills
