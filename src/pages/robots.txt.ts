@@ -46,7 +46,7 @@ Allow: /
 # User-agent: Applebot-Extended
 # Disallow: /
 
-Sitemap: ${absoluteUrl("sitemap.xml")}
+Sitemap: ${absoluteUrl("sitemap-index.xml")}
 Sitemap: ${absoluteUrl("sitemap-video.xml")}
 `;
   return new Response(body, {

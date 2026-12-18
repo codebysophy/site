@@ -41,9 +41,12 @@ Search needs the Pagefind index, so use `preview` after `build`. `npm run dev` r
 The channel is `UC6qxI-323FZlQfG_r4cLmVA`. The library is every public video dated on or after **2026-06-01** (Pacific calendar date). Nothing older is included, and the pages do not call this the full channel.
 
 ```bash
-# optional
+# both optional
 export YOUTUBE_API_KEY=...
+export SUPADATA_API_KEY=...
 npm run ingest
+# one-off, at most 40 videos that are not already cached from Supadata
+npm run ingest -- --backfill
 ```
 
 Order:
@@ -51,7 +54,9 @@ Order:
 1. **YouTube Data API v3** when `YOUTUBE_API_KEY` is set. `playlistItems` + `videos.list` for titles, dates, descriptions, duration, and view counts. Quota is 10,000 units/day; one nightly run of this channel is a small slice of that.
 2. **Otherwise** the public RSS feed (latest ~15, with exact timestamps) plus `yt-dlp --flat-playlist` for the uploads playlist, then each watch page for the publish date, description, and view count.
 
-Captions: `yt-dlp` with `--skip-download` (subtitles only, never the video file), then the Shorts-page timedtext URL. A Data API key cannot download caption tracks; that official call needs OAuth, which this script does not use. Datacenter IPs are often stopped by YouTube’s bot check. When that happens, ingest keeps any transcript already committed and does not invent lines. Day 3 is the exception documented in `DECISIONS.md`.
+Transcripts: when `SUPADATA_API_KEY` is set, ingest calls `GET https://api.supadata.ai/v1/transcript` with header `x-api-key`. It tries `mode=native` first, then `mode=auto`, and stores each cue’s millisecond offset as a start second. A video whose saved transcript is already `source: "supadata"` is not fetched again. A daily run only asks for videos that have no transcript yet. `--backfill` (also the workflow_dispatch input `backfill_transcripts`) refetches up to 40 others. If the key is missing, ingest skips that call and keeps the captions already in the repo. It does not fail the build.
+
+After Supadata, captions still try `yt-dlp` with `--skip-download` (subtitles only, never the video file), then the Shorts-page timedtext URL. A Data API key cannot download caption tracks; that official call needs OAuth, which this script does not use. Datacenter IPs are often stopped by YouTube’s bot check. When that happens, ingest keeps any transcript already committed and does not invent lines. Day 3 is the exception documented in `DECISIONS.md`.
 
 Generated files are committed so a build does not need the network:
 
@@ -82,12 +87,13 @@ Crawlers only read `robots.txt` from the host root (`https://codebysophy.github.
 | Name | Required | What it does |
 | --- | --- | --- |
 | `YOUTUBE_API_KEY` | No | YouTube Data API v3 key for the scheduled ingest. Stored as an Actions secret. Never commit it. |
+| `SUPADATA_API_KEY` | No | Supadata transcript key. Stored as an Actions secret. Never commit it. A missing secret skips transcript fetch. |
 
-No other API keys. There is no analytics tag.
+There is no analytics tag.
 
 ## What’s in the MVP
 
-Home, video library (series and topic filters, plus last-30-days), video pages with a YouTube embed and `?start=` seeking, moment search, `now.md` plus public GitHub activity for `@codebysophy`, and the SEO/AEO baseline (VideoObject, Clip, sitemaps, RSS, `llms.txt`, crawler policy).
+Home (portrait, about, and contact), video library (series and topic filters, plus last-30-days), video pages with a YouTube embed and `?t=` seeking (`?start=` still works), moment search, the now section (Techmas and learn.java), and the SEO/AEO baseline (Person, WebSite SearchAction, VideoObject, Clip, FAQPage, sitemaps, RSS, `llms.txt`, crawler policy).
 
 Details and the open choices (crawler training bots, domain) are in [`DECISIONS.md`](DECISIONS.md). The work is all rights reserved. There is no open-source license file.
 
