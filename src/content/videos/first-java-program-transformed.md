@@ -10,7 +10,6 @@ topics:
   - java
 platforms:
   youtube: XABsQlLuq98
-view_count: 919
 short: false
 description: ""
 code_urls: []

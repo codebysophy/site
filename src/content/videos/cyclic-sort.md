@@ -10,7 +10,7 @@ topics:
   - dsa
 platforms:
   youtube: g2oKDcQ2lP0
-view_count: 657
+view_count: 658
 short: false
 description: ""
 code_urls: []
