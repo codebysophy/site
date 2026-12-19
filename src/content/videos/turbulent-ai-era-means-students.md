@@ -3,14 +3,19 @@ slug: turbulent-ai-era-means-students
 title: The turbulent AI era and what it means for students
 youtube_title: "The turbulent AI era and what it means for students #engineering"
 date: 2026-09-05
-tldr: The turbulent AI era and what it means for students
+tldr: In case you’re interested in reading the full article!
+  https://www.gatesnotes.com/a-turbulen...
 tldr_status: sourced
 topics:
   - ai
 platforms:
   youtube: Nkg3MNnxq6A
+view_count: 1131
 short: false
-description: ""
+description: |-
+  In case you’re interested in reading the full article! 
+
+  https://www.gatesnotes.com/a-turbulen...
 code_urls: []
 takeaways: []
 takeaways_status: placeholder
@@ -23,4 +28,4 @@ thumbnail_wide: https://i.ytimg.com/vi/Nkg3MNnxq6A/maxresdefault.jpg
 source: watch-page
 ---
 
-The turbulent AI era and what it means for students
+In case you’re interested in reading the full article! https://www.gatesnotes.com/a-turbulen...

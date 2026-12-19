@@ -3,7 +3,12 @@ slug: software-engineering-advice-my-goldman-sachs
 title: Software engineering advice from my Goldman Sachs manager
 youtube_title: Software engineering advice from my Goldman Sachs manager
 date: 2026-11-29
-tldr: Software engineering advice from my Goldman Sachs manager
+tldr: My first manager when I interned at Goldman Sachs told me that software
+  engineering boils down to setting up a good testing environment and failing
+  over and over and over and over again until you get the piece of software to
+  do what you want it to do. The question is not, did you fail? The question
+  becomes, how fast can you recover? Software engineering is learning to fail
+  fast. Experience in tech is just rep count.
 tldr_status: sourced
 topics:
   - career
@@ -11,7 +16,20 @@ platforms:
   youtube: VK7hkAd5-28
 view_count: 1303
 short: false
-description: ""
+description: >-
+  My first manager when I interned at Goldman Sachs told me that software
+  engineering boils down to setting up a good testing environment and failing
+  over and over and over and over again until you get the piece of software to
+  do what you want it to do. The question is not, did you fail? The question
+  becomes, how fast can you recover? Software engineering is learning to fail
+  fast. Experience in tech is just rep count. The people who seem fluent have
+  simply just seen the problem more often than you have. I truly wish that
+  someone would have told me this earlier on in my career because it would have
+  saved a lot of sleepless nights.
+
+
+  #softwareengineering #failfast #techinternship #techcareers #softwareengineer
+  #computerscience
 code_urls: []
 takeaways: []
 takeaways_status: placeholder
@@ -24,4 +42,4 @@ thumbnail_wide: https://i.ytimg.com/vi/VK7hkAd5-28/maxresdefault.jpg
 source: watch-page
 ---
 
-Software engineering advice from my Goldman Sachs manager
+My first manager when I interned at Goldman Sachs told me that software engineering boils down to setting up a good testing environment and failing over and over and over and over again until you get the piece of software to do what you want it to do. The question is not, did you fail? The question becomes, how fast can you recover? Software engineering is learning to fail fast. Experience in tech is just rep count.

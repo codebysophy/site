@@ -3,55 +3,13 @@ slug: database-does-work
 title: What is a database and how does it work
 youtube_title: What is a database and how does it work
 date: 2026-12-08
-tldr: "All the free resources for each day: codebysophy.github.io/techmas-2026
-  Databases explained for beginners, adding one to a Java goal tracker app with
-  Spring Boot and H2. A database keeps your app's data safe, even after the app
-  restarts. 1. Until now, every goal lived inside a Java variable, so restarting
-  the app wiped the data. 2. Describe what your app does and circle the nouns."
+tldr: What is a database and how does it work
 tldr_status: sourced
-series: techmas
-series_day: 8
-topics:
-  - java
+topics: []
 platforms:
   youtube: 9QMC_GqmKEE
-view_count: 391
 short: false
-description: >-
-  All the free resources for each day: codebysophy.github.io/techmas-2026
-
-
-  Databases explained for beginners, adding one to a Java goal tracker app with
-  Spring Boot and H2.
-
-
-  A database keeps your app's data safe, even after the app restarts.
-
-
-  1. Until now, every goal lived inside a Java variable, so restarting the app
-  wiped the data.
-
-  2. Describe what your app does and circle the nouns. Those nouns are likely
-  the data you need to model.
-
-  3. Understand the relationships between your data, like one to one or one to
-  many.
-
-  4. @Entity takes a whole Java class and models it as a table.
-
-  5. @Repository lets you write Java code to work with that data.
-
-
-  For our Techmas app, that's an H2 database that saves our goals and check-ins
-  into a file inside the project.
-
-
-  This is Day 8 of Techmas, where we build one piece of a live application every
-  day in December until it goes live on December 25.
-
-
-  #techmas #database #databases #springboot #java #h2database #backend
-  #learntocode
+description: ""
 code_urls: []
 takeaways: []
 takeaways_status: placeholder
@@ -64,4 +22,4 @@ thumbnail_wide: https://i.ytimg.com/vi/9QMC_GqmKEE/maxresdefault.jpg
 source: watch-page
 ---
 
-All the free resources for each day: codebysophy.github.io/techmas-2026 Databases explained for beginners, adding one to a Java goal tracker app with Spring Boot and H2. A database keeps your app's data safe, even after the app restarts. 1. Until now, every goal lived inside a Java variable, so restarting the app wiped the data. 2. Describe what your app does and circle the nouns.
+What is a database and how does it work

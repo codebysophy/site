@@ -3,13 +3,46 @@ slug: cloud-just-computer-never-turns-off
 title: The cloud is just a computer that never turns off
 youtube_title: The cloud is just a computer that never turns off
 date: 2026-12-05
-tldr: The cloud is just a computer that never turns off
+tldr: "All the free resources for each day: codebysophy.github.io/techmas-2026
+  What the cloud is and cloud computing explained. The cloud is a computer in a
+  data center that never turns off. 1. An app that only lives on your laptop
+  disappears as soon as you close it 2. Deploying to the cloud means you can
+  always reach your application 3."
 tldr_status: sourced
-topics: []
+series: techmas
+series_day: 5
+topics:
+  - ai
 platforms:
   youtube: zFpI8qFDtj4
+view_count: 1265
 short: false
-description: ""
+description: >-
+  All the free resources for each day: codebysophy.github.io/techmas-2026
+
+
+  What the cloud is and cloud computing explained.
+
+
+  The cloud is a computer in a data center that never turns off.
+
+
+  1. An app that only lives on your laptop disappears as soon as you close it
+
+  2. Deploying to the cloud means you can always reach your application
+
+  3. Providers also offer databases, storage, and even AI, not just computers
+
+
+  For our Techmas app, that's OCI compute, database, and AI services.
+
+
+  This is Day 5 of Techmas, where we build one piece of a live application every
+  day in December until it goes live on December 25.
+
+
+  #techmas #cloudcomputing #whatisthecloud #oraclecloud #oci
+  #softwareengineering #learntocode #computerscience
 code_urls: []
 takeaways: []
 takeaways_status: placeholder
@@ -22,4 +55,4 @@ thumbnail_wide: https://i.ytimg.com/vi/zFpI8qFDtj4/maxresdefault.jpg
 source: watch-page
 ---
 
-The cloud is just a computer that never turns off
+All the free resources for each day: codebysophy.github.io/techmas-2026 What the cloud is and cloud computing explained. The cloud is a computer in a data center that never turns off. 1. An app that only lives on your laptop disappears as soon as you close it 2. Deploying to the cloud means you can always reach your application 3.
