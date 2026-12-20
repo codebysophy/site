@@ -13,7 +13,7 @@ topics:
   - hardware
 platforms:
   youtube: 5pxWuEi1JTg
-view_count: 1172
+view_count: 1173
 short: false
 description: >-
   This one’s for anyone who’s ever looked at a circuit board and thought “not

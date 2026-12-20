@@ -17,7 +17,7 @@ topics:
   - ai
 platforms:
   youtube: V9EcDrYHyMc
-view_count: 379
+view_count: 433
 short: true
 description: >-
   Comment TECHMAS and I'll send you the free step-by-step guide and all four
