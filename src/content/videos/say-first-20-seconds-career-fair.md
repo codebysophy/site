@@ -13,7 +13,7 @@ topics:
   - career
 platforms:
   youtube: Idv2F2P8pL0
-view_count: 506
+view_count: 507
 short: false
 description: >-
   What I'd want you to say at a career fair in the first 20 seconds. Skip "so

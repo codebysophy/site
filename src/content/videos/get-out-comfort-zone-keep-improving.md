@@ -3,40 +3,13 @@ slug: get-out-comfort-zone-keep-improving
 title: How to get out of your comfort zone and keep improving
 youtube_title: How to get out of your comfort zone and keep improving
 date: 2026-12-10
-tldr: How to get out of your comfort zone and keep improving Being comfortable
-  feels good, but everything that makes you better sits at the edge of your
-  comfort zone. 1. Ask yourself "are you comfortable?" If you are, look for
-  something that challenges you. 2. Keep learning more, getting better and
-  meeting new people. 3. Pick one small thing that moves you a little closer to
-  uncomfortable so you can improve and expand.
+tldr: How to get out of your comfort zone and keep improving
 tldr_status: sourced
 topics: []
 platforms:
   youtube: qaI_L4pOwPo
-view_count: 1145
 short: false
-description: >-
-  How to get out of your comfort zone and keep improving
-
-
-  Being comfortable feels good, but everything that makes you better sits at the
-  edge of your comfort zone.
-
-
-  1. Ask yourself "are you comfortable?" If you are, look for something that
-  challenges you.
-
-  2. Keep learning more, getting better and meeting new people.
-
-  3. Pick one small thing that moves you a little closer to uncomfortable so you
-  can improve and expand.
-
-
-  From my interview with Stephen Ibaraki for IEEE-SC
-
-
-  #comfortzone #growthmindset #personalgrowth #selfimprovement #careeradvice
-  #learning #womenintech #coding
+description: ""
 code_urls: []
 takeaways: []
 takeaways_status: placeholder
@@ -49,4 +22,4 @@ thumbnail_wide: https://i.ytimg.com/vi/qaI_L4pOwPo/maxresdefault.jpg
 source: watch-page
 ---
 
-How to get out of your comfort zone and keep improving Being comfortable feels good, but everything that makes you better sits at the edge of your comfort zone. 1. Ask yourself "are you comfortable?" If you are, look for something that challenges you. 2. Keep learning more, getting better and meeting new people. 3. Pick one small thing that moves you a little closer to uncomfortable so you can improve and expand.
+How to get out of your comfort zone and keep improving

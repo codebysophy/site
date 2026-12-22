@@ -12,7 +12,7 @@ topics:
   - java
 platforms:
   youtube: BXlZeAxLUsI
-view_count: 1780
+view_count: 1781
 short: false
 description: >-
   Pattern matching for switch in modern Java. 

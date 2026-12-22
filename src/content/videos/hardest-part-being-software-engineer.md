@@ -13,7 +13,7 @@ tldr_status: sourced
 topics: []
 platforms:
   youtube: Xm3ihJq7Yjw
-view_count: 591
+view_count: 594
 short: false
 description: >-
   Follow if you're breaking into tech in 2027.

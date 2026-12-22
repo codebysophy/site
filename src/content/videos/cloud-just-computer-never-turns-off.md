@@ -15,7 +15,7 @@ topics:
   - ai
 platforms:
   youtube: zFpI8qFDtj4
-view_count: 1265
+view_count: 1266
 short: false
 description: >-
   All the free resources for each day: codebysophy.github.io/techmas-2026
