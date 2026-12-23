@@ -9,6 +9,7 @@ tldr_status: sourced
 topics: []
 platforms:
   youtube: -Zcxa4l0sk0
+view_count: 876
 short: false
 description: ""
 code_urls: []

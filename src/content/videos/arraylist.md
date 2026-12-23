@@ -16,7 +16,7 @@ topics:
   - java
 platforms:
   youtube: Yqjopym6QaI
-view_count: 1099
+view_count: 1100
 short: false
 description: >-
   As a clarification in case this confuses anyone! remove() itself doesn’t

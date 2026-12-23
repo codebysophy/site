@@ -14,7 +14,7 @@ topics:
   - ai
 platforms:
   youtube: _WRqmRDCUDU
-view_count: 1200
+view_count: 1206
 short: true
 description: >-
   What is model maxing in AI coding

@@ -12,7 +12,7 @@ topics:
   - career
 platforms:
   youtube: 3jN8nurqPDU
-view_count: 4994
+view_count: 5030
 short: false
 description: ""
 code_urls: []

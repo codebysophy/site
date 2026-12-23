@@ -10,7 +10,7 @@ topics:
   - ai
 platforms:
   youtube: Nkg3MNnxq6A
-view_count: 1131
+view_count: 1133
 short: false
 description: |-
   In case you’re interested in reading the full article! 

@@ -15,7 +15,7 @@ topics:
   - java
 platforms:
   youtube: it2ykLhDG4Q
-view_count: 559
+view_count: 561
 short: false
 description: >-
   All the free resources for each day: codebysophy.github.io/techmas-2026
