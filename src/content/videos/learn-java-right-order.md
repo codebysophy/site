@@ -13,7 +13,7 @@ topics:
   - java
 platforms:
   youtube: Yp5w2cRa8y0
-view_count: 1225
+view_count: 1226
 short: false
 description: "Learning Java? Focus on these, in this order. 1. The basics:
   variables, loops, if statements, and small programs you actually run. 2.

@@ -16,7 +16,7 @@ topics:
   - career
 platforms:
   youtube: ILh_HbepJJw
-view_count: 1061
+view_count: 1063
 short: true
 description: >-
   How learning Java in high school came full circle
