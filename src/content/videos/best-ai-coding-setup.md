@@ -9,7 +9,6 @@ topics:
   - ai
 platforms:
   youtube: KAVPkotY6-E
-view_count: 1294
 short: false
 description: ""
 code_urls: []

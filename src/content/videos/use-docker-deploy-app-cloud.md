@@ -16,7 +16,7 @@ topics:
   - java
 platforms:
   youtube: E7KEwtJxO6w
-view_count: 1194
+view_count: 1210
 short: true
 description: >-
   How to use Docker to package and deploy an app to the cloud

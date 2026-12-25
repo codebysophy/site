@@ -15,7 +15,7 @@ series_day: 22
 topics: []
 platforms:
   youtube: MFrOplk5qLo
-view_count: 679
+view_count: 1003
 short: true
 description: >-
   How to set up CI/CD so the code you deploy is always tested
