@@ -1,6 +1,8 @@
 import type { Series, Video } from "./videos";
 import { absoluteUrl } from "./urls";
 import { seriesTitle } from "./videos";
+import profile from "../data/profile.json";
+import { faqPageNode, personNode, videoObjectNode, websiteNode } from "../../scripts/jsonld.mjs";
 
 const SITE_NAME = "codebysophy";
 
@@ -21,13 +23,7 @@ export function websiteId(): string {
 }
 
 export function sameAs(): string[] {
-  return [
-    "https://www.youtube.com/@codebysophy",
-    "https://www.tiktok.com/@codebysophy",
-    "https://www.instagram.com/codebysophy",
-    "https://github.com/codebysophy",
-    siteOrigin(),
-  ];
+  return profile.socials.map((item) => item.href);
 }
 
 export function identityGraph() {
@@ -37,28 +33,27 @@ export function identityGraph() {
       "@id": orgId(),
       name: SITE_NAME,
       url: siteOrigin(),
+      logo: absoluteUrl(profile.photo),
       sameAs: sameAs(),
     },
-    {
-      "@type": "Person",
-      "@id": personId(),
-      name: "Sophy",
-      alternateName: SITE_NAME,
-      url: siteOrigin(),
+    personNode({
+      id: personId(),
+      name: profile.name,
+      alternateName: profile.alternateName,
+      url: absoluteUrl("about/"),
+      image: absoluteUrl(profile.photo),
+      jobTitle: profile.jobTitle,
+      worksFor: profile.worksFor,
+      alumniOf: profile.alumniOf,
       sameAs: sameAs(),
-    },
-    {
-      "@type": "WebSite",
-      "@id": websiteId(),
+    }),
+    websiteNode({
+      id: websiteId(),
       name: SITE_NAME,
       url: siteOrigin(),
-      publisher: { "@id": orgId() },
-      potentialAction: {
-        "@type": "SearchAction",
-        target: `${absoluteUrl("search/")}?q={search_term_string}`,
-        "query-input": "required name=search_term_string",
-      },
-    },
+      searchUrl: absoluteUrl("search/"),
+      publisherId: orgId(),
+    }),
   ];
 }
 
@@ -108,44 +103,35 @@ export function videoObjects(video: Video, series: Series[]) {
         "@type": "Clip",
         name: segment.text.slice(0, 110),
         startOffset: segment.start,
-        url: absoluteUrl(`videos/${video.slug}/?start=${segment.start}`),
+        url: absoluteUrl(`videos/${video.slug}/?t=${segment.start}`),
       };
       if (next) clip.endOffset = next.start;
       else if (video.durationSeconds != null) clip.endOffset = video.durationSeconds;
       return clip;
     });
-    const videoObject: Record<string, unknown> = {
-      "@type": "VideoObject",
+    const transcript = video.transcript.length
+      ? video.transcript.map((segment) => segment.text).join(" ")
+      : undefined;
+    const videoObject = videoObjectNode({
       name: video.title,
       description: video.tldr,
       thumbnailUrl: [video.thumbnailWide, video.thumbnailVertical],
       uploadDate: video.publishedAt || video.date,
       embedUrl: `https://www.youtube.com/embed/${video.youtubeId}`,
-      publisher: { "@id": orgId() },
-      url: page,
-      potentialAction: {
-        "@type": "WatchAction",
-        target: `https://www.youtube.com/embed/${video.youtubeId}`,
-      },
+      pageUrl: page,
+      transcript,
+      publisherId: orgId(),
+    }) as Record<string, unknown>;
+    videoObject.potentialAction = {
+      "@type": "WatchAction",
+      target: `https://www.youtube.com/embed/${video.youtubeId}`,
     };
     if (video.duration) videoObject.duration = video.duration;
-    if (video.transcript.length) {
-      videoObject.transcript = video.transcript.map((segment) => segment.text).join(" ");
-      videoObject.hasPart = clips;
-    }
+    if (video.transcript.length) videoObject.hasPart = clips;
     graph.push(videoObject);
   }
 
-  if (video.faq.length) {
-    graph.push({
-      "@type": "FAQPage",
-      mainEntity: video.faq.map((item) => ({
-        "@type": "Question",
-        name: item.q,
-        acceptedAnswer: { "@type": "Answer", text: item.a },
-      })),
-    });
-  }
+  if (video.faq.length) graph.push(faqPageNode(video.faq));
 
   return graph;
 }

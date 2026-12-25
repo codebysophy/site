@@ -9,10 +9,16 @@
  *      playlist for ids, then each watch page for the publish date,
  *      description, and view count.
  *
- * Captions: yt-dlp auto-captions, then the Shorts page timedtext URL.
- * Neither downloads video files. Datacenter IPs are often bot-blocked;
- * a failed caption fetch keeps any transcript already committed.
- * Day 3 (cnMjUcAJ3fw) falls back to the approved mock's cleaned captions.
+ * Captions: Supadata when SUPADATA_API_KEY is set, then yt-dlp
+ * auto-captions, then the Shorts page timedtext URL. Neither downloads
+ * video files. Datacenter IPs are often bot-blocked; a failed caption
+ * fetch keeps any transcript already committed. Day 3 (cnMjUcAJ3fw)
+ * falls back to the approved mock's cleaned captions.
+ *
+ * Supadata is cached in src/data/transcripts. A daily run fetches only
+ * videos that have no transcript yet. `--backfill` refetches up to
+ * `--max-transcripts` (default 40) videos whose cache is not already
+ * source "supadata". A missing key skips the API and does not fail.
  *
  * Re-runs preserve slugs and any takeaways/FAQ marked draft or reviewed.
  */
@@ -22,6 +28,7 @@ import path from "node:path";
 import { promisify } from "node:util";
 import { stringify as stringifyYaml } from "yaml";
 import { day3Draft } from "./editorial/cnMjUcAJ3fw.mjs";
+import { fetchSupadataTranscript, shouldFetchTranscript } from "./supadata.mjs";
 import {
   CHANNEL_ID,
   CUTOFF_DATE,
@@ -217,6 +224,20 @@ async function ingestWithPublicSources() {
 let captionTransportBlocked = false;
 
 async function attachCaptions(videos) {
+  const apiKey = process.env.SUPADATA_API_KEY || "";
+  const backfill = args.has("--backfill");
+  const maxFlag = process.argv.find((arg) => arg.startsWith("--max-transcripts="));
+  const max = maxFlag ? Number(maxFlag.slice("--max-transcripts=".length)) : 40;
+  const cache = await loadTranscriptCache();
+  let calls = 0;
+  if (!apiKey) {
+    console.log("SUPADATA_API_KEY is not set. Skipping transcript fetch and keeping saved captions.");
+  } else if (backfill) {
+    console.log(`Supadata backfill, at most ${max} videos that are not already cached.`);
+  } else {
+    console.log("Supadata will fetch transcripts only for videos that do not have one yet.");
+  }
+
   const probe = await probeCaptionTransport(videos[0]?.id);
   captionTransportBlocked = probe.blocked;
   if (probe.blocked) {
@@ -226,6 +247,29 @@ async function attachCaptions(videos) {
     );
   }
   for (const video of videos) {
+    const cached = cache.get(video.id) || null;
+    if (cached?.source === "supadata" && cached.segments?.length) {
+      video.segments = cached.segments;
+      video.captions_status = "ok";
+      video.transcript_source = "supadata";
+      continue;
+    }
+    if (shouldFetchTranscript({ apiKey, backfill, cached, calls, max })) {
+      calls += 1;
+      try {
+        const result = await fetchSupadataTranscript(video.id, apiKey);
+        if (result?.segments?.length) {
+          video.segments = result.segments;
+          video.captions_status = "ok";
+          video.transcript_source = "supadata";
+          console.log(`  transcript ${video.id} via Supadata (${result.mode}, ${result.segments.length} lines)`);
+          continue;
+        }
+        console.warn(`  Supadata returned no timed transcript for ${video.id}`);
+      } catch (error) {
+        console.warn(`  Supadata failed for ${video.id}: ${error.message}`);
+      }
+    }
     video.segments = [];
     video.captions_status = captionTransportBlocked ? "blocked" : "none";
     video.transcript_source = null;
@@ -244,6 +288,22 @@ async function attachCaptions(videos) {
     }
   }
   return videos;
+}
+
+async function loadTranscriptCache() {
+  const map = new Map();
+  let names = [];
+  try {
+    names = await readdir(transcriptDir);
+  } catch {
+    return map;
+  }
+  for (const name of names) {
+    if (!name.endsWith(".json")) continue;
+    const data = JSON.parse(await readFile(path.join(transcriptDir, name), "utf8"));
+    if (data.youtube) map.set(data.youtube, data);
+  }
+  return map;
 }
 
 async function probeCaptionTransport(id) {
@@ -591,7 +651,7 @@ async function writeCatalog(videos, slugs) {
       keepTranscripts.add(`${video.slug}.json`);
       await writeFile(
         path.join(transcriptDir, `${video.slug}.json`),
-        `${JSON.stringify({ slug: video.slug, youtube: video.platforms.youtube, segments: video.segments }, null, 2)}\n`,
+        `${JSON.stringify({ slug: video.slug, youtube: video.platforms.youtube, source: video.transcript_source, segments: video.segments }, null, 2)}\n`,
       );
     }
     const frontmatter = omitNulls({ ...video });
