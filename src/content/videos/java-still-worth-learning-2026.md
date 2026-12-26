@@ -10,7 +10,7 @@ topics:
   - java
 platforms:
   youtube: q58eNMP9bz4
-view_count: 3276
+view_count: 3289
 short: false
 description: ""
 code_urls: []

@@ -15,7 +15,7 @@ topics:
   - dsa
 platforms:
   youtube: lG44KfAS7V0
-view_count: 245
+view_count: 246
 short: false
 description: >-
   Passing a technical interview boils down to pattern recognition, not

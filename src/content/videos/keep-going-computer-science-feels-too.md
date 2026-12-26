@@ -3,7 +3,6 @@ slug: keep-going-computer-science-feels-too
 title: How to keep going when computer science feels too hard
 youtube_title: How to keep going when computer science feels too hard
 date: 2026-12-12
-published_at: 2026-12-12T22:04:36+00:00
 tldr: How to keep going when computer science feels too hard Something being
   hard, or seeming hard, doesn't necessarily mean it isn't worth going after. 1.
   Don't let one bad grade decide it. My first B was in AP Computer Science, and
@@ -14,7 +13,7 @@ topics: []
 platforms:
   youtube: HMl_yxolB4E
 view_count: 365
-short: true
+short: false
 description: >-
   How to keep going when computer science feels too hard
 
@@ -50,7 +49,7 @@ canonical_platform: youtube
 captions_status: blocked
 thumbnail_vertical: https://i.ytimg.com/vi/HMl_yxolB4E/oar2.jpg
 thumbnail_wide: https://i.ytimg.com/vi/HMl_yxolB4E/maxresdefault.jpg
-source: rss+watch
+source: watch-page
 ---
 
 How to keep going when computer science feels too hard Something being hard, or seeming hard, doesn't necessarily mean it isn't worth going after. 1. Don't let one bad grade decide it. My first B was in AP Computer Science, and as a straight A student it made me think coding wasn't for me. 2. Notice what you keep coming back to.
