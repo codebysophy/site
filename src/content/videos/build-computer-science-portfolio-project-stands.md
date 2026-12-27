@@ -18,7 +18,7 @@ topics:
   - ai
 platforms:
   youtube: OuueGO0dGHc
-view_count: 974
+view_count: 1082
 short: true
 description: >-
   How to build a computer science portfolio project that stands out
