@@ -3,7 +3,6 @@ slug: use-ai-coding-without-hurting-skills
 title: How to use AI for coding without hurting your skills
 youtube_title: How to use AI for coding without hurting your skills
 date: 2026-12-13
-published_at: 2026-12-13T22:02:09+00:00
 tldr: How to use AI for coding without hurting your skills When you code with
   AI, you can either 10x your productivity or 10x your unproductivity. 1. AI is
   a reflection of you and your knowledge, so keep your fundamentals and
@@ -15,8 +14,8 @@ topics:
   - ai
 platforms:
   youtube: U4de-BJk-Co
-view_count: 551
-short: true
+view_count: 552
+short: false
 description: >-
   How to use AI for coding without hurting your skills
 
@@ -52,7 +51,7 @@ canonical_platform: youtube
 captions_status: blocked
 thumbnail_vertical: https://i.ytimg.com/vi/U4de-BJk-Co/oar2.jpg
 thumbnail_wide: https://i.ytimg.com/vi/U4de-BJk-Co/maxresdefault.jpg
-source: rss+watch
+source: watch-page
 ---
 
 How to use AI for coding without hurting your skills When you code with AI, you can either 10x your productivity or 10x your unproductivity. 1. AI is a reflection of you and your knowledge, so keep your fundamentals and foundational knowledge strong. 2. Protect your cognitive struggle by working through problems yourself. My first bug took hours, and the second time I spotted it faster. 3.

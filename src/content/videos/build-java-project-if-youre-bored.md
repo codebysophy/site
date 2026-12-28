@@ -11,7 +11,7 @@ topics:
   - java
 platforms:
   youtube: Pv7uInAdH2k
-view_count: 1531
+view_count: 1536
 short: false
 description: >-
   Let me know if you would want the link for something like this! #coding

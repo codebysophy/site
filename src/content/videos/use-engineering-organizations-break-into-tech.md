@@ -15,7 +15,7 @@ topics:
   - career
 platforms:
   youtube: OhUJRXFvdj8
-view_count: 889
+view_count: 1030
 short: true
 description: >-
   How to use engineering organizations to break into tech

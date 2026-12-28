@@ -14,7 +14,7 @@ topics:
   - career
 platforms:
   youtube: gJ-p0VaJD7E
-view_count: 519
+view_count: 520
 short: false
 description: >-
   All the free resources for each day: codebysophy.github.io/techmas-2026

@@ -9,7 +9,7 @@ topics:
   - career
 platforms:
   youtube: WUqB3YN5xuY
-view_count: 413
+view_count: 414
 short: false
 description: ""
 code_urls: []

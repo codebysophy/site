@@ -12,7 +12,7 @@ topics:
   - career
 platforms:
   youtube: y27yOnZFHWk
-view_count: 1428
+view_count: 1429
 short: false
 description: >-
   People hate being asked for a job, but they don't mind talking about
