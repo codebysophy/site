@@ -3,41 +3,14 @@ slug: pass-leetcode-interview-questions-without-memorizing
 title: How to Pass LeetCode Interview Questions Without Memorizing Them
 youtube_title: How to Pass LeetCode Interview Questions Without Memorizing Them
 date: 2026-12-05
-tldr: Follow if you're preparing for technical interviews. How to prepare for
-  LeetCode-style technical interview questions without memorizing hundreds of
-  problems. Companies still use LeetCode-style questions to see how you problem
-  solve, not to see whether you memorized the answer. Prepare for that, and a
-  question you've never seen stops being scary. 1.
+tldr: How to Pass LeetCode Interview Questions Without Memorizing Them
 tldr_status: sourced
 topics:
   - dsa
 platforms:
   youtube: x6Kkb5kVxfU
-view_count: 1610
 short: false
-description: >-
-  Follow if you're preparing for technical interviews.
-
-
-  How to prepare for LeetCode-style technical interview questions without
-  memorizing hundreds of problems.
-
-
-  Companies still use LeetCode-style questions to see how you problem solve, not
-  to see whether you memorized the answer. Prepare for that, and a question
-  you've never seen stops being scary.
-
-
-  1. Learn the patterns behind the questions, not the questions themselves
-
-  2. Practice applying each pattern to as many different problems as you can
-
-  3. When you get a question you've never seen, attack it with a strategy
-  instead of hoping you've seen it before
-
-
-  #leetcode #technicalinterview #codinginterview #softwareengineer #learntocode
-  #csstudent #techcareer
+description: ""
 code_urls: []
 takeaways: []
 takeaways_status: placeholder
@@ -50,4 +23,4 @@ thumbnail_wide: https://i.ytimg.com/vi/x6Kkb5kVxfU/maxresdefault.jpg
 source: watch-page
 ---
 
-Follow if you're preparing for technical interviews. How to prepare for LeetCode-style technical interview questions without memorizing hundreds of problems. Companies still use LeetCode-style questions to see how you problem solve, not to see whether you memorized the answer. Prepare for that, and a question you've never seen stops being scary. 1.
+How to Pass LeetCode Interview Questions Without Memorizing Them

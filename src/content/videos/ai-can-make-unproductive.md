@@ -9,6 +9,7 @@ topics:
   - ai
 platforms:
   youtube: R7fju-dYwMg
+view_count: 667
 short: false
 description: ""
 code_urls: []

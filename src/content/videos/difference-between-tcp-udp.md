@@ -16,7 +16,7 @@ topics:
   - career
 platforms:
   youtube: me7z0SF_154
-view_count: 1118
+view_count: 1205
 short: true
 description: >-
   Do you know the answers to these computer science questions?
