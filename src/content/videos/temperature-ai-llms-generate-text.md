@@ -3,14 +3,52 @@ slug: temperature-ai-llms-generate-text
 title: What is temperature in AI and how LLMs generate text
 youtube_title: What is temperature in AI and how LLMs generate text
 date: 2026-12-12
-tldr: What is temperature in AI and how LLMs generate text
+tldr: "All the free resources for each day: codebysophy.github.io/techmas-2026
+  What is temperature in AI and why do you get a different answer every time
+  Temperature is the setting that decides whether a large language model (LLM)
+  gives you the same answer every time or a different one. 1. An LLM writes its
+  answer one token at a time, and a token is a small chunk of a word. 2."
 tldr_status: sourced
+series: techmas
+series_day: 12
 topics:
   - ai
 platforms:
   youtube: xAAatMmJdaE
+view_count: 456
 short: false
-description: ""
+description: >-
+  All the free resources for each day: codebysophy.github.io/techmas-2026
+
+
+  What is temperature in AI and why do you get a different answer every time
+
+
+  Temperature is the setting that decides whether a large language model (LLM)
+  gives you the same answer every time or a different one.
+
+
+  1. An LLM writes its answer one token at a time, and a token is a small chunk
+  of a word.
+
+  2. It scores every possible next token, picks one, adds it on, and guesses
+  again.
+
+  3. Set the temperature to 0 and you get a consistent answer every time.
+
+  4. Turn the temperature up and the answers start to vary.
+
+
+  For our Techmas app, that's the first step toward the AI coach our goal
+  tracker gets this week.
+
+
+  This is Day 12 of Techmas, where we build one piece of a live application
+  every day in December until it goes live on December 25.
+
+
+  #techmas #ai #llm #temperature #artificialintelligence #generativeai #oci
+  #coding
 code_urls: []
 takeaways: []
 takeaways_status: placeholder
@@ -23,4 +61,4 @@ thumbnail_wide: https://i.ytimg.com/vi/xAAatMmJdaE/maxresdefault.jpg
 source: watch-page
 ---
 
-What is temperature in AI and how LLMs generate text
+All the free resources for each day: codebysophy.github.io/techmas-2026 What is temperature in AI and why do you get a different answer every time Temperature is the setting that decides whether a large language model (LLM) gives you the same answer every time or a different one. 1. An LLM writes its answer one token at a time, and a token is a small chunk of a word. 2.
