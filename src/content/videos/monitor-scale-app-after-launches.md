@@ -15,7 +15,7 @@ topics:
   - ai
 platforms:
   youtube: VzCzS7x2Bi4
-view_count: 940
+view_count: 943
 short: true
 description: >-
   How to monitor and scale an app after it launches

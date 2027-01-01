@@ -14,7 +14,7 @@ topics:
   - ai
 platforms:
   youtube: Z_uaxNG-j8M
-view_count: 934
+view_count: 958
 short: true
 description: >-
   Should computer science degrees be taught backwards

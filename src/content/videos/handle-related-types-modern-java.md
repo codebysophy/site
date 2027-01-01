@@ -4,24 +4,14 @@ title: How To Handle Related Types In Modern Java
 youtube_title: "How To Handle Related Types In Modern Java #computerscience
   #coding #javaprogramming"
 date: 2026-06-12
-tldr: "Pattern matching for switch in modern Java. 🚨 This is a code snippet 🚨
-  Full details: JEP 441 (openjdk.org/jeps/441) #computerscience #programming
-  #coding #csmajor"
+tldr: How To Handle Related Types In Modern Java
 tldr_status: sourced
 topics:
   - java
 platforms:
   youtube: BXlZeAxLUsI
-view_count: 1782
 short: false
-description: >-
-  Pattern matching for switch in modern Java. 
-
-
-  🚨 This is a code snippet 🚨
-
-  Full details: JEP 441 (openjdk.org/jeps/441) #computerscience #programming
-  #coding #csmajor
+description: ""
 code_urls: []
 takeaways: []
 takeaways_status: placeholder
@@ -34,4 +24,4 @@ thumbnail_wide: https://i.ytimg.com/vi/BXlZeAxLUsI/maxresdefault.jpg
 source: watch-page
 ---
 
-Pattern matching for switch in modern Java. 🚨 This is a code snippet 🚨 Full details: JEP 441 (openjdk.org/jeps/441) #computerscience #programming #coding #csmajor
+How To Handle Related Types In Modern Java

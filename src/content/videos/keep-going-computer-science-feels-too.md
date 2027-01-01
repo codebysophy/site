@@ -12,7 +12,7 @@ tldr_status: sourced
 topics: []
 platforms:
   youtube: HMl_yxolB4E
-view_count: 366
+view_count: 368
 short: false
 description: >-
   How to keep going when computer science feels too hard
