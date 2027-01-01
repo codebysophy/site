@@ -25,7 +25,7 @@ export async function getStaticPaths() {
 }
 
 const { video, segment, seriesName } = Astro.props;
-const canonical = absoluteUrl(`videos/${video.slug}/?start=${segment.start}`);
+const canonical = absoluteUrl(`videos/${video.slug}/?t=${segment.start}`);
 ---
 
 <!doctype html>

@@ -31,7 +31,7 @@ Training-only crawlers stay commented in `robots.txt`: `CCBot`, `Bytespider`, `A
 
 There was no model API available in this build.
 
-- Day 3 (`cnMjUcAJ3fw`, slug `two-pointers`) uses the lightly cleaned captions from the approved Option AB mock, because YouTube blocked caption download from this network. The summary, takeaways, and FAQ are marked **draft** on the page for Sophy’s review. They are not final teaching copy.
+- Day 3 (`cnMjUcAJ3fw`, slug `two-pointers`) uses the lightly cleaned captions from the approved Option AB mock, because YouTube blocked caption download from this network. The summary, takeaways, and FAQ stay marked draft in the data. The page shows that copy and does not show an internal review note.
 - Every other video uses a summary taken from its YouTube description (or the title, when the description is empty). Takeaways and FAQ are an empty placeholder, with a note that they are not published yet.
 
 ## Topics and series
@@ -45,7 +45,7 @@ Series:
 
 ## Counts
 
-The hero and footer use the Nov 2026 follower figures from the approved tickets: TikTok 63.5k, Instagram ~6k, YouTube ~3.5k. They are labeled “as of Nov 2026”. Video view counts come from the watch page or the RSS feed at ingest time.
+The hero and footer use the Nov 2026 follower figures from the approved tickets: TikTok 63.5k, Instagram ~6k, YouTube ~3.5k. They are labeled “as of Nov 2026”. Ingest still stores each video’s view count in the catalog. The site does not show it.
 
 ## Rights
 
@@ -57,4 +57,4 @@ None.
 
 ## Voice
 
-No “engineering older sis” line, and no sis narrative, anywhere on the site.
+The About page uses Sophia’s official bio. The home page keeps “your engineering older sis” and “we do not gatekeep tech over here” as a small tagline under the photo. Those phrases stay off the video pages.

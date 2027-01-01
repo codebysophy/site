@@ -11,7 +11,7 @@ interface Props {
   path: string;
   image?: string;
   ogType?: "website" | "video.other" | "article";
-  current?: "home" | "videos" | "search";
+  current?: "home" | "videos" | "search" | "about";
   query?: string;
   graph?: Record<string, unknown>[];
   noindex?: boolean;
@@ -30,7 +30,7 @@ const {
   pagefindIgnore = false,
 } = Astro.props;
 const canonical = absoluteUrl(path);
-const imageUrl = image || absoluteUrl("og.png");
+const imageUrl = image || absoluteUrl("sophy.jpg");
 const fullTitle = title === "codebysophy" ? "codebysophy — searchable video library" : `${title} — codebysophy`;
 ---
 

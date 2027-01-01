@@ -113,7 +113,7 @@ const featured = seriesWithVideos[0];
         </p>
         <div class="vgrid library" data-all-grid>
           {videos.map((video) => (
-            <VideoCard video={video} showViews showTopic seriesTitle={seriesTitle(series, video.series)} />
+            <VideoCard video={video} showTopic seriesTitle={seriesTitle(series, video.series)} />
           ))}
         </div>
         <div class="empty" data-empty hidden>

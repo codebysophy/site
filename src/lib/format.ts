@@ -8,17 +8,6 @@ export function formatDate(isoDate: string): string {
   });
 }
 
-export function formatCount(value: number): string {
-  if (value < 1000) return String(value);
-  if (value < 10_000) {
-    const rounded = Math.round((value / 1000) * 10) / 10;
-    return `${String(rounded).replace(/\.0$/, "")}k`;
-  }
-  if (value < 1_000_000) return `${Math.round(value / 1000)}k`;
-  const millions = Math.round((value / 1_000_000) * 10) / 10;
-  return `${String(millions).replace(/\.0$/, "")}m`;
-}
-
 export function formatTimestamp(seconds: number): string {
   const total = Math.max(0, Math.round(seconds));
   const minutes = Math.floor(total / 60);
